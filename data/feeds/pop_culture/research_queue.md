@@ -1,22 +1,25 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-11-28T20:30:44Z
+Feed generated (UTC): 2026-11-29T01:35:06Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-FUR-77` | 16 | 28 / 31 | 69 / 72 |
-| 2 | `KXSTEAMTOPSELLER-26DEC01-APE` | 15 | 1 / 2 | 98 / 99 |
-| 3 | `KXPS6-26-DEC31` | 13 | 2 / 3 | 97 / 98 |
-| 4 | `KXTOPSONGSPOTIFYRUNNERUP-26-BAB` | 11 | 87 / 89 | 11 / 13 |
-| 5 | `KXOSCARNOMSPLAY-27-OBS` | 10 | 53 / 56 | 44 / 47 |
-| 6 | `KXPERFORMSUPERBOWL-27B-GUN` | 8 | 2 / 5 | 95 / 98 |
-| 7 | `KXRT-JUM-85` | 14 | 3 / 4 | 96 / 97 |
-| 8 | `KXSTEAMTOPSELLER-26DEC01-MAP` | 15 | 1 / 2 | 98 / 99 |
-| 9 | `KXTOPSONGSPOTIFYRUNNERUP-26-END` | 7 | 4 / 8 | 92 / 96 |
-| 10 | `KXOSCARNOMSPLAY-27-ELS` | 10 | 32 / 35 | 65 / 68 |
-| 11 | `KXPERFORMSUPERBOWL-27B-USH` | 8 | 3 / 7 | 93 / 97 |
-| 12 | `KXRT-AVE-85` | 13 | 27 / 30 | 70 / 73 |
-| 13 | `KXRT-VIO-85` | 13 | 1 / 2 | 98 / 99 |
-| 14 | `KXRT-DUNE-90` | 12 | 46 / 50 | 50 / 54 |
+| 1 | `KXRT-FOC-35` | 18 | 1 / 2 | 98 / 99 |
+| 2 | `KXSTEAMTOPSELLER-26DEC01-WAR` | 18 | 1 / 2 | 98 / 99 |
+| 3 | `KXPS6-26-DEC31` | 14 | 2 / 3 | 97 / 98 |
+| 4 | `KXTOPSONGSPOTIFY-26-END` | 14 | 88 / 90 | 10 / 12 |
+| 5 | `KXTOPSONGSPOTIFYUSA-26-ELL` | 12 | 97 / 99 | 1 / 3 |
+| 6 | `KXTOPSONGRUNNERUPUSA-26-EAR` | 11 | 31 / 35 | 65 / 69 |
+| 7 | `KXOSCARNOMSPLAY-27-DIG` | 8 | 22 / 24 | 76 / 78 |
+| 8 | `KXPERFORMSUPERBOWL-27-JEE` | 8 | 5 / 10 | 90 / 95 |
+| 9 | `KXTOPSONG-26DEC12-CHO` | 8 | 3 / 8 | 92 / 97 |
+| 10 | `KXRT-DUNE-97` | 15 | 4 / 5 | 95 / 96 |
+| 11 | `KXSTEAMTOPSELLER-26DEC01-AIO` | 17 | 1 / 2 | 98 / 99 |
+| 12 | `KXTOPSONGSPOTIFY-26-DOM` | 13 | 7 / 9 | 91 / 93 |
+| 13 | `KXOSCARNOMSPLAY-27-BEH` | 7 | 9 / 11 | 89 / 91 |
+| 14 | `KXPERFORMSUPERBOWL-27B-DON` | 8 | 2 / 6 | 94 / 98 |
+| 15 | `KXRT-JUM-90` | 14 | 1 / 2 | 98 / 99 |
+| 16 | `KXRT-AVE-45` | 13 | 95 / 96 | 4 / 5 |
+| 17 | `KXRT-ANG-85` | 13 | 2 / 3 | 97 / 98 |
