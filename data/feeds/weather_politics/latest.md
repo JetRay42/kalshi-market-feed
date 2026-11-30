@@ -1,133 +1,132 @@
 # Kalshi public order-book snapshots (v2)
 
-Updated UTC: **2026-11-30T00:23:47Z** · Books: **121** of **121** selected · Warnings: **0**
+Updated UTC: **2026-11-30T08:51:03Z** · Books: **120** of **120** selected · Warnings: **0**
 
 > Research snapshots only: no live execution guarantee. Recheck market status, fees and settlement rules before placing any order.
 
-**Coverage by series:** CONTROLS: 2, KXAMSAVO: 7, KXAPRPOTUS: 7, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCHI: 10, KXHIGHTATL: 10, KXHIGHTHOU: 7, KXHIGHTMIN: 10, KXHIGHTPHX: 7, KXHIGHTSAN: 7, KXHIGHTSFO: 7, KXLOWTCHI: 6, KXLOWTDEN: 6, KXRAIN: 8, KXRAINWKND: 8, KXTRUMPNOMNUM: 5, KXTRUMPVH: 1, KXUSCPIYEAR: 7
+**Coverage by series:** CONTROLS: 2, KXAMSAVO: 7, KXAPRPOTUS: 7, KXCPICORE: 7, KXCPICOREGOODSMOM: 7, KXCPICOREHEADMOM: 1, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCHI: 6, KXHIGHTATL: 6, KXHIGHTHOU: 6, KXHIGHTMIN: 6, KXHIGHTOKC: 6, KXHIGHTPHX: 6, KXHIGHTSAN: 7, KXHIGHTSFO: 7, KXLOWTCHI: 6, KXLOWTDEN: 6, KXRAIN: 8, KXTRUMPNOMNUM: 5, KXTRUMPVH: 1, KXUSCPIYEAR: 7
 
 | Ticker | Reason | Contract | YES bid | YES ask | YES ask size | NO bid | NO ask | NO ask size | Observed UTC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
-| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8800 | 0.8900 | 2508.53 | 0.1100 | 0.1200 | 3286.01 | 2026-11-30T00:23:42Z |
-| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 3448.47 | 0.8900 | 0.9000 | 13981.70 | 2026-11-30T00:23:42Z |
-| KXAMSAVO-26DEC04-T0.80 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.9100 | 0.9800 | 15.00 | 0.0200 | 0.0900 | 100.00 | 2026-11-30T00:23:44Z |
-| KXAMSAVO-26DEC04-T0.85 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | — | — | — | — | — | 2026-11-30T00:23:45Z |
-| KXAMSAVO-26DEC04-T0.90 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | — | — | — | — | — | 2026-11-30T00:23:45Z |
-| KXAMSAVO-26DEC04-T1.05 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.5700 | 100.00 | 0.4300 | — | — | 2026-11-30T00:23:45Z |
-| KXAMSAVO-26DEC04-T1.10 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.4600 | 100.00 | 0.5400 | — | — | 2026-11-30T00:23:44Z |
-| KXAMSAVO-26DEC04-T1.15 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.3600 | 100.00 | 0.6400 | — | — | 2026-11-30T00:23:45Z |
-| KXAMSAVO-26DEC04-T1.20 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.2800 | 100.00 | 0.7200 | — | — | 2026-11-30T00:23:45Z |
-| KXAPRPOTUS-26DEC04-36.7 | series:KXAPRPOTUS | Will the President's approval rating be below 36.8 according to R | 0.0500 | 0.0600 | 8034.00 | 0.9400 | 0.9500 | 27836.64 | 2026-11-30T00:23:46Z |
-| KXAPRPOTUS-26DEC04-36.9 | series:KXAPRPOTUS | Will the President's approval rating be between 36.8 and 37.0 acc | 0.0800 | 0.0900 | 7429.00 | 0.9100 | 0.9200 | 17651.00 | 2026-11-30T00:23:47Z |
-| KXAPRPOTUS-26DEC04-37.2 | series:KXAPRPOTUS | Will the President's approval rating be between 37.1 and 37.3 acc | 0.1600 | 0.1700 | 4048.00 | 0.8300 | 0.8400 | 9663.00 | 2026-11-30T00:23:46Z |
-| KXAPRPOTUS-26DEC04-37.5 | series:KXAPRPOTUS | Will the President's approval rating be between 37.4 and 37.6 acc | 0.2800 | 0.2900 | 5065.10 | 0.7100 | 0.7200 | 4192.00 | 2026-11-30T00:23:46Z |
-| KXAPRPOTUS-26DEC04-37.8 | series:KXAPRPOTUS | Will the President's approval rating be between 37.7 and 37.9 acc | 0.2200 | 0.2300 | 5.00 | 0.7700 | 0.7800 | 5986.00 | 2026-11-30T00:23:46Z |
-| KXAPRPOTUS-26DEC04-38.1 | series:KXAPRPOTUS | Will the President's approval rating be between 38.0 and 38.2 acc | 0.1400 | 0.1500 | 125.94 | 0.8500 | 0.8600 | 4247.00 | 2026-11-30T00:23:46Z |
-| KXAPRPOTUS-26DEC04-38.6 | series:KXAPRPOTUS | Will the President's approval rating be above 38.5 according to R | 0.0400 | 0.0500 | 6703.00 | 0.9500 | 0.9600 | 38174.08 | 2026-11-30T00:23:46Z |
-| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0080 | 0.0400 | 980.00 | 0.9600 | 0.9920 | 225.82 | 2026-11-30T00:23:44Z |
-| KXFEDGOVNOM-27-CWAL | series:KXFEDGOVNOM | Will Trump nominate Christopher Waller as a member of the Board o | 0.0020 | 0.0400 | 10036.34 | 0.9600 | 0.9980 | 8789.41 | 2026-11-30T00:23:44Z |
-| KXFEDGOVNOM-27-KHAS | series:KXFEDGOVNOM | Will Trump nominate Kevin Hassett as a member of the Board of Gov | 0.0430 | 0.0450 | 1000.00 | 0.9550 | 0.9570 | 622.21 | 2026-11-30T00:23:44Z |
-| KXFEDGOVNOM-27-RRIE | series:KXFEDGOVNOM | Will Trump nominate Rick Rieder as a member of the Board of Gover | 0.0150 | 0.0560 | 1.00 | 0.9440 | 0.9850 | 969.00 | 2026-11-30T00:23:44Z |
-| KXFEDGOVNOM-29-27APR01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.3300 | 0.4200 | 200.00 | 0.5800 | 0.6700 | 200.00 | 2026-11-30T00:23:44Z |
-| KXFEDGOVNOM-29-27JUL01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.4300 | 0.5200 | 200.00 | 0.4800 | 0.5700 | 200.00 | 2026-11-30T00:23:44Z |
-| KXHIGHCHI-26NOV29-B44.5 | series:KXHIGHCHI | Will the maximum temperature be 44-45° on Nov 29, 2026? | — | 0.0100 | 87751.59 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV29-B46.5 | series:KXHIGHCHI | Will the maximum temperature be 46-47° on Nov 29, 2026? | — | 0.0100 | 70149.67 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV29-B48.5 | series:KXHIGHCHI | Will the maximum temperature be 48-49° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 5755.59 | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV29-B50.5 | series:KXHIGHCHI | Will the maximum temperature be 50-51° on Nov 29, 2026? | — | 0.0100 | 5658.30 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV29-T51 | series:KXHIGHCHI | Will the maximum temperature be >51° on Nov 29, 2026? | — | 0.0100 | 2219.40 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV30-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Nov 30, 2026? | 0.5800 | 0.5900 | 35.25 | 0.4100 | 0.4200 | 14.25 | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV30-B43.5 | series:KXHIGHCHI | Will the maximum temperature be 43-44° on Nov 30, 2026? | 0.2900 | 0.3000 | 15.00 | 0.7000 | 0.7100 | 5.00 | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV30-B45.5 | series:KXHIGHCHI | Will the maximum temperature be 45-46° on Nov 30, 2026? | 0.0100 | 0.0200 | 134.05 | 0.9800 | 0.9900 | 296.00 | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV30-T39 | series:KXHIGHCHI | Will the maximum temperature be <39° on Nov 30, 2026? | 0.0100 | 0.0200 | 174.05 | 0.9800 | 0.9900 | 37.00 | 2026-11-30T00:23:42Z |
-| KXHIGHCHI-26NOV30-T46 | series:KXHIGHCHI | Will the maximum temperature be >46° on Nov 30, 2026? | — | 0.0100 | 1171.58 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV29-B63.5 | series:KXHIGHTATL | Will the maximum temperature be 63-64° on Nov 29, 2026? | — | 0.0100 | 552.00 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV29-B65.5 | series:KXHIGHTATL | Will the maximum temperature be 65-66° on Nov 29, 2026? | — | 0.0100 | 908.51 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV29-B67.5 | series:KXHIGHTATL | Will the maximum temperature be 67-68° on Nov 29, 2026? | — | 0.0100 | 6448.98 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV29-T63 | series:KXHIGHTATL | Will the maximum temperature be <63° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 113.97 | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV29-T70 | series:KXHIGHTATL | Will the maximum temperature be >70° on Nov 29, 2026? | — | 0.0100 | 8006.25 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV30-B54.5 | series:KXHIGHTATL | Will the maximum temperature be 54-55° on Nov 30, 2026? | 0.0400 | 0.0600 | 1.00 | 0.9400 | 0.9600 | 13.00 | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV30-B56.5 | series:KXHIGHTATL | Will the maximum temperature be 56-57° on Nov 30, 2026? | 0.3000 | 0.3100 | 5.00 | 0.6900 | 0.7000 | 8.00 | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV30-B58.5 | series:KXHIGHTATL | Will the maximum temperature be 58-59° on Nov 30, 2026? | 0.4900 | 0.5100 | 7.00 | 0.4900 | 0.5100 | 25.00 | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV30-B60.5 | series:KXHIGHTATL | Will the maximum temperature be 60-61° on Nov 30, 2026? | 0.1100 | 0.1400 | 27.00 | 0.8600 | 0.8900 | 30.00 | 2026-11-30T00:23:42Z |
-| KXHIGHTATL-26NOV30-T61 | series:KXHIGHTATL | Will the maximum temperature be >61° on Nov 30, 2026? | 0.0100 | 0.0200 | 5.00 | 0.9800 | 0.9900 | 95.01 | 2026-11-30T00:23:42Z |
-| KXHIGHTHOU-26NOV29-B67.5 | series:KXHIGHTHOU | Will the maximum temperature be 67-68° on Nov 29, 2026? | — | 0.0100 | 42811.69 | 0.9900 | — | — | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV29-B69.5 | series:KXHIGHTHOU | Will the maximum temperature be 69-70° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 5976.65 | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV29-B71.5 | series:KXHIGHTHOU | Will the maximum temperature be 71-72° on Nov 29, 2026? | — | 0.0100 | 5554.31 | 0.9900 | — | — | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV29-T67 | series:KXHIGHTHOU | Will the maximum temperature be <67° on Nov 29, 2026? | — | 0.0100 | 74902.11 | 0.9900 | — | — | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV30-B63.5 | series:KXHIGHTHOU | Will the maximum temperature be 63-64° on Nov 30, 2026? | 0.4600 | 0.4700 | 49.00 | 0.5300 | 0.5400 | 23.00 | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV30-B65.5 | series:KXHIGHTHOU | Will the maximum temperature be 65-66° on Nov 30, 2026? | 0.4100 | 0.5000 | 1.00 | 0.5000 | 0.5900 | 57.64 | 2026-11-30T00:23:44Z |
-| KXHIGHTHOU-26NOV30-B67.5 | series:KXHIGHTHOU | Will the maximum temperature be 67-68° on Nov 30, 2026? | 0.0100 | 0.0200 | 55.00 | 0.9800 | 0.9900 | 697.48 | 2026-11-30T00:23:44Z |
-| KXHIGHTMIN-26NOV29-B34.5 | series:KXHIGHTMIN | Will the maximum temperature be 34-35° on Nov 29, 2026? | — | 0.0100 | 29641.46 | 0.9900 | — | — | 2026-11-30T00:23:42Z |
-| KXHIGHTMIN-26NOV29-B36.5 | series:KXHIGHTMIN | Will the maximum temperature be 36-37° on Nov 29, 2026? | — | 0.0100 | 29376.02 | 0.9900 | — | — | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV29-B38.5 | series:KXHIGHTMIN | Will the maximum temperature be 38-39° on Nov 29, 2026? | — | 0.0100 | 11279.07 | 0.9900 | — | — | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV29-B40.5 | series:KXHIGHTMIN | Will the maximum temperature be 40-41° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 3479.56 | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV29-T41 | series:KXHIGHTMIN | Will the maximum temperature be >41° on Nov 29, 2026? | — | 0.0100 | 3439.97 | 0.9900 | — | — | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV30-B36.5 | series:KXHIGHTMIN | Will the maximum temperature be 36-37° on Nov 30, 2026? | 0.1000 | 0.1600 | 21.00 | 0.8400 | 0.9000 | 30.00 | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV30-B38.5 | series:KXHIGHTMIN | Will the maximum temperature be 38-39° on Nov 30, 2026? | 0.5600 | 0.5700 | 20.00 | 0.4300 | 0.4400 | 16.00 | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV30-B40.5 | series:KXHIGHTMIN | Will the maximum temperature be 40-41° on Nov 30, 2026? | 0.2500 | 0.2800 | 1.00 | 0.7200 | 0.7500 | 60.01 | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV30-B42.5 | series:KXHIGHTMIN | Will the maximum temperature be 42-43° on Nov 30, 2026? | 0.0200 | 0.0400 | 48.05 | 0.9600 | 0.9800 | 102.21 | 2026-11-30T00:23:41Z |
-| KXHIGHTMIN-26NOV30-T36 | series:KXHIGHTMIN | Will the maximum temperature be <36° on Nov 30, 2026? | 0.0100 | 0.0200 | 119.05 | 0.9800 | 0.9900 | 142.00 | 2026-11-30T00:23:42Z |
-| KXHIGHTPHX-26NOV29-B77.5 | series:KXHIGHTPHX | Will the maximum temperature be 77-78° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 4379.21 | 2026-11-30T00:23:46Z |
-| KXHIGHTPHX-26NOV29-B79.5 | series:KXHIGHTPHX | Will the maximum temperature be 79-80° on Nov 29, 2026? | — | 0.0100 | 3891.00 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTPHX-26NOV29-B81.5 | series:KXHIGHTPHX | Will the maximum temperature be 81-82° on Nov 29, 2026? | — | 0.0100 | 1288.12 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTPHX-26NOV29-T77 | series:KXHIGHTPHX | Will the maximum temperature be <77° on Nov 29, 2026? | — | 0.0100 | 41966.34 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTPHX-26NOV30-B74.5 | series:KXHIGHTPHX | Will the maximum temperature be 74-75° on Nov 30, 2026? | 0.4200 | 0.4300 | 54.00 | 0.5700 | 0.5800 | 32.00 | 2026-11-30T00:23:45Z |
-| KXHIGHTPHX-26NOV30-B76.5 | series:KXHIGHTPHX | Will the maximum temperature be 76-77° on Nov 30, 2026? | 0.5600 | 0.5700 | 6.00 | 0.4300 | 0.4400 | 3.00 | 2026-11-30T00:23:45Z |
-| KXHIGHTPHX-26NOV30-T74 | series:KXHIGHTPHX | Will the maximum temperature be <74° on Nov 30, 2026? | 0.0100 | 0.0200 | 269.13 | 0.9800 | 0.9900 | 502.15 | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV29-B71.5 | series:KXHIGHTSAN | Will the maximum temperature be 71-72° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 1491.06 | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV29-B73.5 | series:KXHIGHTSAN | Will the maximum temperature be 73-74° on Nov 29, 2026? | — | 0.0100 | 1708.95 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV29-B75.5 | series:KXHIGHTSAN | Will the maximum temperature be 75-76° on Nov 29, 2026? | — | 0.0100 | 4442.57 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV29-T71 | series:KXHIGHTSAN | Will the maximum temperature be <71° on Nov 29, 2026? | — | 0.0100 | 12509.60 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV30-B72.5 | series:KXHIGHTSAN | Will the maximum temperature be 72-73° on Nov 30, 2026? | 0.0800 | 0.1600 | 17.00 | 0.8400 | 0.9200 | 18.00 | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV30-B74.5 | series:KXHIGHTSAN | Will the maximum temperature be 74-75° on Nov 30, 2026? | 0.0100 | 0.0200 | 83.05 | 0.9800 | 0.9900 | 223.50 | 2026-11-30T00:23:45Z |
-| KXHIGHTSAN-26NOV30-T70 | series:KXHIGHTSAN | Will the maximum temperature be <70° on Nov 30, 2026? | 0.2400 | 0.3000 | 14.00 | 0.7000 | 0.7600 | 8.00 | 2026-11-30T00:23:45Z |
-| KXHIGHTSFO-26NOV29-B62.5 | series:KXHIGHTSFO | Will the maximum temperature be 62-63° on Nov 29, 2026? | — | 0.0100 | 52264.12 | 0.9900 | — | — | 2026-11-30T00:23:46Z |
-| KXHIGHTSFO-26NOV29-B64.5 | series:KXHIGHTSFO | Will the maximum temperature be 64-65° on Nov 29, 2026? | — | 0.0100 | 46220.42 | 0.9900 | — | — | 2026-11-30T00:23:45Z |
-| KXHIGHTSFO-26NOV29-B66.5 | series:KXHIGHTSFO | Will the maximum temperature be 66-67° on Nov 29, 2026? | — | 0.0100 | 46473.10 | 0.9900 | — | — | 2026-11-30T00:23:46Z |
-| KXHIGHTSFO-26NOV29-B68.5 | series:KXHIGHTSFO | Will the maximum temperature be 68-69° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 5429.91 | 2026-11-30T00:23:46Z |
-| KXHIGHTSFO-26NOV30-B61.5 | series:KXHIGHTSFO | Will the maximum temperature be 61-62° on Nov 30, 2026? | 0.4300 | 0.4600 | 49.00 | 0.5400 | 0.5700 | 27.00 | 2026-11-30T00:23:46Z |
-| KXHIGHTSFO-26NOV30-B63.5 | series:KXHIGHTSFO | Will the maximum temperature be 63-64° on Nov 30, 2026? | 0.4900 | 0.5100 | 12.00 | 0.4900 | 0.5100 | 14.00 | 2026-11-30T00:23:46Z |
-| KXHIGHTSFO-26NOV30-B65.5 | series:KXHIGHTSFO | Will the maximum temperature be 65-66° on Nov 30, 2026? | 0.0200 | 0.0300 | 62.00 | 0.9700 | 0.9800 | 44.01 | 2026-11-30T00:23:46Z |
-| KXLOWTCHI-26NOV29-B33.5 | series:KXLOWTCHI | Will the minimum temperature be 33-34° on Nov 29, 2026? | 0.1400 | 0.2300 | 10.00 | 0.7700 | 0.8600 | 5.00 | 2026-11-30T00:23:43Z |
-| KXLOWTCHI-26NOV29-T27 | series:KXLOWTCHI | Will the minimum temperature be <27° on Nov 29, 2026? | — | 0.0100 | 293.44 | 0.9900 | — | — | 2026-11-30T00:23:43Z |
-| KXLOWTCHI-26NOV29-T34 | series:KXLOWTCHI | Will the minimum temperature be >34° on Nov 29, 2026? | 0.7700 | 0.8300 | 34.10 | 0.1700 | 0.2300 | 2.08 | 2026-11-30T00:23:43Z |
-| KXLOWTCHI-26NOV30-B26.5 | series:KXLOWTCHI | Will the minimum temperature be 26-27° on Nov 30, 2026? | — | 0.0200 | 49.00 | 0.9800 | — | — | 2026-11-30T00:23:43Z |
-| KXLOWTCHI-26NOV30-B30.5 | series:KXLOWTCHI | Will the minimum temperature be 30-31° on Nov 30, 2026? | 0.3800 | 0.4800 | 50.00 | 0.5200 | 0.6200 | 5.00 | 2026-11-30T00:23:43Z |
-| KXLOWTCHI-26NOV30-T31 | series:KXLOWTCHI | Will the minimum temperature be >31° on Nov 30, 2026? | 0.5000 | 0.6400 | 9.00 | 0.3600 | 0.5000 | 11.00 | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV29-B17.5 | series:KXLOWTDEN | Will the minimum temperature be 17-18° on Nov 29, 2026? | — | 0.0100 | 7294.00 | 0.9900 | — | — | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV29-B23.5 | series:KXLOWTDEN | Will the minimum temperature be 23-24° on Nov 29, 2026? | — | 0.0100 | 11481.63 | 0.9900 | — | — | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV29-T17 | series:KXLOWTDEN | Will the minimum temperature be <17° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 4985.87 | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV30-B28.5 | series:KXLOWTDEN | Will the minimum temperature be 28-29° on Nov 30, 2026? | 0.2300 | 0.2900 | 10.00 | 0.7100 | 0.7700 | 25.00 | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV30-T24 | series:KXLOWTDEN | Will the minimum temperature be <24° on Nov 30, 2026? | — | 0.0200 | 33.00 | 0.9800 | — | — | 2026-11-30T00:23:43Z |
-| KXLOWTDEN-26NOV30-T31 | series:KXLOWTDEN | Will the minimum temperature be >31° on Nov 30, 2026? | 0.2300 | 0.3400 | 7.00 | 0.6600 | 0.7700 | 8.00 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV29-BOS | series:KXRAIN | Will it rain in Boston on Nov 29, 2026? | — | 0.0100 | 522.01 | 0.9900 | — | — | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV29-NOLA | series:KXRAIN | Will it rain in New Orleans on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 102243.82 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV29-PIT | series:KXRAIN | Will it rain in Pittsburgh on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 89630.93 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV29-SFO | series:KXRAIN | Will it rain in San Francisco on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 81747.49 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV30-CLE | series:KXRAIN | Will it rain in Cleveland on Nov 30, 2026? | 0.9500 | 0.9800 | 5.91 | 0.0200 | 0.0500 | 671.79 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV30-DTW | series:KXRAIN | Will it rain in Detroit on Nov 30, 2026? | 0.8900 | 0.9100 | 1.00 | 0.0900 | 0.1100 | 370.98 | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV30-MKE | series:KXRAIN | Will it rain in Milwaukee on Nov 30, 2026? | — | 0.0100 | 575.86 | 0.9900 | — | — | 2026-11-30T00:23:43Z |
-| KXRAIN-26NOV30-TPA | series:KXRAIN | Will it rain in Tampa on Nov 30, 2026? | 0.9500 | 0.9600 | 0.25 | 0.0400 | 0.0500 | 600.00 | 2026-11-30T00:23:43Z |
-| KXRAINWKND-26NOV28-ABQ | series:KXRAINWKND | Will it rain in Albuquerque between Nov 28 and Nov 29, 2026? | — | 0.0200 | 525.00 | 0.9800 | — | — | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-ATL | series:KXRAINWKND | Will it rain in Atlanta between Nov 28 and Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 51322.00 | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-CHI | series:KXRAINWKND | Will it rain in Chicago between Nov 28 and Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 35062.49 | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-CLL | series:KXRAINWKND | Will it rain in College Station between Nov 28 and Nov 29, 2026? | 0.0100 | 0.0200 | 614.00 | 0.9800 | 0.9900 | 632.06 | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-HOU | series:KXRAINWKND | Will it rain in Houston between Nov 28 and Nov 29, 2026? | — | 0.0300 | 484.36 | 0.9700 | — | — | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-LV | series:KXRAINWKND | Will it rain in Las Vegas between Nov 28 and Nov 29, 2026? | — | 0.0200 | 492.00 | 0.9800 | — | — | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-SDF | series:KXRAINWKND | Will it rain in Louisville between Nov 28 and Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 39513.86 | 2026-11-30T00:23:42Z |
-| KXRAINWKND-26NOV28-SGF | series:KXRAINWKND | Will it rain in Springfield between Nov 28 and Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 39808.36 | 2026-11-30T00:23:42Z |
-| KXTRUMPNOMNUM-26NOV29-T1 | series:KXTRUMPNOMNUM | Will there be at least 1 presidential nomination sent to the Sena | 0.8800 | 0.8900 | 851.03 | 0.1100 | 0.1200 | 2470.01 | 2026-11-30T00:23:44Z |
-| KXTRUMPNOMNUM-26NOV29-T10 | series:KXTRUMPNOMNUM | Will there be at least 10 presidential nominations sent to the Se | 0.2100 | 0.2400 | 91.22 | 0.7600 | 0.7900 | 3298.69 | 2026-11-30T00:23:44Z |
-| KXTRUMPNOMNUM-26NOV29-T20 | series:KXTRUMPNOMNUM | Will there be at least 20 presidential nominations sent to the Se | 0.0800 | 0.0900 | 124.00 | 0.9100 | 0.9200 | 562.50 | 2026-11-30T00:23:45Z |
-| KXTRUMPNOMNUM-26NOV29-T40 | series:KXTRUMPNOMNUM | Will there be at least 40 presidential nominations sent to the Se | 0.0300 | 0.0400 | 10642.01 | 0.9600 | 0.9700 | 2466.00 | 2026-11-30T00:23:45Z |
-| KXTRUMPNOMNUM-26NOV29-T5 | series:KXTRUMPNOMNUM | Will there be at least 5 presidential nominations sent to the Sen | 0.4900 | 0.5300 | 1387.53 | 0.4700 | 0.5100 | 2582.19 | 2026-11-30T00:23:44Z |
-| KXTRUMPVH-26DEC04-T36.3 | series:KXTRUMPVH | Will Donald Trump's VoteHub approval polling average be above 36. | 0.1400 | 0.1500 | 2402.76 | 0.8500 | 0.8600 | 13462.25 | 2026-11-30T00:23:45Z |
-| KXUSCPIYEAR-30FEB01-T1.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2029 be  | 0.7600 | 0.9500 | 5.00 | 0.0500 | 0.2400 | 100.00 | 2026-11-30T00:23:43Z |
-| KXUSCPIYEAR-31FEB01-T0.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.8900 | 0.9900 | 100.00 | 0.0100 | 0.1100 | 100.00 | 2026-11-30T00:23:43Z |
-| KXUSCPIYEAR-32FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2031 be  | 0.8700 | 0.9700 | 100.00 | 0.0300 | 0.1300 | 100.00 | 2026-11-30T00:23:43Z |
-| KXUSCPIYEAR-33FEB01-T3.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2032 be  | 0.2500 | 0.3500 | 262.00 | 0.6500 | 0.7500 | 262.00 | 2026-11-30T00:23:43Z |
-| KXUSCPIYEAR-34FEB01-T3.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2033 be  | 0.1800 | 0.2800 | 150.00 | 0.7200 | 0.8200 | 100.00 | 2026-11-30T00:23:44Z |
-| KXUSCPIYEAR-35FEB01-T1.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2034 be  | 0.6900 | 0.7700 | 1.00 | 0.2300 | 0.3100 | 100.00 | 2026-11-30T00:23:44Z |
-| KXUSCPIYEAR-36FEB01-T5.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2035 be  | 0.0400 | 0.1400 | 100.00 | 0.8600 | 0.9600 | 100.00 | 2026-11-30T00:23:44Z |
+| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8800 | 0.8900 | 2641.19 | 0.1100 | 0.1200 | 3448.52 | 2026-11-30T08:50:59Z |
+| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 3628.48 | 0.8900 | 0.9000 | 14065.37 | 2026-11-30T08:50:59Z |
+| KXAMSAVO-26DEC04-T0.80 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.9700 | 0.9800 | 0.74 | 0.0200 | 0.0300 | 14.26 | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T0.90 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | — | — | — | — | — | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T1.05 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.5700 | 100.00 | 0.4300 | — | — | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T1.10 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.4600 | 100.00 | 0.5400 | — | — | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T1.15 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.3600 | 100.00 | 0.6400 | — | — | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T1.30 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.1700 | 100.00 | 0.8300 | — | — | 2026-11-30T08:51:00Z |
+| KXAMSAVO-26DEC04-T1.50 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | — | 0.1400 | 100.00 | 0.8600 | — | — | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-36.7 | series:KXAPRPOTUS | Will the President's approval rating be below 36.8 according to R | 0.0500 | 0.0600 | 9122.01 | 0.9400 | 0.9500 | 17325.01 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-36.9 | series:KXAPRPOTUS | Will the President's approval rating be between 36.8 and 37.0 acc | 0.0800 | 0.0900 | 3663.86 | 0.9100 | 0.9200 | 9570.62 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-37.2 | series:KXAPRPOTUS | Will the President's approval rating be between 37.1 and 37.3 acc | 0.1600 | 0.1700 | 2493.00 | 0.8300 | 0.8400 | 5591.80 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-37.5 | series:KXAPRPOTUS | Will the President's approval rating be between 37.4 and 37.6 acc | 0.2600 | 0.2800 | 3241.08 | 0.7200 | 0.7400 | 132.12 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-37.8 | series:KXAPRPOTUS | Will the President's approval rating be between 37.7 and 37.9 acc | 0.2300 | 0.2400 | 4229.30 | 0.7600 | 0.7700 | 2.50 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-38.1 | series:KXAPRPOTUS | Will the President's approval rating be between 38.0 and 38.2 acc | 0.1100 | 0.1200 | 2409.00 | 0.8800 | 0.8900 | 3328.37 | 2026-11-30T08:51:00Z |
+| KXAPRPOTUS-26DEC04-38.4 | series:KXAPRPOTUS | Will the President's approval rating be between 38.3 and 38.5 acc | 0.0600 | 0.0700 | 3542.10 | 0.9300 | 0.9400 | 10982.09 | 2026-11-30T08:51:00Z |
+| KXCPICORE-26DEC-T0.2 | series:KXCPICORE | Will CPI Core rise more than 0.2% in December? | 0.5000 | 0.5100 | 432.01 | 0.4900 | 0.5000 | 3504.01 | 2026-11-30T08:51:01Z |
+| KXCPICORE-26DEC-T0.7 | series:KXCPICORE | Will CPI Core rise more than 0.7% in December? | 0.0100 | 0.0200 | 8338.02 | 0.9800 | 0.9900 | 110244.01 | 2026-11-30T08:51:01Z |
+| KXCPICORE-26DEC-T0.8 | series:KXCPICORE | Will CPI Core rise more than 0.8% in December? | 0.0100 | 0.0200 | 8708.02 | 0.9800 | 0.9900 | 26712.01 | 2026-11-30T08:51:01Z |
+| KXCPICORE-26NOV-T0.2 | series:KXCPICORE | Will CPI Core rise more than 0.2% in November? | 0.4800 | 0.4900 | 5000.00 | 0.5100 | 0.5200 | 58.68 | 2026-11-30T08:51:01Z |
+| KXCPICORE-26NOV-T0.3 | series:KXCPICORE | Will CPI Core rise more than 0.3% in November? | 0.0900 | 0.1000 | 5426.27 | 0.9000 | 0.9100 | 10213.32 | 2026-11-30T08:51:01Z |
+| KXCPICORE-26NOV-T0.9 | series:KXCPICORE | Will CPI Core rise more than 0.9% in November? | — | 0.0100 | 9654.00 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXCPICORE-26NOV-T1.0 | series:KXCPICORE | Will CPI Core rise more than 1.0% in November? | — | 0.0100 | 1783.00 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T-0.2 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.8900 | 0.9900 | 150.00 | 0.0100 | 0.1100 | 100.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.0 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.6000 | 0.7000 | 100.00 | 0.3000 | 0.4000 | 100.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.1 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.2700 | 0.3700 | 100.00 | 0.6300 | 0.7300 | 100.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.2 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.0700 | 0.1700 | 100.00 | 0.8300 | 0.9300 | 100.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.3 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.0200 | 0.1200 | 100.00 | 0.8800 | 0.9800 | 100.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.4 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.0100 | 0.1100 | 100.00 | 0.8900 | 0.9900 | 150.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREGOODSMOM-26DEC10-T0.5 | series:KXCPICOREGOODSMOM | Will seasonally adjusted month-over-month percentage change in co | 0.0100 | 0.0900 | 100.00 | 0.9100 | 0.9900 | 150.00 | 2026-11-30T08:51:01Z |
+| KXCPICOREHEADMOM-26DEC10-CVHMOM | series:KXCPICOREHEADMOM | Will core CPI inflation MoM exceed headline CPI inflation MoM for | 0.9800 | 0.9900 | 100.00 | 0.0100 | 0.0200 | 740.00 | 2026-11-30T08:51:02Z |
+| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0080 | 0.0400 | 980.00 | 0.9600 | 0.9920 | 225.82 | 2026-11-30T08:51:00Z |
+| KXFEDGOVNOM-27-JBUL | series:KXFEDGOVNOM | Will Trump nominate James Bullard as a member of the Board of Gov | 0.0100 | 0.0570 | 1500.00 | 0.9430 | 0.9900 | 499.00 | 2026-11-30T08:50:59Z |
+| KXFEDGOVNOM-27-SBES | series:KXFEDGOVNOM | Will Trump nominate Scott Bessent as a member of the Board of Gov | 0.0030 | 0.0600 | 1500.00 | 0.9400 | 0.9970 | 725.00 | 2026-11-30T08:51:00Z |
+| KXFEDGOVNOM-29-27APR01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.3300 | 0.4200 | 200.00 | 0.5800 | 0.6700 | 200.00 | 2026-11-30T08:51:00Z |
+| KXFEDGOVNOM-29-27JUL01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.4300 | 0.5200 | 200.00 | 0.4800 | 0.5700 | 200.00 | 2026-11-30T08:51:00Z |
+| KXFEDGOVNOM-29-28JAN01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.5700 | 0.6600 | 200.00 | 0.3400 | 0.4300 | 200.00 | 2026-11-30T08:50:59Z |
+| KXHIGHCHI-26NOV30-B39.5 | series:KXHIGHCHI | Will the maximum temperature be 39-40° on Nov 30, 2026? | 0.0500 | 0.0600 | 207.46 | 0.9400 | 0.9500 | 15.00 | 2026-11-30T08:50:58Z |
+| KXHIGHCHI-26NOV30-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Nov 30, 2026? | 0.4700 | 0.5100 | 32.25 | 0.4900 | 0.5300 | 36.25 | 2026-11-30T08:50:58Z |
+| KXHIGHCHI-26NOV30-B43.5 | series:KXHIGHCHI | Will the maximum temperature be 43-44° on Nov 30, 2026? | 0.4100 | 0.4600 | 31.00 | 0.5400 | 0.5900 | 44.11 | 2026-11-30T08:50:59Z |
+| KXHIGHCHI-26NOV30-B45.5 | series:KXHIGHCHI | Will the maximum temperature be 45-46° on Nov 30, 2026? | 0.0100 | 0.0200 | 537.22 | 0.9800 | 0.9900 | 51.50 | 2026-11-30T08:50:59Z |
+| KXHIGHCHI-26NOV30-T39 | series:KXHIGHCHI | Will the maximum temperature be <39° on Nov 30, 2026? | — | 0.0100 | 745.64 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHCHI-26NOV30-T46 | series:KXHIGHCHI | Will the maximum temperature be >46° on Nov 30, 2026? | — | 0.0100 | 1255.22 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHTATL-26NOV30-B54.5 | series:KXHIGHTATL | Will the maximum temperature be 54-55° on Nov 30, 2026? | 0.0600 | 0.1100 | 29.00 | 0.8900 | 0.9400 | 4.00 | 2026-11-30T08:50:58Z |
+| KXHIGHTATL-26NOV30-B56.5 | series:KXHIGHTATL | Will the maximum temperature be 56-57° on Nov 30, 2026? | 0.6500 | 0.6900 | 15.23 | 0.3100 | 0.3500 | 11.00 | 2026-11-30T08:50:58Z |
+| KXHIGHTATL-26NOV30-B58.5 | series:KXHIGHTATL | Will the maximum temperature be 58-59° on Nov 30, 2026? | 0.2400 | 0.2500 | 1.00 | 0.7500 | 0.7600 | 6.00 | 2026-11-30T08:50:58Z |
+| KXHIGHTATL-26NOV30-B60.5 | series:KXHIGHTATL | Will the maximum temperature be 60-61° on Nov 30, 2026? | 0.0100 | 0.0200 | 199.26 | 0.9800 | 0.9900 | 302.50 | 2026-11-30T08:50:59Z |
+| KXHIGHTATL-26NOV30-T54 | series:KXHIGHTATL | Will the maximum temperature be <54° on Nov 30, 2026? | — | 0.0100 | 41050.39 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHTATL-26NOV30-T61 | series:KXHIGHTATL | Will the maximum temperature be >61° on Nov 30, 2026? | — | 0.0100 | 453.57 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHTHOU-26NOV30-B61.5 | series:KXHIGHTHOU | Will the maximum temperature be 61-62° on Nov 30, 2026? | 0.0100 | 0.0200 | 35.00 | 0.9800 | 0.9900 | 487.80 | 2026-11-30T08:51:00Z |
+| KXHIGHTHOU-26NOV30-B63.5 | series:KXHIGHTHOU | Will the maximum temperature be 63-64° on Nov 30, 2026? | 0.4600 | 0.5200 | 8.00 | 0.4800 | 0.5400 | 3.00 | 2026-11-30T08:51:00Z |
+| KXHIGHTHOU-26NOV30-B65.5 | series:KXHIGHTHOU | Will the maximum temperature be 65-66° on Nov 30, 2026? | 0.4300 | 0.4500 | 1.00 | 0.5500 | 0.5700 | 45.00 | 2026-11-30T08:51:01Z |
+| KXHIGHTHOU-26NOV30-B67.5 | series:KXHIGHTHOU | Will the maximum temperature be 67-68° on Nov 30, 2026? | 0.0200 | 0.0300 | 10.06 | 0.9700 | 0.9800 | 146.42 | 2026-11-30T08:51:00Z |
+| KXHIGHTHOU-26NOV30-T61 | series:KXHIGHTHOU | Will the maximum temperature be <61° on Nov 30, 2026? | — | 0.0100 | 554.10 | 0.9900 | — | — | 2026-11-30T08:51:00Z |
+| KXHIGHTHOU-26NOV30-T68 | series:KXHIGHTHOU | Will the maximum temperature be >68° on Nov 30, 2026? | — | 0.0100 | 434.04 | 0.9900 | — | — | 2026-11-30T08:51:00Z |
+| KXHIGHTMIN-26NOV30-B36.5 | series:KXHIGHTMIN | Will the maximum temperature be 36-37° on Nov 30, 2026? | 0.0400 | 0.0900 | 5.01 | 0.9100 | 0.9600 | 140.00 | 2026-11-30T08:50:58Z |
+| KXHIGHTMIN-26NOV30-B38.5 | series:KXHIGHTMIN | Will the maximum temperature be 38-39° on Nov 30, 2026? | 0.6300 | 0.6400 | 138.00 | 0.3600 | 0.3700 | 6.90 | 2026-11-30T08:50:58Z |
+| KXHIGHTMIN-26NOV30-B40.5 | series:KXHIGHTMIN | Will the maximum temperature be 40-41° on Nov 30, 2026? | 0.2900 | 0.3200 | 28.00 | 0.6800 | 0.7100 | 97.00 | 2026-11-30T08:50:59Z |
+| KXHIGHTMIN-26NOV30-B42.5 | series:KXHIGHTMIN | Will the maximum temperature be 42-43° on Nov 30, 2026? | 0.0300 | 0.0400 | 26.00 | 0.9600 | 0.9700 | 70.00 | 2026-11-30T08:50:58Z |
+| KXHIGHTMIN-26NOV30-T36 | series:KXHIGHTMIN | Will the maximum temperature be <36° on Nov 30, 2026? | — | 0.0100 | 603.05 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHTMIN-26NOV30-T43 | series:KXHIGHTMIN | Will the maximum temperature be >43° on Nov 30, 2026? | — | 0.0100 | 585.00 | 0.9900 | — | — | 2026-11-30T08:50:58Z |
+| KXHIGHTOKC-26NOV30-B55.5 | series:KXHIGHTOKC | Will the maximum temperature be 55-56° on Nov 30, 2026? | 0.0500 | 0.0800 | 17.00 | 0.9200 | 0.9500 | 4.50 | 2026-11-30T08:51:01Z |
+| KXHIGHTOKC-26NOV30-B57.5 | series:KXHIGHTOKC | Will the maximum temperature be 57-58° on Nov 30, 2026? | 0.6800 | 0.6900 | 27.24 | 0.3100 | 0.3200 | 5.00 | 2026-11-30T08:51:01Z |
+| KXHIGHTOKC-26NOV30-B59.5 | series:KXHIGHTOKC | Will the maximum temperature be 59-60° on Nov 30, 2026? | 0.2200 | 0.2700 | 8.00 | 0.7300 | 0.7800 | 9.90 | 2026-11-30T08:51:01Z |
+| KXHIGHTOKC-26NOV30-B61.5 | series:KXHIGHTOKC | Will the maximum temperature be 61-62° on Nov 30, 2026? | — | 0.0100 | 567.00 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXHIGHTOKC-26NOV30-T55 | series:KXHIGHTOKC | Will the maximum temperature be <55° on Nov 30, 2026? | — | 0.0100 | 209.00 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXHIGHTOKC-26NOV30-T62 | series:KXHIGHTOKC | Will the maximum temperature be >62° on Nov 30, 2026? | — | 0.0100 | 1323.70 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXHIGHTPHX-26NOV30-B74.5 | series:KXHIGHTPHX | Will the maximum temperature be 74-75° on Nov 30, 2026? | 0.3200 | 0.3500 | 1.00 | 0.6500 | 0.6800 | 47.00 | 2026-11-30T08:51:02Z |
+| KXHIGHTPHX-26NOV30-B76.5 | series:KXHIGHTPHX | Will the maximum temperature be 76-77° on Nov 30, 2026? | 0.6000 | 0.6100 | 100.00 | 0.3900 | 0.4000 | 1.01 | 2026-11-30T08:51:01Z |
+| KXHIGHTPHX-26NOV30-B78.5 | series:KXHIGHTPHX | Will the maximum temperature be 78-79° on Nov 30, 2026? | 0.0300 | 0.0400 | 112.00 | 0.9600 | 0.9700 | 8.00 | 2026-11-30T08:51:01Z |
+| KXHIGHTPHX-26NOV30-B80.5 | series:KXHIGHTPHX | Will the maximum temperature be 80-81° on Nov 30, 2026? | — | 0.0100 | 1172.55 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTPHX-26NOV30-T74 | series:KXHIGHTPHX | Will the maximum temperature be <74° on Nov 30, 2026? | 0.0100 | 0.0200 | 643.63 | 0.9800 | 0.9900 | 707.00 | 2026-11-30T08:51:01Z |
+| KXHIGHTPHX-26NOV30-T81 | series:KXHIGHTPHX | Will the maximum temperature be >81° on Nov 30, 2026? | — | 0.0100 | 1597.55 | 0.9900 | — | — | 2026-11-30T08:51:01Z |
+| KXHIGHTSAN-26NOV29-B71.5 | series:KXHIGHTSAN | Will the maximum temperature be 71-72° on Nov 29, 2026? | 0.9900 | — | — | — | 0.0100 | 1966.06 | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV29-B73.5 | series:KXHIGHTSAN | Will the maximum temperature be 73-74° on Nov 29, 2026? | — | 0.0100 | 1720.95 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV29-T78 | series:KXHIGHTSAN | Will the maximum temperature be >78° on Nov 29, 2026? | — | 0.0100 | 5086.74 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV30-B70.5 | series:KXHIGHTSAN | Will the maximum temperature be 70-71° on Nov 30, 2026? | 0.5200 | 0.6000 | 8.00 | 0.4000 | 0.4800 | 4.00 | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV30-B72.5 | series:KXHIGHTSAN | Will the maximum temperature be 72-73° on Nov 30, 2026? | 0.1200 | 0.2000 | 15.00 | 0.8000 | 0.8800 | 11.00 | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV30-T70 | series:KXHIGHTSAN | Will the maximum temperature be <70° on Nov 30, 2026? | 0.1300 | 0.1700 | 3.00 | 0.8300 | 0.8700 | 3.00 | 2026-11-30T08:51:02Z |
+| KXHIGHTSAN-26NOV30-T77 | series:KXHIGHTSAN | Will the maximum temperature be >77° on Nov 30, 2026? | — | 0.0100 | 262.57 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTSFO-26NOV29-B64.5 | series:KXHIGHTSFO | Will the maximum temperature be 64-65° on Nov 29, 2026? | — | 0.0100 | 42543.91 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTSFO-26NOV29-B66.5 | series:KXHIGHTSFO | Will the maximum temperature be 66-67° on Nov 29, 2026? | — | 0.0100 | 44318.49 | 0.9900 | — | — | 2026-11-30T08:51:03Z |
+| KXHIGHTSFO-26NOV29-T62 | series:KXHIGHTSFO | Will the maximum temperature be <62° on Nov 29, 2026? | — | 0.0100 | 52798.79 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXHIGHTSFO-26NOV30-B59.5 | series:KXHIGHTSFO | Will the maximum temperature be 59-60° on Nov 30, 2026? | — | 0.0100 | 76961.00 | 0.9900 | — | — | 2026-11-30T08:51:03Z |
+| KXHIGHTSFO-26NOV30-B61.5 | series:KXHIGHTSFO | Will the maximum temperature be 61-62° on Nov 30, 2026? | 0.4500 | 0.4900 | 8.00 | 0.5100 | 0.5500 | 0.46 | 2026-11-30T08:51:03Z |
+| KXHIGHTSFO-26NOV30-B63.5 | series:KXHIGHTSFO | Will the maximum temperature be 63-64° on Nov 30, 2026? | 0.5200 | 0.5300 | 122.00 | 0.4700 | 0.4800 | 6.01 | 2026-11-30T08:51:03Z |
+| KXHIGHTSFO-26NOV30-T66 | series:KXHIGHTSFO | Will the maximum temperature be >66° on Nov 30, 2026? | — | 0.0100 | 601.57 | 0.9900 | — | — | 2026-11-30T08:51:02Z |
+| KXLOWTCHI-26NOV30-B24.5 | series:KXLOWTCHI | Will the minimum temperature be 24-25° on Nov 30, 2026? | — | 0.0100 | 331.57 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXLOWTCHI-26NOV30-B26.5 | series:KXLOWTCHI | Will the minimum temperature be 26-27° on Nov 30, 2026? | — | 0.0200 | 73.00 | 0.9800 | — | — | 2026-11-30T08:50:59Z |
+| KXLOWTCHI-26NOV30-B28.5 | series:KXLOWTCHI | Will the minimum temperature be 28-29° on Nov 30, 2026? | 0.0600 | 0.1700 | 10.00 | 0.8300 | 0.9400 | 6.54 | 2026-11-30T08:50:59Z |
+| KXLOWTCHI-26NOV30-B30.5 | series:KXLOWTCHI | Will the minimum temperature be 30-31° on Nov 30, 2026? | 0.2700 | 0.6700 | 10.00 | 0.3300 | 0.7300 | 10.00 | 2026-11-30T08:50:59Z |
+| KXLOWTCHI-26NOV30-T24 | series:KXLOWTCHI | Will the minimum temperature be <24° on Nov 30, 2026? | — | 0.0100 | 160.82 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXLOWTCHI-26NOV30-T31 | series:KXLOWTCHI | Will the minimum temperature be >31° on Nov 30, 2026? | 0.2300 | 0.5500 | 10.00 | 0.4500 | 0.7700 | 10.00 | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-B24.5 | series:KXLOWTDEN | Will the minimum temperature be 24-25° on Nov 30, 2026? | 0.0500 | 0.2400 | 4.00 | 0.7600 | 0.9500 | 1.01 | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-B26.5 | series:KXLOWTDEN | Will the minimum temperature be 26-27° on Nov 30, 2026? | 0.7300 | 0.9100 | 1.00 | 0.0900 | 0.2700 | 2.00 | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-B28.5 | series:KXLOWTDEN | Will the minimum temperature be 28-29° on Nov 30, 2026? | — | 0.0100 | 5232.57 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-B30.5 | series:KXLOWTDEN | Will the minimum temperature be 30-31° on Nov 30, 2026? | — | 0.0100 | 7431.96 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-T24 | series:KXLOWTDEN | Will the minimum temperature be <24° on Nov 30, 2026? | 0.0800 | 0.2700 | 1.00 | 0.7300 | 0.9200 | 8.00 | 2026-11-30T08:50:59Z |
+| KXLOWTDEN-26NOV30-T31 | series:KXLOWTDEN | Will the minimum temperature be >31° on Nov 30, 2026? | — | 0.0100 | 7831.24 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-ABQ | series:KXRAIN | Will it rain in Albuquerque on Nov 30, 2026? | — | 0.0100 | 3440.49 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-AUS | series:KXRAIN | Will it rain in Austin on Nov 30, 2026? | — | 0.0100 | 7544.49 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-BOS | series:KXRAIN | Will it rain in Boston on Nov 30, 2026? | 0.9900 | — | — | — | 0.0100 | 25520.00 | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-DAL | series:KXRAIN | Will it rain in Dallas on Nov 30, 2026? | — | 0.0100 | 4538.00 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-OKC | series:KXRAIN | Will it rain in Oklahoma City on Nov 30, 2026? | — | 0.0100 | 4635.13 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-PIT | series:KXRAIN | Will it rain in Pittsburgh on Nov 30, 2026? | 0.9900 | — | — | — | 0.0100 | 82977.00 | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-PVD | series:KXRAIN | Will it rain in Providence on Nov 30, 2026? | 0.9900 | — | — | — | 0.0100 | 25520.00 | 2026-11-30T08:50:59Z |
+| KXRAIN-26NOV30-SATX | series:KXRAIN | Will it rain in San Antonio on Nov 30, 2026? | — | 0.0100 | 7344.07 | 0.9900 | — | — | 2026-11-30T08:50:59Z |
+| KXTRUMPNOMNUM-26NOV29-T1 | series:KXTRUMPNOMNUM | Will there be at least 1 presidential nomination sent to the Sena | 0.8800 | 0.8900 | 3081.18 | 0.1100 | 0.1200 | 3980.19 | 2026-11-30T08:51:01Z |
+| KXTRUMPNOMNUM-26NOV29-T10 | series:KXTRUMPNOMNUM | Will there be at least 10 presidential nominations sent to the Se | 0.2100 | 0.2500 | 1633.22 | 0.7500 | 0.7900 | 4674.67 | 2026-11-30T08:51:02Z |
+| KXTRUMPNOMNUM-26NOV29-T20 | series:KXTRUMPNOMNUM | Will there be at least 20 presidential nominations sent to the Se | 0.0800 | 0.0900 | 6768.01 | 0.9100 | 0.9200 | 2214.00 | 2026-11-30T08:51:01Z |
+| KXTRUMPNOMNUM-26NOV29-T40 | series:KXTRUMPNOMNUM | Will there be at least 40 presidential nominations sent to the Se | 0.0300 | 0.0400 | 13631.76 | 0.9600 | 0.9700 | 5675.00 | 2026-11-30T08:51:02Z |
+| KXTRUMPNOMNUM-26NOV29-T5 | series:KXTRUMPNOMNUM | Will there be at least 5 presidential nominations sent to the Sen | 0.4900 | 0.5300 | 3638.52 | 0.4700 | 0.5100 | 3505.56 | 2026-11-30T08:51:02Z |
+| KXTRUMPVH-26DEC04-T36.3 | series:KXTRUMPVH | Will Donald Trump's VoteHub approval polling average be above 36. | 0.1400 | 0.1500 | 3360.99 | 0.8500 | 0.8600 | 13225.00 | 2026-11-30T08:51:02Z |
+| KXUSCPIYEAR-29FEB01-T6.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2028 be  | 0.0100 | 0.1100 | 100.00 | 0.8900 | 0.9900 | 100.00 | 2026-11-30T08:50:59Z |
+| KXUSCPIYEAR-30FEB01-T1.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2029 be  | 0.6800 | 0.8800 | 100.00 | 0.1200 | 0.3200 | 100.00 | 2026-11-30T08:50:59Z |
+| KXUSCPIYEAR-31FEB01-T2.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.4400 | 0.5400 | 100.00 | 0.4600 | 0.5600 | 100.00 | 2026-11-30T08:50:59Z |
+| KXUSCPIYEAR-32FEB01-T0.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2031 be  | 0.8900 | 0.9900 | 100.00 | 0.0100 | 0.1100 | 100.00 | 2026-11-30T08:50:59Z |
+| KXUSCPIYEAR-33FEB01-T6.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2032 be  | 0.0100 | 0.1100 | 100.00 | 0.8900 | 0.9900 | 100.00 | 2026-11-30T08:50:59Z |
+| KXUSCPIYEAR-34FEB01-T4.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2033 be  | 0.0600 | 0.1600 | 100.00 | 0.8400 | 0.9400 | 100.00 | 2026-11-30T08:51:00Z |
+| KXUSCPIYEAR-35FEB01-T2.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2034 be  | 0.6000 | 0.7000 | 100.00 | 0.3000 | 0.4000 | 100.00 | 2026-11-30T08:50:59Z |
 
 Full machine-readable data: [`latest.json`](latest.json).
