@@ -1,19 +1,17 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-06T02:42:25Z
+Feed generated (UTC): 2026-12-06T10:56:22Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXSTEAMTOPSELLER-26DEC08-WAR` | 16 | 94 / 95 | 5 / 6 |
-| 2 | `KXRT-DUNE-82` | 15 | 46 / 47 | 53 / 54 |
-| 3 | `KXPS6-26-DEC31` | 14 | 1 / 3 | 97 / 99 |
-| 4 | `KXOSCARNOMSPLAY-27-DIG` | 12 | 19 / 21 | 79 / 81 |
-| 5 | `KXBILLBOARDRUNNERUPALBUM-26DEC12-YOU` | 9 | 86 / 97 | 3 / 14 |
-| 6 | `KXSTEAMTOPSELLER-26DEC08-ROB` | 14 | 1 / 2 | 98 / 99 |
-| 7 | `KXRT-AVE-85` | 15 | 26 / 27 | 73 / 74 |
-| 8 | `KXOSCARNOMSPLAY-27-POS` | 10 | 54 / 59 | 41 / 46 |
-| 9 | `KXRT-ZER-80` | 15 | 1 / 3 | 97 / 99 |
-| 10 | `KXRT-ART-90` | 14 | 28 / 29 | 71 / 72 |
-| 11 | `KXRT-CHI-45` | 12 | 73 / 74 | 26 / 27 |
+| 1 | `KXRT-ZER-70` | 15 | 7 / 9 | 91 / 93 |
+| 2 | `KXPS6-26-DEC31` | 14 | 1 / 3 | 97 / 99 |
+| 3 | `KXSTEAMTOPSELLER-26DEC08-ROB` | 14 | 1 / 3 | 97 / 99 |
+| 4 | `KXOSCARNOMSPLAY-27-APL` | 7 | 1 / 4 | 96 / 99 |
+| 5 | `KXRT-AVE-75` | 14 | 61 / 62 | 38 / 39 |
+| 6 | `KXOSCARNOMSPLAY-27-FAT` | 7 | 1 / 5 | 95 / 99 |
+| 7 | `KXRT-DUNE-82` | 13 | 47 / 51 | 49 / 53 |
+| 8 | `KXRT-CHI-50` | 13 | 66 / 67 | 33 / 34 |
+| 9 | `KXRT-JUM-70` | 13 | 20 / 21 | 79 / 80 |
