@@ -1,113 +1,107 @@
 # Kalshi public order-book snapshots (v2)
 
-Updated UTC: **2026-12-07T01:14:56Z** · Books: **101** of **101** selected · Warnings: **0**
+Updated UTC: **2026-12-07T09:59:21Z** · Books: **95** of **95** selected · Warnings: **0**
 
 > Research snapshots only: no live execution guarantee. Recheck market status, fees and settlement rules before placing any order.
 
-**Coverage by series:** CONTROLS: 2, KXAMSAVO: 7, KXAPRPOTUS: 7, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCHI: 10, KXHIGHTATL: 10, KXHIGHTHOU: 7, KXHIGHTMIN: 10, KXLOWTCHI: 6, KXLOWTDEN: 6, KXRAIN: 8, KXRAINWKND: 8, KXUSCPIYEAR: 7, KXUSGASCPI: 7
+**Coverage by series:** CONTROLS: 2, KXAMSAVO: 7, KXAPRPOTUS: 7, KXCPI: 7, KXCPICOMBO: 7, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCHI: 6, KXHIGHTATL: 6, KXHIGHTHOU: 6, KXHIGHTMIN: 6, KXLOWTCHI: 6, KXLOWTDEN: 6, KXRAIN: 8, KXTRUMPACTD: 2, KXTRUMPNOMNUM: 5, KXTRUMPVH: 1, KXUSCPIYEAR: 7
 
 | Ticker | Reason | Contract | YES bid | YES ask | YES ask size | NO bid | NO ask | NO ask size | Observed UTC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
-| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8900 | 0.9000 | 11590.02 | 0.1000 | 0.1100 | 3731.42 | 2026-12-07T01:14:54Z |
-| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 12170.54 | 0.8900 | 0.9000 | 20108.91 | 2026-12-07T01:14:54Z |
-| KXAMSAVO-26DEC11-T0.85 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.8500 | 0.9500 | 200.00 | 0.0500 | 0.1500 | 200.00 | 2026-12-07T01:14:55Z |
-| KXAMSAVO-26DEC11-T0.90 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.8000 | 0.9000 | 200.00 | 0.1000 | 0.2000 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAMSAVO-26DEC11-T0.95 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.7100 | 0.8100 | 200.00 | 0.1900 | 0.2900 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAMSAVO-26DEC11-T1.00 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.5900 | 0.6900 | 200.00 | 0.3100 | 0.4100 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAMSAVO-26DEC11-T1.05 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.4400 | 0.5400 | 200.00 | 0.4600 | 0.5600 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAMSAVO-26DEC11-T1.10 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.2300 | 0.3300 | 200.00 | 0.6700 | 0.7700 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAMSAVO-26DEC11-T1.15 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.1600 | 0.2600 | 200.00 | 0.7400 | 0.8400 | 200.00 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-37.5 | series:KXAPRPOTUS | Will the President's approval rating be between 37.4 and 37.6 acc | 0.0400 | 0.0500 | 16814.39 | 0.9500 | 0.9600 | 19405.10 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-37.8 | series:KXAPRPOTUS | Will the President's approval rating be between 37.7 and 37.9 acc | 0.1400 | 0.1500 | 5869.00 | 0.8500 | 0.8600 | 4266.00 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-38.1 | series:KXAPRPOTUS | Will the President's approval rating be between 38.0 and 38.2 acc | 0.2000 | 0.2100 | 6800.00 | 0.7900 | 0.8000 | 6557.00 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-38.4 | series:KXAPRPOTUS | Will the President's approval rating be between 38.3 and 38.5 acc | 0.2500 | 0.2600 | 6525.00 | 0.7400 | 0.7500 | 6213.29 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-38.7 | series:KXAPRPOTUS | Will the President's approval rating be between 38.6 and 38.8 acc | 0.1600 | 0.1700 | 5023.00 | 0.8300 | 0.8400 | 8096.20 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-39.0 | series:KXAPRPOTUS | Will the President's approval rating be between 38.9 and 39.1 acc | 0.1000 | 0.1100 | 1655.81 | 0.8900 | 0.9000 | 12527.00 | 2026-12-07T01:14:56Z |
-| KXAPRPOTUS-26DEC11-39.2 | series:KXAPRPOTUS | Will the President's approval rating be above 39.1 according to R | 0.0600 | 0.0900 | 4685.00 | 0.9100 | 0.9400 | 16785.11 | 2026-12-07T01:14:56Z |
-| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0080 | 0.0390 | 0.48 | 0.9610 | 0.9920 | 125.82 | 2026-12-07T01:14:56Z |
-| KXFEDGOVNOM-27-CWAL | series:KXFEDGOVNOM | Will Trump nominate Christopher Waller as a member of the Board o | 0.0020 | 0.0300 | 10020.34 | 0.9700 | 0.9980 | 8789.41 | 2026-12-07T01:14:55Z |
-| KXFEDGOVNOM-27-JSHE | series:KXFEDGOVNOM | Will Trump nominate Judy Shelton as a member of the Board of Gove | 0.0110 | 0.0500 | 1500.00 | 0.9500 | 0.9890 | 353.82 | 2026-12-07T01:14:55Z |
-| KXFEDGOVNOM-27-SMIR | series:KXFEDGOVNOM | Will Trump nominate Stephen Miran as a member of the Board of Gov | 0.0030 | 0.0380 | 30.00 | 0.9620 | 0.9970 | 47.54 | 2026-12-07T01:14:55Z |
-| KXFEDGOVNOM-29-27FEB01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.1200 | 0.1900 | 5.00 | 0.8100 | 0.8800 | 5.00 | 2026-12-07T01:14:56Z |
-| KXFEDGOVNOM-29-27OCT01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.5300 | 0.6100 | 200.00 | 0.3900 | 0.4700 | 5.00 | 2026-12-07T01:14:55Z |
-| KXHIGHCHI-26DEC06-B52.5 | series:KXHIGHCHI | Will the maximum temperature be 52-53° on Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 5178.84 | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC06-B54.5 | series:KXHIGHCHI | Will the maximum temperature be 54-55° on Dec 6, 2026? | — | 0.0100 | 5456.92 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC06-B56.5 | series:KXHIGHCHI | Will the maximum temperature be 56-57° on Dec 6, 2026? | — | 0.0100 | 3765.17 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC06-B58.5 | series:KXHIGHCHI | Will the maximum temperature be 58-59° on Dec 6, 2026? | — | 0.0100 | 7483.11 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC06-T59 | series:KXHIGHCHI | Will the maximum temperature be >59° on Dec 6, 2026? | — | 0.0100 | 7068.44 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC07-B39.5 | series:KXHIGHCHI | Will the maximum temperature be 39-40° on Dec 7, 2026? | 0.1000 | 0.1100 | 73.99 | 0.8900 | 0.9000 | 7.01 | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC07-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Dec 7, 2026? | 0.5600 | 0.5900 | 33.00 | 0.4100 | 0.4400 | 9.00 | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC07-B45.5 | series:KXHIGHCHI | Will the maximum temperature be 45-46° on Dec 7, 2026? | 0.0100 | 0.0200 | 41.06 | 0.9800 | 0.9900 | 274.01 | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC07-T39 | series:KXHIGHCHI | Will the maximum temperature be <39° on Dec 7, 2026? | 0.0100 | 0.0200 | 506.63 | 0.9800 | 0.9900 | 556.01 | 2026-12-07T01:14:53Z |
-| KXHIGHCHI-26DEC07-T46 | series:KXHIGHCHI | Will the maximum temperature be >46° on Dec 7, 2026? | — | 0.0100 | 809.32 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC06-B71.5 | series:KXHIGHTATL | Will the maximum temperature be 71-72° on Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 1397.49 | 2026-12-07T01:14:54Z |
-| KXHIGHTATL-26DEC06-B73.5 | series:KXHIGHTATL | Will the maximum temperature be 73-74° on Dec 6, 2026? | — | 0.0100 | 1547.00 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC06-B75.5 | series:KXHIGHTATL | Will the maximum temperature be 75-76° on Dec 6, 2026? | — | 0.0100 | 2576.91 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC06-B77.5 | series:KXHIGHTATL | Will the maximum temperature be 77-78° on Dec 6, 2026? | — | 0.0100 | 2501.63 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXHIGHTATL-26DEC06-T78 | series:KXHIGHTATL | Will the maximum temperature be >78° on Dec 6, 2026? | — | 0.0100 | 6647.80 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC07-B66.5 | series:KXHIGHTATL | Will the maximum temperature be 66-67° on Dec 7, 2026? | 0.1200 | 0.1500 | 7.00 | 0.8500 | 0.8800 | 1.80 | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC07-B68.5 | series:KXHIGHTATL | Will the maximum temperature be 68-69° on Dec 7, 2026? | 0.5100 | 0.5600 | 9.00 | 0.4400 | 0.4900 | 34.00 | 2026-12-07T01:14:53Z |
-| KXHIGHTATL-26DEC07-B72.5 | series:KXHIGHTATL | Will the maximum temperature be 72-73° on Dec 7, 2026? | 0.0100 | 0.0200 | 123.05 | 0.9800 | 0.9900 | 16.00 | 2026-12-07T01:14:54Z |
-| KXHIGHTATL-26DEC07-T66 | series:KXHIGHTATL | Will the maximum temperature be <66° on Dec 7, 2026? | — | 0.0100 | 3138.82 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXHIGHTATL-26DEC07-T73 | series:KXHIGHTATL | Will the maximum temperature be >73° on Dec 7, 2026? | — | 0.0100 | 1014.67 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXHIGHTHOU-26DEC06-B80.5 | series:KXHIGHTHOU | Will the maximum temperature be 80-81° on Dec 6, 2026? | — | 0.0100 | 8353.91 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC06-B82.5 | series:KXHIGHTHOU | Will the maximum temperature be 82-83° on Dec 6, 2026? | — | 0.0100 | 7874.56 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC06-T76 | series:KXHIGHTHOU | Will the maximum temperature be <76° on Dec 6, 2026? | — | 0.0100 | 53640.11 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC06-T83 | series:KXHIGHTHOU | Will the maximum temperature be >83° on Dec 6, 2026? | — | 0.0100 | 11743.94 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC07-B60.5 | series:KXHIGHTHOU | Will the maximum temperature be 60-61° on Dec 7, 2026? | 0.4000 | 0.4300 | 37.00 | 0.5700 | 0.6000 | 11.00 | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC07-B64.5 | series:KXHIGHTHOU | Will the maximum temperature be 64-65° on Dec 7, 2026? | 0.0400 | 0.0500 | 2.00 | 0.9500 | 0.9600 | 29.01 | 2026-12-07T01:14:56Z |
-| KXHIGHTHOU-26DEC07-B66.5 | series:KXHIGHTHOU | Will the maximum temperature be 66-67° on Dec 7, 2026? | 0.0100 | 0.0200 | 116.05 | 0.9800 | 0.9900 | 13.00 | 2026-12-07T01:14:56Z |
-| KXHIGHTMIN-26DEC06-B42.5 | series:KXHIGHTMIN | Will the maximum temperature be 42-43° on Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 3598.95 | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC06-B44.5 | series:KXHIGHTMIN | Will the maximum temperature be 44-45° on Dec 6, 2026? | — | 0.0100 | 2436.94 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC06-B46.5 | series:KXHIGHTMIN | Will the maximum temperature be 46-47° on Dec 6, 2026? | — | 0.0100 | 2648.71 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC06-T40 | series:KXHIGHTMIN | Will the maximum temperature be <40° on Dec 6, 2026? | — | 0.0100 | 20919.68 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC06-T47 | series:KXHIGHTMIN | Will the maximum temperature be >47° on Dec 6, 2026? | — | 0.0100 | 5625.67 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC07-B41.5 | series:KXHIGHTMIN | Will the maximum temperature be 41-42° on Dec 7, 2026? | 0.0600 | 0.0700 | 103.00 | 0.9300 | 0.9400 | 1.01 | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC07-B45.5 | series:KXHIGHTMIN | Will the maximum temperature be 45-46° on Dec 7, 2026? | 0.4600 | 0.5100 | 1.00 | 0.4900 | 0.5400 | 15.00 | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC07-B47.5 | series:KXHIGHTMIN | Will the maximum temperature be 47-48° on Dec 7, 2026? | 0.0300 | 0.0400 | 82.00 | 0.9600 | 0.9700 | 76.00 | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC07-T41 | series:KXHIGHTMIN | Will the maximum temperature be <41° on Dec 7, 2026? | 0.0100 | 0.0200 | 525.62 | 0.9800 | 0.9900 | 51.01 | 2026-12-07T01:14:53Z |
-| KXHIGHTMIN-26DEC07-T48 | series:KXHIGHTMIN | Will the maximum temperature be >48° on Dec 7, 2026? | — | 0.0100 | 336.00 | 0.9900 | — | — | 2026-12-07T01:14:53Z |
-| KXLOWTCHI-26DEC06-B38.5 | series:KXLOWTCHI | Will the minimum temperature be 38-39° on Dec 6, 2026? | 0.3800 | 0.4100 | 22.00 | 0.5900 | 0.6200 | 59.00 | 2026-12-07T01:14:55Z |
-| KXLOWTCHI-26DEC06-B40.5 | series:KXLOWTCHI | Will the minimum temperature be 40-41° on Dec 6, 2026? | 0.1100 | 0.1700 | 5.00 | 0.8300 | 0.8900 | 1.00 | 2026-12-07T01:14:55Z |
-| KXLOWTCHI-26DEC06-B42.5 | series:KXLOWTCHI | Will the minimum temperature be 42-43° on Dec 6, 2026? | — | 0.0100 | 202.00 | 0.9900 | — | — | 2026-12-07T01:14:55Z |
-| KXLOWTCHI-26DEC07-B26.5 | series:KXLOWTCHI | Will the minimum temperature be 26-27° on Dec 7, 2026? | — | 0.0100 | 450.01 | 0.9900 | — | — | 2026-12-07T01:14:55Z |
-| KXLOWTCHI-26DEC07-B28.5 | series:KXLOWTCHI | Will the minimum temperature be 28-29° on Dec 7, 2026? | 0.0100 | 0.0500 | 25.00 | 0.9500 | 0.9900 | 130.02 | 2026-12-07T01:14:55Z |
-| KXLOWTCHI-26DEC07-B32.5 | series:KXLOWTCHI | Will the minimum temperature be 32-33° on Dec 7, 2026? | 0.5400 | 0.6000 | 45.00 | 0.4000 | 0.4600 | 8.00 | 2026-12-07T01:14:55Z |
-| KXLOWTDEN-26DEC06-B22.5 | series:KXLOWTDEN | Will the minimum temperature be 22-23° on Dec 6, 2026? | 0.0400 | 0.0900 | 10.00 | 0.9100 | 0.9600 | 19.00 | 2026-12-07T01:14:55Z |
-| KXLOWTDEN-26DEC06-B24.5 | series:KXLOWTDEN | Will the minimum temperature be 24-25° on Dec 6, 2026? | — | 0.0100 | 17811.61 | 0.9900 | — | — | 2026-12-07T01:14:55Z |
-| KXLOWTDEN-26DEC06-T18 | series:KXLOWTDEN | Will the minimum temperature be <18° on Dec 6, 2026? | 0.3500 | 0.4400 | 10.23 | 0.5600 | 0.6500 | 5.00 | 2026-12-07T01:14:54Z |
-| KXLOWTDEN-26DEC07-B10.5 | series:KXLOWTDEN | Will the minimum temperature be 10-11° on Dec 7, 2026? | — | 0.0600 | 5.00 | 0.9400 | — | — | 2026-12-07T01:14:55Z |
-| KXLOWTDEN-26DEC07-B14.5 | series:KXLOWTDEN | Will the minimum temperature be 14-15° on Dec 7, 2026? | 0.1500 | 0.2200 | 5.00 | 0.7800 | 0.8500 | 35.00 | 2026-12-07T01:14:54Z |
-| KXLOWTDEN-26DEC07-T17 | series:KXLOWTDEN | Will the minimum temperature be >17° on Dec 7, 2026? | 0.1900 | 0.3900 | 25.00 | 0.6100 | 0.8100 | 10.00 | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC06-EWR | series:KXRAIN | Will it rain in Newark on Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 1756.00 | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC06-LAX | series:KXRAIN | Will it rain in Los Angeles on Dec 6, 2026? | — | 0.0100 | 31932.37 | 0.9900 | — | — | 2026-12-07T01:14:55Z |
-| KXRAIN-26DEC06-SFO | series:KXRAIN | Will it rain in San Francisco on Dec 6, 2026? | — | 0.0100 | 32125.97 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC06-TTN | series:KXRAIN | Will it rain in Trenton on Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 3748.00 | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC07-CLL | series:KXRAIN | Will it rain in College Station on Dec 7, 2026? | — | 0.0100 | 28428.48 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC07-NYC | series:KXRAIN | Will it rain in New York City on Dec 7, 2026? | 0.9900 | — | — | — | 0.0100 | 13965.00 | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC07-SGF | series:KXRAIN | Will it rain in Springfield on Dec 7, 2026? | — | 0.0100 | 3428.48 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXRAIN-26DEC07-STL | series:KXRAIN | Will it rain in St. Louis on Dec 7, 2026? | — | 0.0100 | 3427.48 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-AUS | series:KXRAINWKND | Will it rain in Austin between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 56878.99 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-CMH | series:KXRAINWKND | Will it rain in Columbus between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 50609.13 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-EWR | series:KXRAINWKND | Will it rain in Newark between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 65709.13 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-LEX | series:KXRAINWKND | Will it rain in Lexington between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 51703.00 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-MIN | series:KXRAINWKND | Will it rain in Minneapolis between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 49474.62 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-SEA | series:KXRAINWKND | Will it rain in Seattle between Dec 5 and Dec 6, 2026? | 0.1600 | 0.2300 | 18.50 | 0.7700 | 0.8400 | 5.00 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-SGF | series:KXRAINWKND | Will it rain in Springfield between Dec 5 and Dec 6, 2026? | 0.9900 | — | — | — | 0.0100 | 56071.49 | 2026-12-07T01:14:54Z |
-| KXRAINWKND-26DEC05-WPB | series:KXRAINWKND | Will it rain in West Palm Beach between Dec 5 and Dec 6, 2026? | — | 0.0100 | 10675.00 | 0.9900 | — | — | 2026-12-07T01:14:54Z |
-| KXUSCPIYEAR-28FEB01-T5.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2027 be  | 0.0100 | 0.0500 | 14.00 | 0.9500 | 0.9900 | 140.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-29FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2028 be  | 0.8800 | 0.9700 | 100.00 | 0.0300 | 0.1200 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-30FEB01-T1.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2029 be  | 0.7600 | 0.9500 | 5.00 | 0.0500 | 0.2400 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-31FEB01-T0.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.8900 | 0.9900 | 100.00 | 0.0100 | 0.1100 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-32FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2031 be  | 0.8700 | 0.9700 | 100.00 | 0.0300 | 0.1300 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-36FEB01-T5.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2035 be  | 0.0400 | 0.1400 | 100.00 | 0.8600 | 0.9600 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSCPIYEAR-37FEB01-T6.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2036 be  | 0.0200 | 0.1200 | 100.00 | 0.8800 | 0.9800 | 100.00 | 2026-12-07T01:14:55Z |
-| KXUSGASCPI-26DEC10-T342 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | 0.9600 | — | — | — | 0.0400 | 113.00 | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T346 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | 0.9800 | 0.9900 | 100.00 | 0.0100 | 0.0200 | 520.00 | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T352 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | 0.0100 | 0.0300 | 327.00 | 0.9700 | 0.9900 | 100.00 | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T354 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | — | 0.0100 | 500.00 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T356 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | — | 0.0300 | 307.00 | 0.9700 | — | — | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T360 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | — | 0.0100 | 2503.00 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
-| KXUSGASCPI-26DEC10-T364 | series:KXUSGASCPI | Will Gasoline (All Types) in U.S. City Average for November 2026  | — | 0.0100 | 100.00 | 0.9900 | — | — | 2026-12-07T01:14:56Z |
+| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8900 | 0.9000 | 11376.31 | 0.1000 | 0.1100 | 3531.69 | 2026-12-07T09:59:17Z |
+| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 12657.87 | 0.8900 | 0.9000 | 20705.70 | 2026-12-07T09:59:18Z |
+| KXAMSAVO-26DEC11-T0.80 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.9100 | 0.9900 | 225.00 | 0.0100 | 0.0900 | 214.00 | 2026-12-07T09:59:19Z |
+| KXAMSAVO-26DEC11-T1.00 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.5900 | 0.6900 | 200.00 | 0.3100 | 0.4100 | 200.00 | 2026-12-07T09:59:19Z |
+| KXAMSAVO-26DEC11-T1.05 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.4400 | 0.5400 | 200.00 | 0.4600 | 0.5600 | 200.00 | 2026-12-07T09:59:20Z |
+| KXAMSAVO-26DEC11-T1.10 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.2300 | 0.3300 | 200.00 | 0.6700 | 0.7700 | 200.00 | 2026-12-07T09:59:20Z |
+| KXAMSAVO-26DEC11-T1.15 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.1600 | 0.2600 | 200.00 | 0.7400 | 0.8400 | 200.00 | 2026-12-07T09:59:19Z |
+| KXAMSAVO-26DEC11-T1.20 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.1100 | 0.1900 | 4.00 | 0.8100 | 0.8900 | 4.00 | 2026-12-07T09:59:19Z |
+| KXAMSAVO-26DEC11-T1.50 | series:KXAMSAVO | Will “This Week” weighted average advertised price for Avocados,  | 0.1000 | 0.1200 | 200.99 | 0.8800 | 0.9000 | 0.10 | 2026-12-07T09:59:20Z |
+| KXAPRPOTUS-26DEC11-37.3 | series:KXAPRPOTUS | Will the President's approval rating be below 37.4 according to R | 0.0400 | 0.0500 | 3866.06 | 0.9500 | 0.9600 | 19104.02 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-37.5 | series:KXAPRPOTUS | Will the President's approval rating be between 37.4 and 37.6 acc | 0.0400 | 0.0500 | 14924.00 | 0.9500 | 0.9600 | 12111.77 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-38.1 | series:KXAPRPOTUS | Will the President's approval rating be between 38.0 and 38.2 acc | 0.2000 | 0.2100 | 6218.39 | 0.7900 | 0.8000 | 2348.50 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-38.4 | series:KXAPRPOTUS | Will the President's approval rating be between 38.3 and 38.5 acc | 0.2500 | 0.2600 | 4217.90 | 0.7400 | 0.7500 | 2893.00 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-38.7 | series:KXAPRPOTUS | Will the President's approval rating be between 38.6 and 38.8 acc | 0.1600 | 0.1700 | 5727.90 | 0.8300 | 0.8400 | 6629.00 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-39.0 | series:KXAPRPOTUS | Will the President's approval rating be between 38.9 and 39.1 acc | 0.1000 | 0.1100 | 4041.21 | 0.8900 | 0.9000 | 9151.90 | 2026-12-07T09:59:19Z |
+| KXAPRPOTUS-26DEC11-39.2 | series:KXAPRPOTUS | Will the President's approval rating be above 39.1 according to R | 0.0600 | 0.0800 | 2424.00 | 0.9200 | 0.9400 | 20.00 | 2026-12-07T09:59:19Z |
+| KXCPI-26DEC-T-0.1 | series:KXCPI | Will CPI rise more than -0.1% in December 2026? | 0.7600 | 0.7700 | 27.00 | 0.2300 | 0.2400 | 177.00 | 2026-12-07T09:59:20Z |
+| KXCPI-26DEC-T0.3 | series:KXCPI | Will CPI rise more than 0.3% in December 2026? | 0.0900 | 0.1000 | 278.01 | 0.9000 | 0.9100 | 600.00 | 2026-12-07T09:59:20Z |
+| KXCPI-26DEC-T0.7 | series:KXCPI | Will CPI rise more than 0.7% in December 2026? | 0.0200 | 0.0300 | 5859.01 | 0.9700 | 0.9800 | 24821.01 | 2026-12-07T09:59:20Z |
+| KXCPI-26NOV-T-0.2 | series:KXCPI | Will CPI rise more than -0.2% in November 2026? | 0.7200 | 0.7300 | 3973.00 | 0.2700 | 0.2800 | 1007.00 | 2026-12-07T09:59:20Z |
+| KXCPI-26NOV-T0.2 | series:KXCPI | Will CPI rise more than 0.2% in November 2026? | — | 0.0100 | 2066.29 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPI-26NOV-T0.3 | series:KXCPI | Will CPI rise more than 0.3% in November 2026? | — | 0.0100 | 7434.21 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPI-26NOV-T0.5 | series:KXCPI | Will CPI rise more than 0.5% in November 2026? | — | 0.0100 | 5937.77 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0201B | series:KXCPICOMBO | Will Headline be Exactly 0.2% AND Core be 0.1% or below for Nov 2 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0202E | series:KXCPICOMBO | Will Headline be Exactly 0.2% AND Core be Exactly 0.2% for Nov 20 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:21Z |
+| KXCPICOMBO-26NOV-0203E | series:KXCPICOMBO | Will Headline be Exactly 0.2% AND Core be Exactly 0.3% for Nov 20 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0301B | series:KXCPICOMBO | Will Headline be Exactly 0.3% AND Core be 0.1% or below for Nov 2 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0302E | series:KXCPICOMBO | Will Headline be Exactly 0.3% AND Core be Exactly 0.2% for Nov 20 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0303E | series:KXCPICOMBO | Will Headline be Exactly 0.3% AND Core be Exactly 0.3% for Nov 20 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXCPICOMBO-26NOV-0304A | series:KXCPICOMBO | Will Headline be Exactly 0.3% AND Core be 0.4% or above for Nov 2 | — | 0.0100 | 1200.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0100 | 0.0390 | 0.48 | 0.9610 | 0.9900 | 100.00 | 2026-12-07T09:59:19Z |
+| KXFEDGOVNOM-27-DMAL | series:KXFEDGOVNOM | Will Trump nominate David Malpass as a member of the Board of Gov | 0.0010 | 0.0700 | 1489.00 | 0.9300 | 0.9990 | 1000.00 | 2026-12-07T09:59:19Z |
+| KXFEDGOVNOM-27-LLOG | series:KXFEDGOVNOM | Will Trump nominate Lorie Logan as a member of the Board of Gover | 0.0100 | 0.0600 | 1500.00 | 0.9400 | 0.9900 | 121.90 | 2026-12-07T09:59:18Z |
+| KXFEDGOVNOM-29-27FEB01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.1200 | 0.1900 | 5.00 | 0.8100 | 0.8800 | 5.00 | 2026-12-07T09:59:19Z |
+| KXFEDGOVNOM-29-27JUL01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.4400 | 0.5200 | 200.00 | 0.4800 | 0.5600 | 5.00 | 2026-12-07T09:59:18Z |
+| KXFEDGOVNOM-29-27OCT01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.5300 | 0.6100 | 200.00 | 0.3900 | 0.4700 | 5.00 | 2026-12-07T09:59:19Z |
+| KXHIGHCHI-26DEC07-B39.5 | series:KXHIGHCHI | Will the maximum temperature be 39-40° on Dec 7, 2026? | 0.0400 | 0.0500 | 29.00 | 0.9500 | 0.9600 | 84.51 | 2026-12-07T09:59:17Z |
+| KXHIGHCHI-26DEC07-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Dec 7, 2026? | 0.5100 | 0.5200 | 38.20 | 0.4800 | 0.4900 | 7.00 | 2026-12-07T09:59:17Z |
+| KXHIGHCHI-26DEC07-B43.5 | series:KXHIGHCHI | Will the maximum temperature be 43-44° on Dec 7, 2026? | 0.4100 | 0.4300 | 1.00 | 0.5700 | 0.5900 | 42.25 | 2026-12-07T09:59:17Z |
+| KXHIGHCHI-26DEC07-B45.5 | series:KXHIGHCHI | Will the maximum temperature be 45-46° on Dec 7, 2026? | 0.0100 | 0.0200 | 211.13 | 0.9800 | 0.9900 | 205.01 | 2026-12-07T09:59:17Z |
+| KXHIGHCHI-26DEC07-T39 | series:KXHIGHCHI | Will the maximum temperature be <39° on Dec 7, 2026? | — | 0.0100 | 629.00 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHCHI-26DEC07-T46 | series:KXHIGHCHI | Will the maximum temperature be >46° on Dec 7, 2026? | — | 0.0100 | 1520.32 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-B66.5 | series:KXHIGHTATL | Will the maximum temperature be 66-67° on Dec 7, 2026? | — | 0.0100 | 63783.84 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-B68.5 | series:KXHIGHTATL | Will the maximum temperature be 68-69° on Dec 7, 2026? | 0.9800 | 0.9900 | 401.21 | 0.0100 | 0.0200 | 224.00 | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-B70.5 | series:KXHIGHTATL | Will the maximum temperature be 70-71° on Dec 7, 2026? | 0.0100 | 0.0200 | 64.00 | 0.9800 | 0.9900 | 39.16 | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-B72.5 | series:KXHIGHTATL | Will the maximum temperature be 72-73° on Dec 7, 2026? | — | 0.0100 | 1162.94 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-T66 | series:KXHIGHTATL | Will the maximum temperature be <66° on Dec 7, 2026? | — | 0.0100 | 74705.65 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTATL-26DEC07-T73 | series:KXHIGHTATL | Will the maximum temperature be >73° on Dec 7, 2026? | — | 0.0100 | 1333.28 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTHOU-26DEC07-B60.5 | series:KXHIGHTHOU | Will the maximum temperature be 60-61° on Dec 7, 2026? | 0.5800 | 0.5900 | 23.00 | 0.4100 | 0.4200 | 2.00 | 2026-12-07T09:59:20Z |
+| KXHIGHTHOU-26DEC07-B62.5 | series:KXHIGHTHOU | Will the maximum temperature be 62-63° on Dec 7, 2026? | 0.2500 | 0.2800 | 4.00 | 0.7200 | 0.7500 | 16.00 | 2026-12-07T09:59:20Z |
+| KXHIGHTHOU-26DEC07-B64.5 | series:KXHIGHTHOU | Will the maximum temperature be 64-65° on Dec 7, 2026? | 0.0500 | 0.0700 | 1.00 | 0.9300 | 0.9500 | 15.00 | 2026-12-07T09:59:20Z |
+| KXHIGHTHOU-26DEC07-B66.5 | series:KXHIGHTHOU | Will the maximum temperature be 66-67° on Dec 7, 2026? | — | 0.0100 | 436.00 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXHIGHTHOU-26DEC07-T60 | series:KXHIGHTHOU | Will the maximum temperature be <60° on Dec 7, 2026? | 0.1300 | 0.1400 | 43.00 | 0.8600 | 0.8700 | 5.00 | 2026-12-07T09:59:20Z |
+| KXHIGHTHOU-26DEC07-T67 | series:KXHIGHTHOU | Will the maximum temperature be >67° on Dec 7, 2026? | — | 0.0100 | 1197.67 | 0.9900 | — | — | 2026-12-07T09:59:20Z |
+| KXHIGHTMIN-26DEC07-B41.5 | series:KXHIGHTMIN | Will the maximum temperature be 41-42° on Dec 7, 2026? | 0.0200 | 0.0300 | 35.00 | 0.9700 | 0.9800 | 30.00 | 2026-12-07T09:59:17Z |
+| KXHIGHTMIN-26DEC07-B43.5 | series:KXHIGHTMIN | Will the maximum temperature be 43-44° on Dec 7, 2026? | 0.4300 | 0.4400 | 11.63 | 0.5600 | 0.5700 | 7.00 | 2026-12-07T09:59:17Z |
+| KXHIGHTMIN-26DEC07-B45.5 | series:KXHIGHTMIN | Will the maximum temperature be 45-46° on Dec 7, 2026? | 0.5400 | 0.5500 | 58.00 | 0.4500 | 0.4600 | 1.00 | 2026-12-07T09:59:17Z |
+| KXHIGHTMIN-26DEC07-B47.5 | series:KXHIGHTMIN | Will the maximum temperature be 47-48° on Dec 7, 2026? | 0.0300 | 0.0400 | 129.00 | 0.9600 | 0.9700 | 48.00 | 2026-12-07T09:59:17Z |
+| KXHIGHTMIN-26DEC07-T41 | series:KXHIGHTMIN | Will the maximum temperature be <41° on Dec 7, 2026? | — | 0.0100 | 855.00 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXHIGHTMIN-26DEC07-T48 | series:KXHIGHTMIN | Will the maximum temperature be >48° on Dec 7, 2026? | — | 0.0100 | 572.48 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXLOWTCHI-26DEC07-B26.5 | series:KXLOWTCHI | Will the minimum temperature be 26-27° on Dec 7, 2026? | — | 0.0100 | 576.98 | 0.9900 | — | — | 2026-12-07T09:59:18Z |
+| KXLOWTCHI-26DEC07-B28.5 | series:KXLOWTCHI | Will the minimum temperature be 28-29° on Dec 7, 2026? | 0.0100 | 0.0200 | 212.00 | 0.9800 | 0.9900 | 45.02 | 2026-12-07T09:59:18Z |
+| KXLOWTCHI-26DEC07-B30.5 | series:KXLOWTCHI | Will the minimum temperature be 30-31° on Dec 7, 2026? | 0.1300 | 0.2600 | 1.00 | 0.7400 | 0.8700 | 10.00 | 2026-12-07T09:59:18Z |
+| KXLOWTCHI-26DEC07-B32.5 | series:KXLOWTCHI | Will the minimum temperature be 32-33° on Dec 7, 2026? | 0.4500 | 0.5500 | 1.00 | 0.4500 | 0.5500 | 2.00 | 2026-12-07T09:59:18Z |
+| KXLOWTCHI-26DEC07-T26 | series:KXLOWTCHI | Will the minimum temperature be <26° on Dec 7, 2026? | — | 0.0100 | 351.97 | 0.9900 | — | — | 2026-12-07T09:59:18Z |
+| KXLOWTCHI-26DEC07-T33 | series:KXLOWTCHI | Will the minimum temperature be >33° on Dec 7, 2026? | 0.2400 | 0.3500 | 3.00 | 0.6500 | 0.7600 | 1.00 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-B10.5 | series:KXLOWTDEN | Will the minimum temperature be 10-11° on Dec 7, 2026? | 0.0500 | 0.0600 | 6.00 | 0.9400 | 0.9500 | 594.59 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-B12.5 | series:KXLOWTDEN | Will the minimum temperature be 12-13° on Dec 7, 2026? | 0.0500 | 0.0800 | 28.00 | 0.9200 | 0.9500 | 770.00 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-B14.5 | series:KXLOWTDEN | Will the minimum temperature be 14-15° on Dec 7, 2026? | 0.0700 | 0.0900 | 1.00 | 0.9100 | 0.9300 | 20.59 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-B16.5 | series:KXLOWTDEN | Will the minimum temperature be 16-17° on Dec 7, 2026? | 0.0500 | 0.1900 | 9.00 | 0.8100 | 0.9500 | 1.00 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-T10 | series:KXLOWTDEN | Will the minimum temperature be <10° on Dec 7, 2026? | 0.0400 | 0.0600 | 11.10 | 0.9400 | 0.9600 | 802.00 | 2026-12-07T09:59:18Z |
+| KXLOWTDEN-26DEC07-T17 | series:KXLOWTDEN | Will the minimum temperature be >17° on Dec 7, 2026? | 0.6200 | 0.7700 | 1.00 | 0.2300 | 0.3800 | 11.00 | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-ATL | series:KXRAIN | Will it rain in Atlanta on Dec 7, 2026? | 0.0600 | 0.0700 | 59.59 | 0.9300 | 0.9400 | 3.00 | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-LEX | series:KXRAIN | Will it rain in Lexington on Dec 7, 2026? | 0.0500 | 0.0600 | 27.41 | 0.9400 | 0.9500 | 4.00 | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-LV | series:KXRAIN | Will it rain in Las Vegas on Dec 7, 2026? | — | 0.0100 | 37002.00 | 0.9900 | — | — | 2026-12-07T09:59:17Z |
+| KXRAIN-26DEC07-MIA | series:KXRAIN | Will it rain in Miami on Dec 7, 2026? | 0.2900 | 0.3100 | 16.62 | 0.6900 | 0.7100 | 3.00 | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-MKE | series:KXRAIN | Will it rain in Milwaukee on Dec 7, 2026? | — | 0.0100 | 20860.10 | 0.9900 | — | — | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-NOLA | series:KXRAIN | Will it rain in New Orleans on Dec 7, 2026? | — | 0.0100 | 767.80 | 0.9900 | — | — | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-SDF | series:KXRAIN | Will it rain in Louisville on Dec 7, 2026? | 0.0400 | 0.0500 | 15.75 | 0.9500 | 0.9600 | 143.33 | 2026-12-07T09:59:18Z |
+| KXRAIN-26DEC07-WPB | series:KXRAIN | Will it rain in West Palm Beach on Dec 7, 2026? | 0.9900 | — | — | — | 0.0100 | 78956.20 | 2026-12-07T09:59:18Z |
+| KXTRUMPACTD-26DEC06-YES | series:KXTRUMPACTD | Will Trump issue a presidential action on Dec 6, 2026? | — | 0.0700 | 1.00 | 0.9300 | — | — | 2026-12-07T09:59:19Z |
+| KXTRUMPACTD-26DEC07-YES | series:KXTRUMPACTD | Will Trump issue a presidential action on Dec 7, 2026? | 0.4100 | 0.5600 | 200.00 | 0.4400 | 0.5900 | 200.00 | 2026-12-07T09:59:19Z |
+| KXTRUMPNOMNUM-26DEC06-T1 | series:KXTRUMPNOMNUM | Will there be at least 1 presidential nomination sent to the Sena | 0.6200 | 0.7300 | 1613.69 | 0.2700 | 0.3800 | 4.00 | 2026-12-07T09:59:20Z |
+| KXTRUMPNOMNUM-26DEC06-T10 | series:KXTRUMPNOMNUM | Will there be at least 10 presidential nominations sent to the Se | 0.2200 | 0.3000 | 8.00 | 0.7000 | 0.7800 | 2183.62 | 2026-12-07T09:59:20Z |
+| KXTRUMPNOMNUM-26DEC06-T20 | series:KXTRUMPNOMNUM | Will there be at least 20 presidential nominations sent to the Se | 0.0600 | 0.0900 | 1803.01 | 0.9100 | 0.9400 | 1498.80 | 2026-12-07T09:59:20Z |
+| KXTRUMPNOMNUM-26DEC06-T40 | series:KXTRUMPNOMNUM | Will there be at least 40 presidential nominations sent to the Se | 0.0200 | 0.0300 | 6253.00 | 0.9700 | 0.9800 | 8530.00 | 2026-12-07T09:59:20Z |
+| KXTRUMPNOMNUM-26DEC06-T5 | series:KXTRUMPNOMNUM | Will there be at least 5 presidential nominations sent to the Sen | 0.4100 | 0.5100 | 1571.57 | 0.4900 | 0.5900 | 1870.06 | 2026-12-07T09:59:20Z |
+| KXTRUMPVH-26DEC11-T36.2 | series:KXTRUMPVH | Will Donald Trump's VoteHub approval polling average be above 36. | 0.3100 | 0.4000 | 2465.00 | 0.6000 | 0.6900 | 3139.00 | 2026-12-07T09:59:20Z |
+| KXUSCPIYEAR-28FEB01-T1.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2027 be  | 0.9500 | 0.9700 | 90.00 | 0.0300 | 0.0500 | 10.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-29FEB01-T6.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2028 be  | 0.0100 | 0.1100 | 100.00 | 0.8900 | 0.9900 | 100.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-30FEB01-T1.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2029 be  | 0.6800 | 0.8800 | 100.00 | 0.1200 | 0.3200 | 100.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-31FEB01-T2.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.4400 | 0.5400 | 100.00 | 0.4600 | 0.5600 | 100.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-35FEB01-T2.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2034 be  | 0.6000 | 0.7000 | 100.00 | 0.3000 | 0.4000 | 100.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-36FEB01-T4.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2035 be  | 0.0600 | 0.1600 | 100.00 | 0.8400 | 0.9400 | 100.00 | 2026-12-07T09:59:18Z |
+| KXUSCPIYEAR-37FEB01-T1.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2036 be  | 0.8100 | 0.9100 | 100.00 | 0.0900 | 0.1900 | 150.00 | 2026-12-07T09:59:18Z |
 
 Full machine-readable data: [`latest.json`](latest.json).
