@@ -1,24 +1,24 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-08T20:55:24Z
+Feed generated (UTC): 2026-12-09T05:32:22Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-ANG-60` | 15 | 33 / 34 | 66 / 67 |
-| 2 | `KXPS6-26-DEC31` | 14 | 2 / 3 | 97 / 98 |
-| 3 | `KXOSCARNOMSPLAY-27-CLU` | 11 | 70 / 72 | 28 / 30 |
-| 4 | `KXSTEAMTOPSELLER-26DEC15-COU` | 9 | 2 / 11 | 89 / 98 |
-| 5 | `KXPERFORMSUPERBOWL-27B-WEE` | 8 | 2 / 6 | 94 / 98 |
-| 6 | `KXRANKLISTSONGTOP10-26DEC19-ITS` | 5 | 60 / 97 | 3 / 40 |
-| 7 | `KXBILLBOARDRUNNERUPSONG-26DEC19-CHR` | 3 | 2 / 96 | 4 / 98 |
-| 8 | `KXTOPALBUM-26DEC19-THR` | 3 | 1 / 8 | 92 / 99 |
-| 9 | `KXRT-DUNE-87` | 15 | 13 / 14 | 86 / 87 |
-| 10 | `KXOSCARNOMSPLAY-27-POS` | 11 | 71 / 72 | 28 / 29 |
-| 11 | `KXSTEAMTOPSELLER-26DEC15-MAR` | 9 | 2 / 11 | 89 / 98 |
-| 12 | `KXPERFORMSUPERBOWL-27-PUS` | 7 | 8 / 12 | 88 / 92 |
-| 13 | `KXBILLBOARDRUNNERUPSONG-26DEC19-FEL` | 3 | 2 / 96 | 4 / 98 |
-| 14 | `KXRT-AVE-80` | 15 | 44 / 45 | 55 / 56 |
-| 15 | `KXRT-DUNE-85` | 13 | 26 / 29 | 71 / 74 |
-| 16 | `KXRT-ART-80` | 13 | 93 / 94 | 6 / 7 |
+| 1 | `KXRT-ZER-25` | 17 | 97 / 99 | 1 / 3 |
+| 2 | `KXPS6-26-DEC31` | 14 | 3 / 4 | 96 / 97 |
+| 3 | `KXBILLBOARDRUNNERUPALBUM-26DEC19-MER` | 8 | 2 / 31 | 69 / 98 |
+| 4 | `KXOSCARNOMSPLAY-27-TEE` | 8 | 1 / 10 | 90 / 99 |
+| 5 | `KXSTEAMTOPSELLER-26DEC15-COU` | 8 | 1 / 93 | 7 / 99 |
+| 6 | `KXTOPSONG-26DEC19-HOL` | 8 | 1 / 15 | 85 / 99 |
+| 7 | `KXRANKLISTSONGTOP10-26DEC19-ITS` | 7 | 60 / 96 | 4 / 40 |
+| 8 | `KXBILLBOARDRUNNERUPSONG-26DEC19-CHR` | 5 | 2 / 96 | 4 / 98 |
+| 9 | `KXTOPALBUM-26DEC19-THR` | 5 | 1 / 8 | 92 / 99 |
+| 10 | `KXRT-AVE-80` | 15 | 44 / 45 | 55 / 56 |
+| 11 | `KXOSCARNOMSPLAY-27-OBS` | 7 | 48 / 53 | 47 / 52 |
+| 12 | `KXSTEAMTOPSELLER-26DEC15-MAR` | 8 | 1 / 93 | 7 / 99 |
+| 13 | `KXRANKLISTSONGTOP10-26DEC19-VOG` | 7 | 1 / 97 | 3 / 99 |
+| 14 | `KXRT-AVE-45` | 15 | 94 / 96 | 4 / 6 |
+| 15 | `KXRT-ZER-60` | 15 | 25 / 27 | 73 / 75 |
+| 16 | `KXRT-DUNE-80` | 13 | 48 / 51 | 49 / 52 |
