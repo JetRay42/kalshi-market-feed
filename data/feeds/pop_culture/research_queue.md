@@ -1,29 +1,26 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-09T19:23:02Z
+Feed generated (UTC): 2026-12-10T08:29:02Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXBILLBOARDRUNNERUPALBUM-26DEC19-MER` | 15 | 1 / 2 | 98 / 99 |
-| 2 | `KXRT-WER-75` | 15 | 75 / 77 | 23 / 25 |
-| 3 | `KXPS6-26-DEC31` | 14 | 1 / 2 | 98 / 99 |
-| 4 | `KXSTEAMTOPSELLER-26DEC15-WAR` | 11 | 2 / 19 | 81 / 98 |
-| 5 | `KXOSCARNOMSPLAY-27-DEB` | 7 | 74 / 82 | 18 / 26 |
-| 6 | `KXBILLBOARDRUNNERUPSONG-26DEC19-ALL` | 5 | 2 / 20 | 80 / 98 |
-| 7 | `KXTOPALBUM-26DEC19-MER` | 4 | 1 / 46 | 54 / 99 |
-| 8 | `KXRANKLISTSONGTOP10-26DEC26-JING` | 3 | 2 / 96 | 4 / 98 |
-| 9 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-ACH` | 3 | 2 / 94 | 6 / 98 |
-| 10 | `KXRT-WER-60` | 15 | 95 / 96 | 4 / 5 |
-| 11 | `KXSTEAMTOPSELLER-26DEC15-WARH` | 8 | 5 / 85 | 15 / 95 |
-| 12 | `KXOSCARNOMSPLAY-27-DIG` | 7 | 19 / 23 | 77 / 81 |
-| 13 | `KXBILLBOARDRUNNERUPSONG-26DEC26-JIN` | 3 | 2 / 96 | 4 / 98 |
-| 14 | `KXTOPALBUM-26DEC26-ACH` | 3 | 1 / 97 | 3 / 99 |
-| 15 | `KXRANKLISTSONGTOP10-26DEC26-LET` | 3 | 2 / 96 | 4 / 98 |
-| 16 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-ULTI` | 3 | 2 / 96 | 4 / 98 |
-| 17 | `KXRT-ZER-35` | 15 | 55 / 60 | 40 / 45 |
-| 18 | `KXBILLBOARDRUNNERUPSONG-26DEC26-LAS` | 3 | 2 / 96 | 4 / 98 |
-| 19 | `KXTOPALBUM-26DEC26-ACHR` | 3 | 1 / 97 | 3 / 99 |
-| 20 | `KXRT-ANG-80` | 14 | 3 / 4 | 96 / 97 |
-| 21 | `KXRT-JUM-65` | 14 | 33 / 34 | 66 / 67 |
+| 1 | `KXRT-AVE-95` | 15 | 3 / 4 | 96 / 97 |
+| 2 | `KXPS6-26-DEC31` | 14 | 1 / 2 | 98 / 99 |
+| 3 | `KXPERFORMSUPERBOWL-27B-JOHN` | 12 | 13 / 14 | 86 / 87 |
+| 4 | `KXBILLBOARDRUNNERUPSONG-26DEC19-JIN` | 8 | 2 / 90 | 10 / 98 |
+| 5 | `KXRANKLISTSONGTOP10-26DEC19-CHR` | 7 | 1 / 97 | 3 / 99 |
+| 6 | `KXOSCARNOMSPLAY-27-DRA` | 5 | 1 / 10 | 90 / 99 |
+| 7 | `KXTOPALBUM-26DEC19-THR` | 5 | 1 / 7 | 93 / 99 |
+| 8 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-THEA` | 3 | 1 / 97 | 3 / 99 |
+| 9 | `KXRT-JUM-60` | 15 | 39 / 40 | 60 / 61 |
+| 10 | `KXPERFORMSUPERBOWL-27-MARY` | 12 | 21 / 22 | 78 / 79 |
+| 11 | `KXRANKLISTSONGTOP10-26DEC26-WHI` | 3 | 1 / 97 | 3 / 99 |
+| 12 | `KXOSCARNOMSPLAY-27-FJO` | 5 | 11 / 17 | 83 / 89 |
+| 13 | `KXTOPALBUM-26DEC26-ACH` | 3 | 1 / 97 | 3 / 99 |
+| 14 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-THEAN` | 3 | 1 / 97 | 3 / 99 |
+| 15 | `KXRT-PEN-65` | 15 | 47 / 48 | 52 / 53 |
+| 16 | `KXTOPALBUM-26DEC26-ACHR` | 3 | 1 / 97 | 3 / 99 |
+| 17 | `KXRT-CHI-90` | 14 | 5 / 6 | 94 / 95 |
+| 18 | `KXRT-ZER-20` | 14 | 96 / 99 | 1 / 4 |
