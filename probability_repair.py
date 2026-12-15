@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Safe v1.2 research orchestration for the existing probability_engine.py.
+"""Safe v1.3 research orchestration for the existing probability_engine.py.
 
 Fixes early odds cooldown during a multi-sport batch, preserves timestamped
 historical research, aligns Kalshi events to sportsbook data, and supplements same-day-only weather samples with
@@ -141,12 +141,16 @@ def odds_evaluations(quotes, events, config, source_cache_time):
     for q in quotes:
         matching_fresh, matching_historical = [], []
         for event in events:
-            if not prior.align_event(q, event):
+            if not prior.align_event(q, event, now):
                 continue
             spec = prior.market_spec(q, event) or prior.player_spec(q)
             if not spec:
                 continue
-            matching_fresh.extend(prior.matched_book_probabilities(event, spec, freshness_cutoff, now))
+            quote_age = age_minutes(q.get("observed_at_utc"), now)
+            if (quote_age is not None and quote_age < 20 and q.get("status") == "active"
+                    and (prior.parse_utc(q.get("close_time")) or now) > now
+                    and prior.parse_utc(event["commence_time"]) > now + timedelta(minutes=25)):
+                matching_fresh.extend(prior.matched_book_probabilities(event, spec, freshness_cutoff, now))
             matching_historical.extend(prior.matched_book_probabilities(event, spec, 12 * 60, now))
         # All results are based on the exact contract and distinct bookmakers.
         for dest, matches, status in ((fresh, matching_fresh, "FRESH research estimate, check live Kalshi"),
@@ -161,6 +165,8 @@ def odds_evaluations(quotes, events, config, source_cache_time):
                     "event_ticker": q.get("event_ticker"),
                     "kalshi_observed_at_utc": q.get("observed_at_utc"),
                     "bookmaker_cache_generated_at_utc": source_cache_time,
+                    "order_book_snapshot": {k:q.get(k) for k in
+                        ("yes_bid","yes_ask","no_bid","no_ask","yes_ask_size","no_ask_size")},
                     "model": "exact-outcome matched bookmaker no-vig consensus",
                     "model_status": status, **consensus,
                     "sources": list(distinct.values()),
@@ -170,6 +176,7 @@ def odds_evaluations(quotes, events, config, source_cache_time):
                 # historical reference, don't present stale ask comparison as
                 # an actionable edge in a model output.
                 item.pop("valuation", None)
+                item.pop("order_book_snapshot", None)
                 item["warning"] = "Historical bookmaker data; do not place an order without refreshed evidence"
             dest.append(item)
     # A fresh result is already in the historical set; avoid duplication.
@@ -178,10 +185,8 @@ def odds_evaluations(quotes, events, config, source_cache_time):
 
 
 
-# v1.2: The rotating Kalshi quote sample can omit NBA games that are currently
-# offered by bookmakers. Supplement only ACTIVE/FUTURE matching contracts.
-SPORTS_SUPPLEMENT_SERIES = ("KXNBAGAME", "KXNFLGAME", "KXNBAPTS", "KXNBAREB",
-                            "KXNFLREC", "KXNFLRECYDS", "KXNFLRSHYDS")
+SPORTS_SUPPLEMENT_SERIES = ("KXNBAGAME","KXNFLGAME","KXNBASPREAD","KXNFLSPREAD",
+                            "KXNBATOTAL","KXNFLTOTAL")
 
 
 def supplement_matching_sports(quotes, events, errors, now=None, max_book_calls=18):
@@ -203,7 +208,10 @@ def supplement_matching_sports(quotes, events, errors, now=None, max_book_calls=
         return list(quotes), diag
     present = {q.get('ticker') for q in quotes}
     matches = []
-    for series in SPORTS_SUPPLEMENT_SERIES:
+    available = {m.get("key") for e in fresh_events for b in e.get("bookmakers",[])
+                 for m in b.get("markets",[])}
+    prop_series = [k for k,v in prior.PLAYER_SERIES.items() if v in available]
+    for series in (*SPORTS_SUPPLEMENT_SERIES, *prop_series):
         diag['listed_series'] += 1
         cursor = None
         pages = 2 if series.endswith('GAME') else 1
@@ -220,19 +228,28 @@ def supplement_matching_sports(quotes, events, errors, now=None, max_book_calls=
                 ticker = m.get('ticker')
                 if not ticker or ticker in present or not kalshi.market_active(m, now.timestamp()):
                     continue
-                # Match game winner or an integer player-threshold with a REAL
-                # upcoming sportsbook event; do not infer a ticker-only match.
-                if not any(prior.align_event(m, e) for e in fresh_events):
+                if ticker.split('-')[0] != series:
                     continue
-                if not (prior.player_spec(m) or any(prior.market_spec(m,e) for e in fresh_events if prior.align_event(m,e))):
-                    continue
-                matches.append(m)
-                present.add(ticker)
+                m = dict(m,series_ticker=series)
+                # Only spend the bounded book calls on lines with exact two-sided odds.
+                for event in fresh_events:
+                    if not prior.align_event(m,event,now):
+                        continue
+                    spec = prior.market_spec(m,event) or prior.player_spec(m)
+                    if spec and len(prior.matched_book_probabilities(event,spec,45,now)) >= 2:
+                        matches.append(m)
+                        present.add(ticker)
+                        break
             cursor = listing.get('cursor') or None
             if not cursor: break
     diag['matching_contracts'] = len(matches)
     # Higher-volume markets are more likely to offer usable execution, not EV.
     matches.sort(key=lambda m: (-float(m.get('volume_24h_fp') or 0),str(m.get('ticker'))))
+    groups = defaultdict(list)
+    for m in matches:
+        groups[m['series_ticker']].append(m)
+    matches = [row for idx in range(max_book_calls) for group in groups.values()
+               for row in group[idx:idx+1]]
     result = list(quotes)
     for m in matches[:max_book_calls]:
         diag['candidate_book_calls'] += 1
@@ -277,9 +294,9 @@ def fetch_targeted_prop_evidence(quotes, events, cfg, api_key, output_dir, budge
     for event in events:
         start=prior.parse_utc(event.get('commence_time'))
         if not start or not timedelta(minutes=25)<start-now<timedelta(hours=48):continue
-        specs=[prior.player_spec(q) for q in quotes if prior.align_event(q,event) and prior.player_spec(q)]
+        specs=[prior.player_spec(q) for q in quotes if prior.align_event(q,event,now) and prior.player_spec(q)]
         if not specs:continue
-        keys=sorted(set(spec[0] for spec in specs))
+        keys=[k for k,_ in Counter(spec[0] for spec in specs).most_common()]
         # Prefer the closest upcoming well-covered exact markets, without
         # wrongly treating a player prop in an unrelated game as a match.
         eligible.append((start, -len(specs), event, keys, len(specs)))
@@ -305,6 +322,10 @@ def fetch_targeted_prop_evidence(quotes, events, cfg, api_key, output_dir, budge
         # but restore from verified parent event if it does not.
         for key in ('home_team','away_team','commence_time','sport_key','id'):
             data.setdefault(key,event.get(key))
+        if any(data.get(k)!=event.get(k) for k in ('id','sport_key','home_team','away_team','commence_time')):
+            errors.append('Player props: inconsistent event identity or time')
+            return [],stats
+        prior.save(output_dir/'sports/prop_cache.json',{'event':data})
         stats['returned_events']=1
         stats['returned_bookmakers']=len(data.get('bookmakers') or [])
         return [data],stats
@@ -405,16 +426,25 @@ def main(argv=None):
         api_key = os.getenv("THE_ODDS_API_KEY", "").strip()
         events, refreshed, errors, budget, cache_stamp = sports_odds_batch(
             sports["quotes"], cfg, api_key, output)
-        # Discovery is bounded and only necessary near a fresh bookmaker batch.
-        # During cooldown, original sampling and historical-only analysis remain.
-        sports_quotes, align_stats = supplement_matching_sports(
-            sports["quotes"], events, errors) if refreshed else (sports["quotes"],
-            {"listed_series":0,"matching_contracts":0,"quoted_supplements":0,"candidate_book_calls":0})
         prop_events, prop_stats = fetch_targeted_prop_evidence(
-            sports_quotes, events if refreshed else [], cfg, api_key, output, budget, errors)
-        # Player specs require the event-specific odds endpoint, not mainlines.
-        # Historical and fresh checks are still performed in odds_evaluations.
+            sports["quotes"], events if refreshed else [], cfg, api_key, output, budget, errors)
+        if not prop_events:
+            cached=load_json(output / "sports/prop_cache.json",{}).get("event")
+            if cached and any(e.get("id")==cached.get("id") for e in events):
+                prop_events=[cached]
+        # Reuse a recent batch on later quote updates, never reset source timestamps.
+        cache_age=age_minutes(cache_stamp)
+        sports_quotes, align_stats = supplement_matching_sports(
+            sports["quotes"], events+prop_events, errors) if cache_age is not None and cache_age<45 else (
+            sports["quotes"], {"listed_series":0,"matching_contracts":0,"quoted_supplements":0,"candidate_book_calls":0})
         fresh, historical = odds_evaluations(sports_quotes, events+prop_events, cfg, cache_stamp)
+        prop_stats["fresh_exact_matches"]=sum(x["ticker"].split("-")[0] in prior.PLAYER_SERIES for x in fresh)
+        align_stats["fresh_by_series"]=dict(Counter(x["ticker"].split("-")[0] for x in fresh))
+        align_stats["sides_within_research_ceiling"]=sum(
+            v["historical_ask_cents"] is not None and v["research_price_ceiling_cents_with_2pp_cushion"] is not None
+            and 0 < v["historical_ask_cents"] <= v["research_price_ceiling_cents_with_2pp_cushion"]
+            and (prior.finite(x["order_book_snapshot"].get(side+"_ask_size")) or 0)>=1
+            for x in fresh for side,v in x["valuation"].items())
         if fresh:
             prior.save(output / "sports/last_fresh.json",
                        {"generated_at_utc": timestamp_now(), "evaluations": fresh,

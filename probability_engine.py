@@ -101,7 +101,7 @@ def quote_valuation(q, p_low, p_high, status='research_only'):
         cents = None
         ask = finite(q.get(side.lower()+'_ask'))
         if ask is not None and 0 < ask < 1:
-            cents = round(100*ask)
+            cents = int((Decimal(str(ask))*100).to_integral_value(rounding=ROUND_CEILING))
         fee = fee_dollars(cents) if cents is not None else None
         edge = lo - cents/100 - fee if cents is not None else None
         out[side.lower()] = {
@@ -164,7 +164,11 @@ def parse_matchup(q):
     return (left, right) if left and right and left != right else None
 
 
-def align_event(q, event):
+def align_event(q, event, now=None):
+    series = q.get('series_ticker') or q.get('ticker','').split('-')[0]
+    sport = {'KXNBA':'basketball_nba','KXNFL':'americanfootball_nfl'}.get(series[:5])
+    if not sport or event.get('sport_key') != sport:
+        return False
     teams = parse_matchup(q)
     if not teams:
         return False
@@ -173,12 +177,13 @@ def align_event(q, event):
         return False
     d = event_date_from_ticker(q.get('event_ticker',''))
     commence = parse_utc(event.get('commence_time'))
-    return bool(d and commence and abs((commence.date()-d).days) <= 1 and commence > datetime.now(UTC))
+    return bool(d and commence and commence.astimezone(ZoneInfo("America/New_York")).date() == d
+                and commence > (now or datetime.now(UTC)))
 
 
 def market_spec(q, event):
     series = q.get('series_ticker','')
-    raw_title = q.get('title','')
+    raw_title = (q.get('title') or '').strip().removesuffix('?').strip()
     title = normalized(raw_title)
     if series in ('KXNBAGAME','KXNFLGAME'):
         m = re.search(r'^(.*?) wins$', title)
@@ -190,7 +195,7 @@ def market_spec(q, event):
         return None
     if series in ('KXNBASPREAD','KXNFLSPREAD'):
         m = re.search(r'^(.*?) wins by over (\d+(?:\.\d+)?) points$', raw_title, re.I)
-        if not m: return None
+        if not m or float(m.group(2)) % 1 != 0.5: return None
         city, pt = normalized(m.group(1)), float(m.group(2))
         for et in [event.get('home_team'), event.get('away_team')]:
             if city_from_team(et or '') == city:
@@ -198,7 +203,7 @@ def market_spec(q, event):
         return None
     # Mainline totals: if a different settlement phrasing occurs, fail closed.
     if series in ('KXNBATOTAL','KXNFLTOTAL'):
-        m = re.search(r'^(?:over|total (?:points )?(?:over|above)) (\d+(?:\.\d+)?)', raw_title, re.I)
+        m = re.fullmatch(r'(?:full game:\s*)?(?:over|total (?:points )?(?:over|above)) (\d+\.5)(?: points(?: scored)?)?', raw_title, re.I)
         if m: return ('totals','Over',float(m.group(1)),'total')
     return None
 
@@ -210,12 +215,15 @@ def matched_book_probabilities(event, spec, max_age_minutes, now=None):
     estimates = []
     for book in event.get('bookmakers',[]) or []:
         update = parse_utc(book.get('last_update'))
-        if not update or not (0 <= (now-update).total_seconds() <= max_age_minutes*60):
+        if not (book.get('key') or book.get('title')):
             continue
         for market in book.get('markets',[]) or []:
             if market.get('key') != key: continue
             market_update = parse_utc(market.get('last_update'))
-            if market_update and (now-market_update).total_seconds() > max_age_minutes*60: continue
+            # Event odds can have timestamps only at market level.
+            stamp = market_update if 'last_update' in market else update
+            if not stamp or not 0 <= (now-stamp).total_seconds() <= max_age_minutes*60:
+                continue
             outcomes = market.get('outcomes',[]) or []
             if kind == 'player':
                 a = next((o for o in outcomes if o.get('name')=='Over' and normalized(o.get('description',''))==player and finite(o.get('point'))==target),None)
@@ -476,19 +484,54 @@ def weather_probability(spec,forecast_f,cal):
 
 
 def weather_research(quotes, cfg, errors, output_dir):
-    forecast_by_loc={}
     calibrations={}
-    today=datetime.now(UTC).date()
-    for loc in cfg.get('weather_locations',[]):
+    locations=cfg.get('weather_locations',[])
+    if not locations:
+        return []
+    cache=output_dir/'forecast_batch.json'
+    previous=load(cache,{}) or {}
+    stamp=parse_utc(previous.get('retrieved_at_utc'))
+    now=datetime.now(UTC)
+    valid=previous.get('locations') == locations and stamp and timedelta(0)<=now-stamp<timedelta(minutes=45)
+    if valid:
+        forecast_by_loc=previous['forecasts']
+    else:
+        retry=parse_utc(previous.get('retry_after_utc'))
+        if retry and retry>now:
+            errors.append('Weather rate limited. Retry after '+retry.isoformat())
+            return []
         try:
-            raw=web_json(FORECAST_API,{'latitude':loc['lat'],'longitude':loc['lon'],
-              'daily':'temperature_2m_max','timezone':loc['timezone'],
-              'temperature_unit':'fahrenheit','forecast_days':5})
-            daily=raw.get('daily',{})
-            forecast_by_loc[loc['code']]={str(d):finite(v) for d,v in zip(
-                daily.get('time',[]),daily.get('temperature_2m_max',[]))}
-        except (HTTPError,URLError,TimeoutError,ValueError,OSError) as e:
-            errors.append(f'weather forecast {loc["code"]}: {type(e).__name__}: {str(e)[:120]}')
+            raw=web_json(FORECAST_API,{
+                'latitude':','.join(str(l['lat']) for l in locations),
+                'longitude':','.join(str(l['lon']) for l in locations),
+                'timezone':','.join(l['timezone'] for l in locations),
+                'daily':'temperature_2m_max','temperature_unit':'fahrenheit','forecast_days':5})
+            docs=raw if isinstance(raw,list) else [raw]
+            if len(docs)!=len(locations):
+                raise ValueError('incomplete multi-location forecast')
+            forecast_by_loc={}
+            for idx,(loc,doc) in enumerate(zip(locations,docs)):
+                if doc.get('location_id',idx)!=idx or any(
+                    abs(float(doc[k])-loc[f])>0.5 for k,f in [('latitude','lat'),('longitude','lon')] if k in doc):
+                    errors.append(f"Forecast coordinates mismatch for {loc['code']}")
+                    continue
+                if doc.get('timezone')!=loc['timezone'] or doc['daily_units']['temperature_2m_max']!='°F':
+                    errors.append(f"Forecast timezone or units mismatch for {loc['code']}")
+                    continue
+                daily=doc['daily']
+                forecast_by_loc[loc['code']]={str(d):finite(v) for d,v in zip(
+                    daily['time'],daily['temperature_2m_max'],strict=True)}
+            if not forecast_by_loc:
+                return []
+            stamp=now
+            save(cache,dict(locations=locations,retrieved_at_utc=stamp.isoformat(),forecasts=forecast_by_loc))
+        except (HTTPError,URLError,TimeoutError,ValueError,OSError,KeyError,TypeError,AttributeError) as e:
+            if getattr(e,'code',None)==429:
+                save(cache,{'retry_after_utc':(now+timedelta(minutes=30)).isoformat()})
+            errors.append(f'weather forecast batch: {type(e).__name__}: {str(e)[:120]}')
+            return []
+    for loc in locations:
+        if loc['code'] not in forecast_by_loc:
             continue
         local_today=datetime.now(ZoneInfo(loc['timezone'])).date()
         calibrations[loc['code']]=ensure_calibration(loc,cfg,output_dir/'calibration',errors,local_today)
@@ -510,6 +553,7 @@ def weather_research(quotes, cfg, errors, output_dir):
         results.append({'ticker':q['ticker'],'title':q.get('title'),'event_date':d.isoformat(),
             'settlement_code':loc['settlement_code'],'location':loc['name'],
             'kalshi_observed_at_utc':q.get('observed_at_utc'),
+            'forecast_retrieved_at_utc':stamp.isoformat(),
             'forecast_provider':'Open-Meteo gridded forecast; NOT Kalshi settlement source',
             'forecast_source_url':'https://open-meteo.com/en/docs',
             'calibration':cal,'weather_condition':condition,
