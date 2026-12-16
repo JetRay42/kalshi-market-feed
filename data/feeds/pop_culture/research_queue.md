@@ -1,24 +1,26 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-15T16:59:35Z
+Feed generated (UTC): 2026-12-16T07:58:50Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-AVE-45` | 15 | 87 / 90 | 10 / 13 |
-| 2 | `KXPS6-26-DEC31` | 13 | 1 / 3 | 97 / 99 |
-| 3 | `KXOSCARNOMSPLAY-27-ELS` | 9 | 22 / 23 | 77 / 78 |
-| 4 | `KXSTEAMTOPSELLER-26DEC22-ACE` | 9 | 1 / 11 | 89 / 99 |
-| 5 | `KXPERFORMSUPERBOWL-27B-PIN` | 8 | 1 / 5 | 95 / 99 |
-| 6 | `KXTOPALBUM-26DEC26-ULTI` | 7 | 1 / 8 | 92 / 99 |
-| 7 | `KXTOPSONG-26DEC26-LAS` | 6 | 1 / 88 | 12 / 99 |
-| 8 | `KXRANKLISTSONGTOP10-26DEC26-CHO` | 3 | 1 / 89 | 11 / 99 |
-| 9 | `KXRT-AVE-60` | 15 | 50 / 53 | 47 / 50 |
-| 10 | `KXOSCARNOMSPLAY-27-BEH` | 5 | 12 / 20 | 80 / 88 |
-| 11 | `KXSTEAMTOPSELLER-26DEC22-STE` | 9 | 9 / 19 | 81 / 91 |
-| 12 | `KXTOPSONG-26DEC26-JIN` | 2 | 1 / 46 | 54 / 99 |
-| 13 | `KXRANKLISTSONGTOP10-26DEC26-CHR` | 3 | 1 / 91 | 9 / 99 |
-| 14 | `KXRT-WER-80` | 15 | 30 / 31 | 69 / 70 |
-| 15 | `KXRT-WER-75` | 15 | 50 / 51 | 49 / 50 |
-| 16 | `KXRT-JUM-75` | 14 | 7 / 8 | 92 / 93 |
+| 1 | `KXRT-DUNE-80` | 15 | 11 / 13 | 87 / 89 |
+| 2 | `KXPS6-26-DEC31` | 13 | 1 / 2 | 98 / 99 |
+| 3 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-THEA` | 12 | 1 / 3 | 97 / 99 |
+| 4 | `KXPERFORMSUPERBOWL-27B-JUS` | 12 | 9 / 10 | 90 / 91 |
+| 5 | `KXSTEAMTOPSELLER-26DEC22-ACE` | 11 | 1 / 5 | 95 / 99 |
+| 6 | `KXBILLBOARDRUNNERUPSONG-26DEC26-ROC` | 10 | 15 / 16 | 84 / 85 |
+| 7 | `KXOSCARNOMSPLAY-27-FJO` | 9 | 11 / 16 | 84 / 89 |
+| 8 | `KXRANKLISTSONGTOP10-26DEC26-SAN` | 7 | 1 / 90 | 10 / 99 |
+| 9 | `KXRT-AVE-42` | 15 | 84 / 87 | 13 / 16 |
+| 10 | `KXBILLBOARDRUNNERUPALBUM-26DEC26-ULTI` | 8 | 1 / 22 | 78 / 99 |
+| 11 | `KXPERFORMSUPERBOWL-27B-UZI` | 10 | 4 / 9 | 91 / 96 |
+| 12 | `KXSTEAMTOPSELLER-26DEC22-COU` | 9 | 1 / 9 | 91 / 99 |
+| 13 | `KXBILLBOARDRUNNERUPSONG-26DEC26-JIN` | 9 | 7 / 56 | 44 / 93 |
+| 14 | `KXOSCARNOMSPLAY-27-OBS` | 7 | 46 / 52 | 48 / 54 |
+| 15 | `KXRANKLISTSONGTOP10-26DEC26-SLE` | 7 | 1 / 97 | 3 / 99 |
+| 16 | `KXRT-ANG-55` | 14 | 14 / 15 | 85 / 86 |
+| 17 | `KXRT-JUM-65` | 14 | 25 / 26 | 74 / 75 |
+| 18 | `KXRT-WER-80` | 13 | 29 / 31 | 69 / 71 |
