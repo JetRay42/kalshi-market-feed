@@ -1,6 +1,6 @@
 # Kalshi public order-book snapshots (v2)
 
-Updated UTC: **2026-12-17T13:49:06Z** · Books: **81** of **81** selected · Warnings: **0**
+Updated UTC: **2026-12-17T18:43:28Z** · Books: **81** of **81** selected · Warnings: **0**
 
 > Research snapshots only: no live execution guarantee. Recheck market status, fees and settlement rules before placing any order.
 
@@ -8,86 +8,86 @@ Updated UTC: **2026-12-17T13:49:06Z** · Books: **81** of **81** selected · War
 
 | Ticker | Reason | Contract | YES bid | YES ask | YES ask size | NO bid | NO ask | NO ask size | Observed UTC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
-| KXBILLBOARDRUNNERUPALBUM-26DEC26-NIT | series:KXBILLBOARDRUNNERUPALBUM | Will NITROUS be #2 on the Billboard 200 during the week of Dec 26 | — | 0.1000 | 0.17 | 0.9000 | — | — | 2026-12-17T13:49:05Z |
-| KXBILLBOARDRUNNERUPALBUM-26DEC26-ROC | series:KXBILLBOARDRUNNERUPALBUM | Will Rockin' Around the Christmas Tree: The Decca Christmas Recor | — | 0.1000 | 0.17 | 0.9000 | — | — | 2026-12-17T13:49:05Z |
-| KXBILLBOARDRUNNERUPALBUM-26DEC26-SUP | series:KXBILLBOARDRUNNERUPALBUM | Will SUPERCYCLE be #2 on the Billboard 200 during the week of Dec | — | 0.1000 | 0.17 | 0.9000 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPALBUM-26DEC26-THR | series:KXBILLBOARDRUNNERUPALBUM | Will Thriller be #2 on the Billboard 200 during the week of Dec 2 | — | 0.1000 | 0.17 | 0.9000 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPALBUM-27JAN02-THEG | series:KXBILLBOARDRUNNERUPALBUM | Will The Great Divide be #2 on the Billboard 200 during the week  | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPALBUM-27JAN02-ULT | series:KXBILLBOARDRUNNERUPALBUM | Will Ultimate Christmas be #2 on the Billboard 200 during the wee | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPALBUM-27JAN02-ULTI | series:KXBILLBOARDRUNNERUPALBUM | Will Ultimate Christmas be #2 on the Billboard 200 during the wee | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-26DEC26-STU | series:KXBILLBOARDRUNNERUPSONG | Will stupid song be #2 on the Billboard Hot 100 during the week o | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-26DEC26-THE | series:KXBILLBOARDRUNNERUPSONG | Will The Christmas Song be #2 on the Billboard Hot 100 during the | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-26DEC26-UND | series:KXBILLBOARDRUNNERUPSONG | Will Underneath the Tree be #2 on the Billboard Hot 100 during th | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-26DEC26-WHI | series:KXBILLBOARDRUNNERUPSONG | Will White Christmas be #2 on the Billboard Hot 100 during the we | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-27JAN02-DEC | series:KXBILLBOARDRUNNERUPSONG | Will Deck The Hall be #2 on the Billboard Hot 100 during the week | — | 0.3200 | 1.00 | 0.6800 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-27JAN02-ITSBE | series:KXBILLBOARDRUNNERUPSONG | Will It's Beginning To Look A Lot Like Christmas be #2 on the Bil | — | 0.3200 | 1.00 | 0.6800 | — | — | 2026-12-17T13:49:06Z |
-| KXBILLBOARDRUNNERUPSONG-27JAN02-THE | series:KXBILLBOARDRUNNERUPSONG | Will The Christmas Song be #2 on the Billboard Hot 100 during the | — | 0.3200 | 1.00 | 0.6800 | — | — | 2026-12-17T13:49:06Z |
-| KXOSCARNOMSPLAY-27-APL | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.0100 | 0.0400 | 200.00 | 0.9600 | 0.9900 | 50.00 | 2026-12-17T13:49:04Z |
-| KXOSCARNOMSPLAY-27-BEH | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.0500 | 0.0900 | 20.00 | 0.9100 | 0.9500 | 5.00 | 2026-12-17T13:49:05Z |
-| KXOSCARNOMSPLAY-27-DIG | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.2100 | 0.2600 | 16.26 | 0.7400 | 0.7900 | 34.50 | 2026-12-17T13:49:05Z |
-| KXOSCARNOMSPLAY-27-FOR | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.0100 | 0.0400 | 200.00 | 0.9600 | 0.9900 | 53.10 | 2026-12-17T13:49:04Z |
-| KXOSCARNOMSPLAY-27-JOS | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | — | 0.0400 | 200.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXOSCARNOMSPLAY-27-ODY | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | — | 0.0100 | 12266.28 | 0.9900 | — | — | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27-BEA | series:KXPERFORMSUPERBOWL | Will Beanie Sigel perform at the 2027 Pro Football Championship H | 0.0600 | 0.0900 | 50.00 | 0.9100 | 0.9400 | 100.00 | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27B-ACD | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27B-CHI | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | 0.0200 | 0.1100 | 100.00 | 0.8900 | 0.9800 | 100.00 | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27B-KAT | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27B-THU | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0600 | 100.00 | 0.9400 | — | — | 2026-12-17T13:49:04Z |
-| KXPERFORMSUPERBOWL-27B-XCX | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-17T13:49:04Z |
-| KXPS6-26-DEC31 | series:KXPS6 | PS6 announced by 2026? | 0.0100 | 0.0200 | 3601.51 | 0.9800 | 0.9900 | 9309.97 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-26DEC26-ITSB | series:KXRANKLISTSONGTOP10 | Will It's Beginning To Look A Lot Like Christmas be Top 10 on the | 0.0100 | 0.9700 | 6.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-26DEC26-JING | series:KXRANKLISTSONGTOP10 | Will Jingle Bells be Top 10 on the Billboard Hot 100 during the w | 0.0100 | 0.9700 | 6.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-26DEC26-LET | series:KXRANKLISTSONGTOP10 | Will Let It Snow! Let It Snow! Let It Snow! be Top 10 on the Bill | 0.0100 | 0.9700 | 6.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-26DEC26-SAN | series:KXRANKLISTSONGTOP10 | Will Santa Tell Me be Top 10 on the Billboard Hot 100 during the  | 0.0100 | 0.9700 | 6.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-27JAN02-FEL | series:KXRANKLISTSONGTOP10 | Will Feliz Navidad be Top 10 on the Billboard Hot 100 during the  | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-27JAN02-HOL | series:KXRANKLISTSONGTOP10 | Will Holly Jolly Christmas be Top 10 on the Billboard Hot 100 dur | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:05Z |
-| KXRANKLISTSONGTOP10-27JAN02-ITS | series:KXRANKLISTSONGTOP10 | Will It's The Most Wonderful Time Of The Year be Top 10 on the Bi | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T13:49:05Z |
-| KXRT-ANG-60 | series:KXRT | The Angry Birds Movie 3 Rotten Tomatoes score? | 0.0600 | 0.0800 | 16654.00 | 0.9200 | 0.9400 | 40532.00 | 2026-12-17T13:49:02Z |
-| KXRT-ANG-75 | series:KXRT | The Angry Birds Movie 3 Rotten Tomatoes score? | 0.0100 | 0.0200 | 309214.00 | 0.9800 | 0.9900 | 59906.36 | 2026-12-17T13:49:03Z |
-| KXRT-ART-75 | series:KXRT | Artificial Rotten Tomatoes score? | 0.9700 | 0.9800 | 70433.00 | 0.0200 | 0.0300 | 31667.00 | 2026-12-17T13:49:03Z |
-| KXRT-ART-85 | series:KXRT | Artificial Rotten Tomatoes score? | 0.8000 | 0.8200 | 22786.00 | 0.1800 | 0.2000 | 708.25 | 2026-12-17T13:49:03Z |
-| KXRT-AVE-42 | series:KXRT | Avengers: Doomsday Rotten Tomatoes score? | 0.5900 | 0.6200 | 287.00 | 0.3800 | 0.4100 | 83.00 | 2026-12-17T13:49:02Z |
-| KXRT-AVE-49 | series:KXRT | Avengers: Doomsday Rotten Tomatoes score? | 0.0100 | 0.0300 | 35734.83 | 0.9700 | 0.9900 | 31488.29 | 2026-12-17T13:49:03Z |
-| KXRT-BEE-60 | series:KXRT | The Beekeeper 2 Rotten Tomatoes score? | 0.6400 | 0.6500 | 32484.85 | 0.3500 | 0.3600 | 43868.00 | 2026-12-17T13:49:03Z |
-| KXRT-CHI-75 | series:KXRT | Children of Blood and Bone Rotten Tomatoes score? | 0.2900 | 0.3000 | 19687.97 | 0.7000 | 0.7100 | 10044.00 | 2026-12-17T13:49:03Z |
-| KXRT-DUNE-78 | series:KXRT | Dune: Part Three Rotten Tomatoes score? | 0.2600 | 0.2800 | 361.00 | 0.7200 | 0.7400 | 257.00 | 2026-12-17T13:49:02Z |
-| KXRT-DUNE-92 | series:KXRT | Dune: Part Three Rotten Tomatoes score? | — | 0.0100 | 9334.50 | 0.9900 | — | — | 2026-12-17T13:49:03Z |
-| KXRT-JUM-80 | series:KXRT | Jumanji: Open World Rotten Tomatoes score? | 0.0100 | 0.0200 | 256342.22 | 0.9800 | 0.9900 | 39000.00 | 2026-12-17T13:49:03Z |
-| KXRT-PEN-50 | series:KXRT | Pendulum Rotten Tomatoes score? | 0.6600 | 0.6700 | 11724.00 | 0.3300 | 0.3400 | 3839.00 | 2026-12-17T13:49:02Z |
-| KXRT-PEN-75 | series:KXRT | Pendulum Rotten Tomatoes score? | 0.1700 | 0.1900 | 2512.09 | 0.8100 | 0.8300 | 34.00 | 2026-12-17T13:49:03Z |
-| KXRT-WER-82 | series:KXRT | Werwulf Rotten Tomatoes score? | 0.1500 | 0.1600 | 2671.30 | 0.8400 | 0.8500 | 9649.38 | 2026-12-17T13:49:03Z |
-| KXSTEAMTOPSELLER-26DEC22-ABY | series:KXSTEAMTOPSELLER | Will Abyssal Lapidary be #1 on Steam's Weekly Top Sellers - Top 1 | — | 0.0800 | 100.00 | 0.9200 | — | — | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-ACE | series:KXSTEAMTOPSELLER | Will ACE COMBAT 8: WINGS OF THEVE be #1 on Steam's Weekly Top Sel | 0.0100 | 0.0400 | 144.00 | 0.9600 | 0.9900 | 2936.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-AIO | series:KXSTEAMTOPSELLER | Will AION 2 be #1 on Steam's Weekly Top Sellers - Top 100 product | 0.1100 | 0.1200 | 3.00 | 0.8800 | 0.8900 | 100.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-ANI | series:KXSTEAMTOPSELLER | Will Aniimo be #1 on Steam's Weekly Top Sellers - Top 100 product | — | 0.0800 | 100.00 | 0.9200 | — | — | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-ARM | series:KXSTEAMTOPSELLER | Will ARMORED CORE™ VI FIRES OF RUBICON™ be #1 on Steam's Weekly T | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-COU | series:KXSTEAMTOPSELLER | Will Counter-Strike 2 be #1 on Steam's Weekly Top Sellers - Top 1 | 0.0200 | 0.0500 | 100.00 | 0.9500 | 0.9800 | 20.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-DEA | series:KXSTEAMTOPSELLER | Will Dead by Daylight be #1 on Steam's Weekly Top Sellers - Top 1 | 0.0100 | 0.0200 | 2916.00 | 0.9800 | 0.9900 | 5120.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-DIR | series:KXSTEAMTOPSELLER | Will Dirt Town be #1 on Steam's Weekly Top Sellers - Top 100 prod | 0.0100 | 0.0200 | 2752.00 | 0.9800 | 0.9900 | 5764.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-DRU | series:KXSTEAMTOPSELLER | Will Drunken Goddess Reflux be #1 on Steam's Weekly Top Sellers - | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-MAR | series:KXSTEAMTOPSELLER | Will Marvel Rivals be #1 on Steam's Weekly Top Sellers - Top 100  | 0.0100 | 0.0700 | 841.00 | 0.9300 | 0.9900 | 3730.00 | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-MARA | series:KXSTEAMTOPSELLER | Will Marathon be #1 on Steam's Weekly Top Sellers - Top 100 produ | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXSTEAMTOPSELLER-26DEC22-OVE | series:KXSTEAMTOPSELLER | Will Overwatch® be #1 on Steam's Weekly Top Sellers - Top 100 pro | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-26DEC26-ACH | series:KXTOPALBUM | Will A Charlie Brown Christmas be #1 on the Billboard 200 during  | — | 0.9700 | 1.00 | 0.0300 | — | — | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-26DEC26-ACHR | series:KXTOPALBUM | Will A Christmas Gift For You From Phil Spector be #1 on the Bill | — | 0.9700 | 1.00 | 0.0300 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-26DEC26-CHR | series:KXTOPALBUM | Will Christmas be #1 on the Billboard 200 during the week of Dec  | — | 0.9600 | 5.00 | 0.0400 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-26DEC26-IMT | series:KXTOPALBUM | Will I'm The Problem be #1 on the Billboard 200 during the week o | 0.0100 | 0.0900 | 1.00 | 0.9100 | 0.9900 | 500.00 | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-26DEC26-MER | series:KXTOPALBUM | Will Merry Christmas be #1 on the Billboard 200 during the week o | 0.0100 | 0.5300 | 6.11 | 0.4700 | 0.9900 | 260.10 | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-26DEC26-STI | series:KXTOPALBUM | Will Stick Season be #1 on the Billboard 200 during the week of D | 0.0100 | 0.1900 | 3.00 | 0.8100 | 0.9900 | 514.01 | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-26DEC26-THEA | series:KXTOPALBUM | Will The Art of Loving be #1 on the Billboard 200 during the week | — | 0.0100 | 77.77 | 0.9900 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-27JAN02-ACH | series:KXTOPALBUM | Will A Charlie Brown Christmas be #1 on the Billboard 200 during  | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-27JAN02-ACHR | series:KXTOPALBUM | Will A Christmas Gift For You From Phil Spector be #1 on the Bill | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-27JAN02-CHR | series:KXTOPALBUM | Will Christmas be #1 on the Billboard 200 during the week of Jan  | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-27JAN02-THE | series:KXTOPALBUM | Will The Christmas Song be #1 on the Billboard 200 during the wee | 0.0400 | 0.7400 | 3.00 | 0.2600 | 0.9600 | 1.00 | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-27JAN02-ULT | series:KXTOPALBUM | Will Ultimate Christmas be #1 on the Billboard 200 during the wee | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:04Z |
-| KXTOPALBUM-27JAN02-ULTI | series:KXTOPALBUM | Will Ultimate Christmas be #1 on the Billboard 200 during the wee | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:03Z |
-| KXTOPALBUM-27JAN02-YOU | series:KXTOPALBUM | Will you seem pretty sad for a girl so in love be #1 on the Billb | — | 0.9100 | 2.00 | 0.0900 | — | — | 2026-12-17T13:49:03Z |
-| KXTOPSONG-26DEC26-ALL | series:KXTOPSONG | Will All I Want For Christmas Is You be #1 on the Billboard Hot 1 | 0.0500 | 0.9700 | 6.00 | 0.0300 | 0.9500 | 1.00 | 2026-12-17T13:49:05Z |
-| KXTOPSONG-26DEC26-BOS | series:KXTOPSONG | Will Boston be #1 on the Billboard Hot 100 during the week of Dec | — | 0.0100 | 779.99 | 0.9900 | — | — | 2026-12-17T13:49:05Z |
-| KXTOPSONG-26DEC26-CHR | series:KXTOPSONG | Will Christmas (Baby Please Come Home) be #1 on the Billboard Hot | — | 0.0100 | 799.99 | 0.9900 | — | — | 2026-12-17T13:49:05Z |
-| KXTOPSONG-26DEC26-SAN | series:KXTOPSONG | Will Santa Tell Me be #1 on the Billboard Hot 100 during the week | — | 0.0100 | 799.98 | 0.9900 | — | — | 2026-12-17T13:49:05Z |
-| KXTOPSONG-27JAN02-THE | series:KXTOPSONG | Will The Christmas Song be #1 on the Billboard Hot 100 during the | 0.0100 | 0.9700 | 1.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
-| KXTOPSONG-27JAN02-UND | series:KXTOPSONG | Will Underneath the Tree be #1 on the Billboard Hot 100 during th | 0.0100 | 0.9700 | 1.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T13:49:06Z |
-| KXTOPSONG-27JAN02-VOG | series:KXTOPSONG | Will VOGUE be #1 on the Billboard Hot 100 during the week of Jan  | 0.0100 | 0.0200 | 25.00 | 0.9800 | 0.9900 | 0.01 | 2026-12-17T13:49:05Z |
+| KXBILLBOARDRUNNERUPALBUM-26DEC26-ACH | series:KXBILLBOARDRUNNERUPALBUM | Will A Charlie Brown Christmas be #2 on the Billboard 200 during  | — | 0.0500 | 0.01 | 0.9500 | — | — | 2026-12-17T18:43:27Z |
+| KXBILLBOARDRUNNERUPALBUM-26DEC26-ACHR | series:KXBILLBOARDRUNNERUPALBUM | Will A Christmas Gift For You From Phil Spector be #2 on the Bill | — | 0.0500 | 0.01 | 0.9500 | — | — | 2026-12-17T18:43:27Z |
+| KXBILLBOARDRUNNERUPALBUM-26DEC26-CHR | series:KXBILLBOARDRUNNERUPALBUM | Will Christmas be #2 on the Billboard 200 during the week of Dec  | — | 0.0500 | 0.01 | 0.9500 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPALBUM-26DEC26-DAN | series:KXBILLBOARDRUNNERUPALBUM | Will DANDELION be #2 on the Billboard 200 during the week of Dec  | — | 0.0100 | 0.01 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPALBUM-27JAN02-MER | series:KXBILLBOARDRUNNERUPALBUM | Will Merry Christmas be #2 on the Billboard 200 during the week o | 0.0200 | 0.8700 | 1.00 | 0.1300 | 0.9800 | 1.00 | 2026-12-17T18:43:27Z |
+| KXBILLBOARDRUNNERUPALBUM-27JAN02-NIT | series:KXBILLBOARDRUNNERUPALBUM | Will NITROUS be #2 on the Billboard 200 during the week of Jan 2, | 0.0200 | 0.8700 | 1.00 | 0.1300 | 0.9800 | 1.00 | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPALBUM-27JAN02-THE | series:KXBILLBOARDRUNNERUPALBUM | Will The Christmas Song be #2 on the Billboard 200 during the wee | 0.0200 | 0.8700 | 1.00 | 0.1300 | 0.9800 | 1.00 | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-26DEC26-CHO | series:KXBILLBOARDRUNNERUPSONG | Will Choosin' Texas be #2 on the Billboard Hot 100 during the wee | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-26DEC26-CHR | series:KXBILLBOARDRUNNERUPSONG | Will Christmas (Baby Please Come Home) be #2 on the Billboard Hot | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-26DEC26-DEC | series:KXBILLBOARDRUNNERUPSONG | Will Deck The Hall be #2 on the Billboard Hot 100 during the week | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-26DEC26-FEL | series:KXBILLBOARDRUNNERUPSONG | Will Feliz Navidad be #2 on the Billboard Hot 100 during the week | — | 0.0100 | 798.99 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-27JAN02-ALL | series:KXBILLBOARDRUNNERUPSONG | Will All I Want For Christmas Is You be #2 on the Billboard Hot 1 | 0.1100 | 0.6800 | 1.00 | 0.3200 | 0.8900 | 3.00 | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-27JAN02-ITS | series:KXBILLBOARDRUNNERUPSONG | Will It's The Most Wonderful Time Of The Year be #2 on the Billbo | — | 0.3200 | 1.00 | 0.6800 | — | — | 2026-12-17T18:43:28Z |
+| KXBILLBOARDRUNNERUPSONG-27JAN02-UND | series:KXBILLBOARDRUNNERUPSONG | Will Underneath the Tree be #2 on the Billboard Hot 100 during th | 0.0100 | 0.0700 | 1.00 | 0.9300 | 0.9900 | 0.01 | 2026-12-17T18:43:28Z |
+| KXOSCARNOMSPLAY-27-ADV | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | — | 0.0300 | 77.74 | 0.9700 | — | — | 2026-12-17T18:43:27Z |
+| KXOSCARNOMSPLAY-27-BLA | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.0300 | 0.0700 | 200.00 | 0.9300 | 0.9700 | 2.00 | 2026-12-17T18:43:26Z |
+| KXOSCARNOMSPLAY-27-DEB | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.8800 | 0.9400 | 20.00 | 0.0600 | 0.1200 | 1.04 | 2026-12-17T18:43:27Z |
+| KXOSCARNOMSPLAY-27-ELS | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.1600 | 0.2300 | 200.00 | 0.7700 | 0.8400 | 2.00 | 2026-12-17T18:43:27Z |
+| KXOSCARNOMSPLAY-27-FJO | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | 0.1200 | 0.1700 | 200.00 | 0.8300 | 0.8800 | 100.00 | 2026-12-17T18:43:27Z |
+| KXOSCARNOMSPLAY-27-INV | series:KXOSCARNOMSPLAY | 2027 Best Original Screenplay Oscar nominations? | — | 0.0800 | 200.00 | 0.9200 | — | — | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-BLA | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0700 | 100.00 | 0.9300 | — | — | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-BRY | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-ELT | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0800 | 100.00 | 0.9200 | — | — | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-KAR | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | 0.0200 | 0.0800 | 100.00 | 0.9200 | 0.9800 | 400.00 | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-KHA | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0800 | 100.00 | 0.9200 | — | — | 2026-12-17T18:43:26Z |
+| KXPERFORMSUPERBOWL-27B-NIC | series:KXPERFORMSUPERBOWL | Who will perform at the 2027 Pro Football Championship Halftime S | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-17T18:43:26Z |
+| KXPS6-26-DEC31 | series:KXPS6 | PS6 announced by 2026? | 0.0100 | 0.0200 | 3249.56 | 0.9800 | 0.9900 | 9033.24 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-26DEC26-ITS | series:KXRANKLISTSONGTOP10 | Will It's The Most Wonderful Time Of The Year be Top 10 on the Bi | 0.6000 | — | — | — | 0.4000 | 6.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-26DEC26-JIN | series:KXRANKLISTSONGTOP10 | Will Jingle Bell Rock be Top 10 on the Billboard Hot 100 during t | 0.8200 | — | — | — | 0.1800 | 5.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-26DEC26-LAS | series:KXRANKLISTSONGTOP10 | Will Last Christmas be Top 10 on the Billboard Hot 100 during the | 0.8200 | — | — | — | 0.1800 | 5.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-26DEC26-ROC | series:KXRANKLISTSONGTOP10 | Will Rockin' Around The Christmas Tree be Top 10 on the Billboard | 0.8200 | — | — | — | 0.1800 | 5.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-27JAN02-THE | series:KXRANKLISTSONGTOP10 | Will The Christmas Song be Top 10 on the Billboard Hot 100 during | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-27JAN02-UND | series:KXRANKLISTSONGTOP10 | Will Underneath the Tree be Top 10 on the Billboard Hot 100 durin | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T18:43:27Z |
+| KXRANKLISTSONGTOP10-27JAN02-VOG | series:KXRANKLISTSONGTOP10 | Will VOGUE be Top 10 on the Billboard Hot 100 during the week of  | 0.0200 | 0.9600 | 1.00 | 0.0400 | 0.9800 | 1.00 | 2026-12-17T18:43:27Z |
+| KXRT-ANG-60 | series:KXRT | The Angry Birds Movie 3 Rotten Tomatoes score? | 0.0600 | 0.0800 | 14327.91 | 0.9200 | 0.9400 | 35436.00 | 2026-12-17T18:43:25Z |
+| KXRT-ANG-75 | series:KXRT | The Angry Birds Movie 3 Rotten Tomatoes score? | 0.0100 | 0.0200 | 377246.10 | 0.9800 | 0.9900 | 68239.36 | 2026-12-17T18:43:25Z |
+| KXRT-ART-85 | series:KXRT | Artificial Rotten Tomatoes score? | 0.8100 | 0.8200 | 12440.00 | 0.1800 | 0.1900 | 1992.00 | 2026-12-17T18:43:25Z |
+| KXRT-ART-87 | series:KXRT | Artificial Rotten Tomatoes score? | 0.6900 | 0.7000 | 3146.05 | 0.3000 | 0.3100 | 429.00 | 2026-12-17T18:43:25Z |
+| KXRT-AVE-37 | series:KXRT | Avengers: Doomsday Rotten Tomatoes score? | 0.8700 | 0.8800 | 164.94 | 0.1200 | 0.1300 | 4.00 | 2026-12-17T18:43:25Z |
+| KXRT-AVE-95 | series:KXRT | Avengers: Doomsday Rotten Tomatoes score? | — | 0.0100 | 911396.79 | 0.9900 | — | — | 2026-12-17T18:43:25Z |
+| KXRT-BEE-65 | series:KXRT | The Beekeeper 2 Rotten Tomatoes score? | 0.5400 | 0.5500 | 34885.14 | 0.4500 | 0.4600 | 18176.49 | 2026-12-17T18:43:25Z |
+| KXRT-CHI-80 | series:KXRT | Children of Blood and Bone Rotten Tomatoes score? | 0.1700 | 0.1800 | 21193.99 | 0.8200 | 0.8300 | 2360.00 | 2026-12-17T18:43:25Z |
+| KXRT-DUNE-50 | series:KXRT | Dune: Part Three Rotten Tomatoes score? | 0.9900 | — | — | — | 0.0100 | 290987.00 | 2026-12-17T18:43:25Z |
+| KXRT-DUNE-55 | series:KXRT | Dune: Part Three Rotten Tomatoes score? | 0.9900 | — | — | — | 0.0100 | 346987.00 | 2026-12-17T18:43:25Z |
+| KXRT-JUM-60 | series:KXRT | Jumanji: Open World Rotten Tomatoes score? | 0.3500 | 0.3600 | 19812.65 | 0.6400 | 0.6500 | 100.00 | 2026-12-17T18:43:25Z |
+| KXRT-PEN-50 | series:KXRT | Pendulum Rotten Tomatoes score? | 0.5900 | 0.6100 | 12402.41 | 0.3900 | 0.4100 | 2374.78 | 2026-12-17T18:43:25Z |
+| KXRT-PEN-75 | series:KXRT | Pendulum Rotten Tomatoes score? | 0.1500 | 0.1800 | 8021.00 | 0.8200 | 0.8500 | 35.00 | 2026-12-17T18:43:25Z |
+| KXRT-WER-55 | series:KXRT | Werwulf Rotten Tomatoes score? | 0.9500 | 0.9600 | 41723.00 | 0.0400 | 0.0500 | 22590.00 | 2026-12-17T18:43:25Z |
+| KXSTEAMTOPSELLER-26DEC22-AIO | series:KXSTEAMTOPSELLER | Will AION 2 be #1 on Steam's Weekly Top Sellers - Top 100 product | 0.1100 | 0.1200 | 3.00 | 0.8800 | 0.8900 | 126.00 | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-MAR | series:KXSTEAMTOPSELLER | Will Marvel Rivals be #1 on Steam's Weekly Top Sellers - Top 100  | 0.0100 | 0.0800 | 177.00 | 0.9200 | 0.9900 | 1629.00 | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-MARA | series:KXSTEAMTOPSELLER | Will Marathon be #1 on Steam's Weekly Top Sellers - Top 100 produ | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-OVE | series:KXSTEAMTOPSELLER | Will Overwatch® be #1 on Steam's Weekly Top Sellers - Top 100 pro | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-PAT | series:KXSTEAMTOPSELLER | Will Path of Exile 2 be #1 on Steam's Weekly Top Sellers - Top 10 | 0.1000 | 0.1800 | 1.00 | 0.8200 | 0.9000 | 7.00 | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-ROB | series:KXSTEAMTOPSELLER | Will ROB RUN be #1 on Steam's Weekly Top Sellers - Top 100 produc | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-STE | series:KXSTEAMTOPSELLER | Will Steam Deck be #1 on Steam's Weekly Top Sellers - Top 100 pro | 0.3100 | 0.3700 | 130.62 | 0.6300 | 0.6900 | 28.00 | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-TOM | series:KXSTEAMTOPSELLER | Will Tom Clancy's Rainbow Six Siege be #1 on Steam's Weekly Top S | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-WAR | series:KXSTEAMTOPSELLER | Will Warframe be #1 on Steam's Weekly Top Sellers - Top 100 produ | 0.0100 | 0.0200 | 336.00 | 0.9800 | 0.9900 | 100.00 | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-WARH | series:KXSTEAMTOPSELLER | Will Warhammer 40,000: Dawn of War IV be #1 on Steam's Weekly Top | — | 0.0100 | 1101.00 | 0.9900 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-WARHA | series:KXSTEAMTOPSELLER | Will Warhammer 40,000: Darktide be #1 on Steam's Weekly Top Selle | — | 0.0300 | 235.00 | 0.9700 | — | — | 2026-12-17T18:43:26Z |
+| KXSTEAMTOPSELLER-26DEC22-WARHAM | series:KXSTEAMTOPSELLER | Will Warhammer 40,000: Rogue Trader be #1 on Steam's Weekly Top S | — | 0.0400 | 100.00 | 0.9600 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-26DEC26-BAC | series:KXTOPALBUM | Will Back To The Beginning be #1 on the Billboard 200 during the  | — | 0.6700 | 1.00 | 0.3300 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-26DEC26-LIV | series:KXTOPALBUM | Will Live From The Great Divide be #1 on the Billboard 200 during | — | 0.6700 | 1.00 | 0.3300 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-26DEC26-NIT | series:KXTOPALBUM | Will NITROUS be #1 on the Billboard 200 during the week of Dec 26 | — | 0.6700 | 1.00 | 0.3300 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-26DEC26-ROC | series:KXTOPALBUM | Will Rockin' Around the Christmas Tree: The Decca Christmas Recor | — | 0.6700 | 1.00 | 0.3300 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-26DEC26-SUP | series:KXTOPALBUM | Will SUPERCYCLE be #1 on the Billboard 200 during the week of Dec | — | 0.6700 | 1.00 | 0.3300 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-26DEC26-THEC | series:KXTOPALBUM | Will The Christmas Song be #1 on the Billboard 200 during the wee | — | 0.6600 | 40.00 | 0.3400 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-26DEC26-ULT | series:KXTOPALBUM | Will Ultimate Christmas be #1 on the Billboard 200 during the wee | — | 0.6600 | 5.00 | 0.3400 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-27JAN02-MER | series:KXTOPALBUM | Will Merry Christmas be #1 on the Billboard 200 during the week o | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-27JAN02-NIT | series:KXTOPALBUM | Will NITROUS be #1 on the Billboard 200 during the week of Jan 2, | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-27JAN02-THEA | series:KXTOPALBUM | Will The Andy Williams Christmas Album be #1 on the Billboard 200 | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:25Z |
+| KXTOPALBUM-27JAN02-THEAR | series:KXTOPALBUM | Will The Art of Loving be #1 on the Billboard 200 during the week | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-27JAN02-THEG | series:KXTOPALBUM | Will The Great Divide be #1 on the Billboard 200 during the week  | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-27JAN02-ULT | series:KXTOPALBUM | Will Ultimate Christmas be #1 on the Billboard 200 during the wee | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPALBUM-27JAN02-ULTI | series:KXTOPALBUM | Will Ultimate Christmas be #1 on the Billboard 200 during the wee | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-17T18:43:26Z |
+| KXTOPSONG-26DEC26-LET | series:KXTOPSONG | Will Let It Snow! Let It Snow! Let It Snow! be #1 on the Billboar | — | 0.0100 | 799.99 | 0.9900 | — | — | 2026-12-17T18:43:27Z |
+| KXTOPSONG-26DEC26-SLE | series:KXTOPSONG | Will Sleigh Ride be #1 on the Billboard Hot 100 during the week o | — | 0.0100 | 799.99 | 0.9900 | — | — | 2026-12-17T18:43:28Z |
+| KXTOPSONG-26DEC26-STU | series:KXTOPSONG | Will stupid song be #1 on the Billboard Hot 100 during the week o | — | 0.0100 | 799.99 | 0.9900 | — | — | 2026-12-17T18:43:27Z |
+| KXTOPSONG-26DEC26-THE | series:KXTOPSONG | Will The Christmas Song be #1 on the Billboard Hot 100 during the | — | 0.0100 | 799.99 | 0.9900 | — | — | 2026-12-17T18:43:27Z |
+| KXTOPSONG-27JAN02-ITSB | series:KXTOPSONG | Will It's Beginning To Look A Lot Like Christmas be #1 on the Bil | 0.0100 | 0.9700 | 1.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T18:43:27Z |
+| KXTOPSONG-27JAN02-ITSBE | series:KXTOPSONG | Will It's Beginning To Look A Lot Like Christmas be #1 on the Bil | 0.0100 | 0.9700 | 1.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T18:43:27Z |
+| KXTOPSONG-27JAN02-JIN | series:KXTOPSONG | Will Jingle Bell Rock be #1 on the Billboard Hot 100 during the w | 0.0100 | 0.9700 | 1.00 | 0.0300 | 0.9900 | 0.01 | 2026-12-17T18:43:27Z |
 
 Full machine-readable data: [`latest.json`](latest.json).
