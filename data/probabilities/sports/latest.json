@@ -1,747 +1,104 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-17T13:49:41Z",
-  "input_feed_generated_at_utc": "2026-12-17T13:48:52Z",
+  "generated_at_utc": "2026-12-17T18:44:04Z",
+  "input_feed_generated_at_utc": "2026-12-17T18:43:15Z",
   "source_type": "exact-matched public sportsbook consensus; research only",
   "research_only": true,
-  "estimated_contracts": 25,
-  "evaluations": [
+  "estimated_contracts": 0,
+  "evaluations": [],
+  "historical_evaluations": [
     {
-      "ticker": "KXNFLGAME-26DEC17SFLAC-SF",
-      "title": "San Francisco wins",
-      "event_ticker": "KXNFLGAME-26DEC17SFLAC",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:47Z",
+      "ticker": "KXNBAGAME-26DEC17ATLDEN-DEN",
+      "title": "Denver wins",
+      "event_ticker": "KXNBAGAME-26DEC17ATLDEN",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:12Z",
       "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.8400",
-        "yes_ask": "0.8500",
-        "no_bid": "0.1500",
-        "no_ask": "0.1600",
-        "yes_ask_size": "7772682.48",
-        "no_ask_size": "390609.43"
-      },
       "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.8357,
-      "p_lower": 0.8057,
-      "p_upper": 0.8657,
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.6154,
+      "p_lower": 0.5854,
+      "p_upper": 0.6454,
       "bookmaker_count": 9,
       "cross_book_range": [
-        0.8282,
-        0.8511
+        0.6064,
+        0.6226
       ],
       "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
       "sources": [
         {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.82815,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.16,
-          "decimal_no": 5.59
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.83571,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.85
-        },
-        {
           "bookmaker": "FanDuel",
-          "no_vig_probability": 0.84791,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.13,
-          "decimal_no": 6.3
+          "no_vig_probability": 0.62255,
+          "observed_at_utc": "2026-12-17T13:49:27Z",
+          "decimal_yes": 1.54,
+          "decimal_no": 2.54
         },
         {
           "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.83571,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.85
+          "no_vig_probability": 0.618,
+          "observed_at_utc": "2026-12-17T13:48:49Z",
+          "decimal_yes": 1.57,
+          "decimal_no": 2.54
         },
         {
           "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.83571,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.85
+          "no_vig_probability": 0.61707,
+          "observed_at_utc": "2026-12-17T13:49:28Z",
+          "decimal_yes": 1.57,
+          "decimal_no": 2.53
+        },
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.61481,
+          "observed_at_utc": "2026-12-17T13:49:09Z",
+          "decimal_yes": 1.56,
+          "decimal_no": 2.49
         },
         {
           "bookmaker": "BetRivers",
-          "no_vig_probability": 0.85106,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.12,
-          "decimal_no": 6.4
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.8378,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.94
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.83916,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 6.0
+          "no_vig_probability": 0.61538,
+          "observed_at_utc": "2026-12-17T13:49:27Z",
+          "decimal_yes": 1.55,
+          "decimal_no": 2.48
         },
         {
           "bookmaker": "Bovada",
-          "no_vig_probability": 0.83333,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.75
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.8057,
-          "p_upper": 0.8657,
-          "historical_ask_cents": 85,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0543,
-          "research_price_ceiling_cents_with_2pp_cushion": 76,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.1343,
-          "p_upper": 0.1943,
-          "historical_ask_cents": 16,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0357,
-          "research_price_ceiling_cents_with_2pp_cushion": 10,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
-      "title": "Chicago wins",
-      "event_ticker": "KXNFLGAME-26DEC19CHIBUF",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4000",
-        "yes_ask": "0.4100",
-        "no_bid": "0.5900",
-        "no_ask": "0.6000",
-        "yes_ask_size": "2366144.09",
-        "no_ask_size": "314681.82"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4081,
-      "p_lower": 0.3781,
-      "p_upper": 0.4381,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.3985,
-        0.4184
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.40806,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 2.35,
-          "decimal_no": 1.62
+          "no_vig_probability": 0.60644,
+          "observed_at_utc": "2026-12-17T13:48:32Z",
+          "decimal_yes": 1.59,
+          "decimal_no": 2.45
         },
         {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.41772,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.3,
-          "decimal_no": 1.65
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.61881,
+          "observed_at_utc": "2026-12-17T13:48:39Z",
+          "decimal_yes": 1.54,
+          "decimal_no": 2.5
         },
         {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.39851,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 2.43,
-          "decimal_no": 1.61
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.39851,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 2.43,
-          "decimal_no": 1.61
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.41837,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.28,
-          "decimal_no": 1.64
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.61443,
+          "observed_at_utc": "2026-12-17T13:48:38Z",
+          "decimal_yes": 1.55,
+          "decimal_no": 2.47
         },
         {
           "bookmaker": "BetUS",
-          "no_vig_probability": 0.3995,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.42,
-          "decimal_no": 1.61
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.41582,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 2.29,
-          "decimal_no": 1.63
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.40806,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 2.35,
-          "decimal_no": 1.62
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.4015,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 2.4,
-          "decimal_no": 1.61
+          "no_vig_probability": 0.61425,
+          "observed_at_utc": "2026-12-17T13:48:55Z",
+          "decimal_yes": 1.57,
+          "decimal_no": 2.5
         }
       ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.3781,
-          "p_upper": 0.4381,
-          "historical_ask_cents": 41,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0519,
-          "research_price_ceiling_cents_with_2pp_cushion": 33,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5619,
-          "p_upper": 0.6219,
-          "historical_ask_cents": 60,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0581,
-          "research_price_ceiling_cents_with_2pp_cushion": 52,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
-      "title": "Seattle wins",
-      "event_ticker": "KXNFLGAME-26DEC19SEAPHI",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.8400",
-        "yes_ask": "0.8500",
-        "no_bid": "0.1500",
-        "no_ask": "0.1600",
-        "yes_ask_size": "805597.48",
-        "no_ask_size": "366525.85"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.8336,
-      "p_lower": 0.8025,
-      "p_upper": 0.8647,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.8246,
-        0.8568
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.83309,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.74
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.83333,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.75
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.85678,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.12,
-          "decimal_no": 6.7
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.83357,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.76
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.83357,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 5.76
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.83694,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.13,
-          "decimal_no": 5.8
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.84615,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.12,
-          "decimal_no": 6.16
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.83916,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.15,
-          "decimal_no": 6.0
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.82459,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.17,
-          "decimal_no": 5.5
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.8025,
-          "p_upper": 0.8647,
-          "historical_ask_cents": 85,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0575,
-          "research_price_ceiling_cents_with_2pp_cushion": 76,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.1353,
-          "p_upper": 0.1975,
-          "historical_ask_cents": 16,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0347,
-          "research_price_ceiling_cents_with_2pp_cushion": 10,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC26WASMIN-MIN",
-      "title": "Minnesota wins",
-      "event_ticker": "KXNFLGAME-26DEC26WASMIN",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.7100",
-        "yes_ask": "0.7200",
-        "no_bid": "0.2800",
-        "no_ask": "0.2900",
-        "yes_ask_size": "103.09",
-        "no_ask_size": "124.00"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.692,
-      "p_lower": 0.662,
-      "p_upper": 0.722,
-      "bookmaker_count": 3,
-      "cross_book_range": [
-        0.6904,
-        0.7179
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.71789,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 1.34,
-          "decimal_no": 3.41
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.69042,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.39,
-          "decimal_no": 3.1
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.69196,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.38,
-          "decimal_no": 3.1
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.662,
-          "p_upper": 0.722,
-          "historical_ask_cents": 72,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.078,
-          "research_price_ceiling_cents_with_2pp_cushion": 62,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.278,
-          "p_upper": 0.338,
-          "historical_ask_cents": 29,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.032,
-          "research_price_ceiling_cents_with_2pp_cushion": 23,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC27CLEBAL-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNFLGAME-26DEC27CLEBAL",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4800",
-        "yes_ask": "0.4900",
-        "no_bid": "0.5100",
-        "no_ask": "0.5200",
-        "yes_ask_size": "327.20",
-        "no_ask_size": "114.00"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4688,
-      "p_lower": 0.4387,
-      "p_upper": 0.4988,
-      "bookmaker_count": 3,
-      "cross_book_range": [
-        0.46,
-        0.4715
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.45995,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 2.09,
-          "decimal_no": 1.78
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.4715,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.04,
-          "decimal_no": 1.82
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.46875,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.04,
-          "decimal_no": 1.8
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4387,
-          "p_upper": 0.4988,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0713,
-          "research_price_ceiling_cents_with_2pp_cushion": 39,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5012,
-          "p_upper": 0.5613,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0388,
-          "research_price_ceiling_cents_with_2pp_cushion": 46,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC27JACDAL-DAL",
-      "title": "Dallas wins",
-      "event_ticker": "KXNFLGAME-26DEC27JACDAL",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.3700",
-        "yes_ask": "0.3800",
-        "no_bid": "0.6200",
-        "no_ask": "0.6300",
-        "yes_ask_size": "170.00",
-        "no_ask_size": "120.00"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.3799,
-      "p_lower": 0.3499,
-      "p_upper": 0.4099,
-      "bookmaker_count": 3,
-      "cross_book_range": [
-        0.3775,
-        0.3827
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.3799,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 2.53,
-          "decimal_no": 1.55
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.37745,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.54,
-          "decimal_no": 1.54
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.38272,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.5,
-          "decimal_no": 1.55
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.3499,
-          "p_upper": 0.4099,
-          "historical_ask_cents": 38,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0501,
-          "research_price_ceiling_cents_with_2pp_cushion": 30,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5901,
-          "p_upper": 0.6501,
-          "historical_ask_cents": 63,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0599,
-          "research_price_ceiling_cents_with_2pp_cushion": 55,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC27TENLV-TEN",
-      "title": "Tennessee wins",
-      "event_ticker": "KXNFLGAME-26DEC27TENLV",
-      "kalshi_observed_at_utc": "2026-12-17T13:48:48Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4000",
-        "yes_ask": "0.4300",
-        "no_bid": "0.5700",
-        "no_ask": "0.6000",
-        "yes_ask_size": "316.00",
-        "no_ask_size": "208.00"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4286,
-      "p_lower": 0.3986,
-      "p_upper": 0.4586,
-      "bookmaker_count": 3,
-      "cross_book_range": [
-        0.4264,
-        0.433
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.42857,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 2.24,
-          "decimal_no": 1.68
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.4264,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.26,
-          "decimal_no": 1.68
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.43299,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.2,
-          "decimal_no": 1.68
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.3986,
-          "p_upper": 0.4586,
-          "historical_ask_cents": 43,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0514,
-          "research_price_ceiling_cents_with_2pp_cushion": 35,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5414,
-          "p_upper": 0.6014,
-          "historical_ask_cents": 60,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0786,
-          "research_price_ceiling_cents_with_2pp_cushion": 50,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC17SFLAC-LAC",
-      "title": "Los Angeles C wins",
-      "event_ticker": "KXNFLGAME-26DEC17SFLAC",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:39Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.1500",
-        "yes_ask": "0.1600",
-        "no_bid": "0.8400",
-        "no_ask": "0.8500",
-        "yes_ask_size": "6526784.13",
-        "no_ask_size": "671865.61"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.1643,
-      "p_lower": 0.1343,
-      "p_upper": 0.1943,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.1489,
-        0.1719
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.17185,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 5.59,
-          "decimal_no": 1.16
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.16429,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 5.85,
-          "decimal_no": 1.15
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.15209,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 6.3,
-          "decimal_no": 1.13
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.16429,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 5.85,
-          "decimal_no": 1.15
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.16429,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 5.85,
-          "decimal_no": 1.15
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.14894,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 6.4,
-          "decimal_no": 1.12
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.1622,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 5.94,
-          "decimal_no": 1.15
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.16084,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 6.0,
-          "decimal_no": 1.15
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.16667,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 5.75,
-          "decimal_no": 1.15
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.1343,
-          "p_upper": 0.1943,
-          "historical_ask_cents": 16,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0357,
-          "research_price_ceiling_cents_with_2pp_cushion": 10,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.8057,
-          "p_upper": 0.8657,
-          "historical_ask_cents": 85,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0543,
-          "research_price_ceiling_cents_with_2pp_cushion": 76,
-          "status": "research_only"
-        }
-      }
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
     },
     {
       "ticker": "KXNBAGAME-26DEC17DALPHI-DAL",
       "title": "Dallas wins",
       "event_ticker": "KXNBAGAME-26DEC17DALPHI",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:39Z",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:12Z",
       "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.2700",
-        "yes_ask": "0.2800",
-        "no_bid": "0.7200",
-        "no_ask": "0.7300",
-        "yes_ask_size": "305696.83",
-        "no_ask_size": "484.42"
-      },
       "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
       "fair_probability_mid": 0.2794,
       "p_lower": 0.2494,
       "p_upper": 0.3094,
@@ -816,999 +173,16 @@
           "decimal_no": 1.34
         }
       ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.2494,
-          "p_upper": 0.3094,
-          "historical_ask_cents": 28,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0506,
-          "research_price_ceiling_cents_with_2pp_cushion": 20,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.6906,
-          "p_upper": 0.7506,
-          "historical_ask_cents": 73,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0594,
-          "research_price_ceiling_cents_with_2pp_cushion": 65,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC17DALPHI-PHI8",
-      "title": "Philadelphia wins by over 7.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC17DALPHI",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:39Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5100",
-        "yes_ask": "0.5200",
-        "no_bid": "0.4800",
-        "no_ask": "0.4900",
-        "yes_ask_size": "11931.95",
-        "no_ask_size": "68874.59"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5105,
-      "p_lower": 0.4805,
-      "p_upper": 0.5405,
-      "bookmaker_count": 7,
-      "cross_book_range": [
-        0.5,
-        0.5116
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.50785,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.88,
-          "decimal_no": 1.94
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:38Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.51058,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.85,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.51047,
-          "observed_at_utc": "2026-12-17T13:48:39Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.51157,
-          "observed_at_utc": "2026-12-17T13:48:49Z",
-          "decimal_yes": 1.9,
-          "decimal_no": 1.99
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.51047,
-          "observed_at_utc": "2026-12-17T13:49:28Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.51047,
-          "observed_at_utc": "2026-12-17T13:48:55Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.95
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4805,
-          "p_upper": 0.5405,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0595,
-          "research_price_ceiling_cents_with_2pp_cushion": 44,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4595,
-          "p_upper": 0.5195,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0505,
-          "research_price_ceiling_cents_with_2pp_cushion": 41,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC20NYJARI-44",
-      "title": "Full Game: over 43.5 points scored?",
-      "event_ticker": "KXNFLTOTAL-26DEC20NYJARI",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:39Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4800",
-        "yes_ask": "0.4900",
-        "no_bid": "0.5100",
-        "no_ask": "0.5200",
-        "yes_ask_size": "16358.00",
-        "no_ask_size": "7328.05"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5,
-      "p_lower": 0.47,
-      "p_upper": 0.53,
-      "bookmaker_count": 8,
-      "cross_book_range": [
-        0.4895,
-        0.5066
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.50131,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.92
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.48953,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.95,
-          "decimal_no": 1.87
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.50656,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.88,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.4974,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.04,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.07,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC20DETMIN-MIN5",
-      "title": "Minnesota wins by over 4.5 points?",
-      "event_ticker": "KXNFLSPREAD-26DEC20DETMIN",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:39Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4800",
-        "yes_ask": "0.4900",
-        "no_bid": "0.5100",
-        "no_ask": "0.5200",
-        "yes_ask_size": "4655.32",
-        "no_ask_size": "58301.33"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5,
-      "p_lower": 0.47,
-      "p_upper": 0.53,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.483,
-        0.5039
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.48303,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 1.98,
-          "decimal_no": 1.85
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.48691,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.96,
-          "decimal_no": 1.86
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.95,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.50394,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.89,
-          "decimal_no": 1.92
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.4974,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.49476,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.89
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.04,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.07,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC17PORIND-228",
-      "title": "Full Game: Over 227.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC17PORIND",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4800",
-        "yes_ask": "0.4900",
-        "no_bid": "0.5100",
-        "no_ask": "0.5200",
-        "yes_ask_size": "194.89",
-        "no_ask_size": "9106.66"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5007,
-      "p_lower": 0.4707,
-      "p_upper": 0.5307,
-      "bookmaker_count": 2,
-      "cross_book_range": [
-        0.4921,
-        0.5092
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.50919,
-          "observed_at_utc": "2026-12-17T13:49:09Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.94
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.49211,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.87
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4707,
-          "p_upper": 0.5307,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0393,
-          "research_price_ceiling_cents_with_2pp_cushion": 43,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4693,
-          "p_upper": 0.5293,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0707,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
-      "title": "Jacksonville wins",
-      "event_ticker": "KXNFLGAME-26DEC20JACHOU",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4200",
-        "yes_ask": "0.4300",
-        "no_bid": "0.5700",
-        "no_ask": "0.5800",
-        "yes_ask_size": "268336.77",
-        "no_ask_size": "163413.79"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4253,
-      "p_lower": 0.3953,
-      "p_upper": 0.4553,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.4135,
-        0.4289
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.42132,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 2.28,
-          "decimal_no": 1.66
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.4264,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.26,
-          "decimal_no": 1.68
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.42532,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 2.27,
-          "decimal_no": 1.68
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.42532,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 2.27,
-          "decimal_no": 1.68
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.42308,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.25,
-          "decimal_no": 1.65
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.41353,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.34,
-          "decimal_no": 1.65
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.42893,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 2.25,
-          "decimal_no": 1.69
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.42308,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 2.25,
-          "decimal_no": 1.65
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.42532,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 2.27,
-          "decimal_no": 1.68
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.3953,
-          "p_upper": 0.4553,
-          "historical_ask_cents": 43,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0547,
-          "research_price_ceiling_cents_with_2pp_cushion": 35,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5447,
-          "p_upper": 0.6047,
-          "historical_ask_cents": 58,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0553,
-          "research_price_ceiling_cents_with_2pp_cushion": 50,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC17DALPHI-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNBAGAME-26DEC17DALPHI",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.7200",
-        "yes_ask": "0.7400",
-        "no_bid": "0.2600",
-        "no_ask": "0.2800",
-        "yes_ask_size": "120608.02",
-        "no_ask_size": "15534.95"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.7206,
-      "p_lower": 0.6906,
-      "p_upper": 0.7506,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.7087,
-        0.7332
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.7332,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.31,
-          "decimal_no": 3.6
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.7087,
-          "observed_at_utc": "2026-12-17T13:48:38Z",
-          "decimal_yes": 1.34,
-          "decimal_no": 3.26
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.72614,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.32,
-          "decimal_no": 3.5
-        },
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.72059,
-          "observed_at_utc": "2026-12-17T13:49:09Z",
-          "decimal_yes": 1.33,
-          "decimal_no": 3.43
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.72464,
-          "observed_at_utc": "2026-12-17T13:48:39Z",
-          "decimal_yes": 1.33,
-          "decimal_no": 3.5
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.72464,
-          "observed_at_utc": "2026-12-17T13:48:32Z",
-          "decimal_yes": 1.33,
-          "decimal_no": 3.5
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.71639,
-          "observed_at_utc": "2026-12-17T13:48:49Z",
-          "decimal_yes": 1.35,
-          "decimal_no": 3.41
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.7155,
-          "observed_at_utc": "2026-12-17T13:49:28Z",
-          "decimal_yes": 1.34,
-          "decimal_no": 3.37
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.7173,
-          "observed_at_utc": "2026-12-17T13:48:55Z",
-          "decimal_yes": 1.34,
-          "decimal_no": 3.4
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.6906,
-          "p_upper": 0.7506,
-          "historical_ask_cents": 74,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0694,
-          "research_price_ceiling_cents_with_2pp_cushion": 65,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.2494,
-          "p_upper": 0.3094,
-          "historical_ask_cents": 28,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0506,
-          "research_price_ceiling_cents_with_2pp_cushion": 20,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC17PORIND-POR2",
-      "title": "Portland wins by over 1.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC17PORIND",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5100",
-        "yes_ask": "0.5300",
-        "no_bid": "0.4700",
-        "no_ask": "0.4900",
-        "yes_ask_size": "4603.27",
-        "no_ask_size": "10676.11"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5099,
-      "p_lower": 0.4798,
-      "p_upper": 0.5399,
-      "bookmaker_count": 2,
-      "cross_book_range": [
-        0.5053,
-        0.5144
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.51444,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.85,
-          "decimal_no": 1.96
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.50526,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 1.88,
-          "decimal_no": 1.92
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4798,
-          "p_upper": 0.5399,
-          "historical_ask_cents": 53,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0702,
-          "research_price_ceiling_cents_with_2pp_cushion": 43,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4601,
-          "p_upper": 0.5202,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0499,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC20BALPIT-40",
-      "title": "Full Game: over 39.5 points scored?",
-      "event_ticker": "KXNFLTOTAL-26DEC20BALPIT",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5000",
-        "yes_ask": "0.5100",
-        "no_bid": "0.4900",
-        "no_ask": "0.5000",
-        "yes_ask_size": "12509.00",
-        "no_ask_size": "4638.00"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5039,
-      "p_lower": 0.4739,
-      "p_upper": 0.5339,
-      "bookmaker_count": 6,
-      "cross_book_range": [
-        0.4895,
-        0.5119
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.50914,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.88,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.51187,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.85,
-          "decimal_no": 1.94
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.50781,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.89,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.48953,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.95,
-          "decimal_no": 1.87
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4739,
-          "p_upper": 0.5339,
-          "historical_ask_cents": 51,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0561,
-          "research_price_ceiling_cents_with_2pp_cushion": 43,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4661,
-          "p_upper": 0.5261,
-          "historical_ask_cents": 50,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0539,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC20BALPIT-PIT3",
-      "title": "Pittsburgh wins by over 2.5 points?",
-      "event_ticker": "KXNFLSPREAD-26DEC20BALPIT",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5100",
-        "yes_ask": "0.5200",
-        "no_bid": "0.4800",
-        "no_ask": "0.4900",
-        "yes_ask_size": "151832.58",
-        "no_ask_size": "4240.69"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5078,
-      "p_lower": 0.4778,
-      "p_upper": 0.5378,
-      "bookmaker_count": 7,
-      "cross_book_range": [
-        0.5,
-        0.5118
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.51175,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.96
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.51047,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.50639,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.98
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.50524,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.89,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.50781,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.89,
-          "decimal_no": 1.95
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.51047,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.87,
-          "decimal_no": 1.95
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4778,
-          "p_upper": 0.5378,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0622,
-          "research_price_ceiling_cents_with_2pp_cushion": 43,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4622,
-          "p_upper": 0.5222,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0478,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC20JACHOU-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNFLGAME-26DEC20JACHOU",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5700",
-        "yes_ask": "0.5800",
-        "no_bid": "0.4200",
-        "no_ask": "0.4300",
-        "yes_ask_size": "269737.43",
-        "no_ask_size": "36024.61"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5747,
-      "p_lower": 0.5447,
-      "p_upper": 0.6047,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.5711,
-        0.5865
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.57868,
-          "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 1.66,
-          "decimal_no": 2.28
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.5736,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.68,
-          "decimal_no": 2.26
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.57468,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.68,
-          "decimal_no": 2.27
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.57468,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.68,
-          "decimal_no": 2.27
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.57692,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.65,
-          "decimal_no": 2.25
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.58647,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.65,
-          "decimal_no": 2.34
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.57107,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.69,
-          "decimal_no": 2.25
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.57692,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.65,
-          "decimal_no": 2.25
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.57468,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.68,
-          "decimal_no": 2.27
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.5447,
-          "p_upper": 0.6047,
-          "historical_ask_cents": 58,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0553,
-          "research_price_ceiling_cents_with_2pp_cushion": 50,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.3953,
-          "p_upper": 0.4553,
-          "historical_ask_cents": 43,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0547,
-          "research_price_ceiling_cents_with_2pp_cushion": 35,
-          "status": "research_only"
-        }
-      }
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
     },
     {
       "ticker": "KXNBAGAME-26DEC17PORIND-POR",
       "title": "Portland wins",
       "event_ticker": "KXNBAGAME-26DEC17PORIND",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:12Z",
       "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.5400",
-        "yes_ask": "0.5600",
-        "no_bid": "0.4400",
-        "no_ask": "0.4600",
-        "yes_ask_size": "337079.57",
-        "no_ask_size": "5789.30"
-      },
       "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
       "fair_probability_mid": 0.5443,
       "p_lower": 0.5143,
       "p_upper": 0.5743,
@@ -1883,534 +257,565 @@
           "decimal_no": 2.1
         }
       ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.5143,
-          "p_upper": 0.5743,
-          "historical_ask_cents": 56,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0657,
-          "research_price_ceiling_cents_with_2pp_cushion": 47,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4257,
-          "p_upper": 0.4857,
-          "historical_ask_cents": 46,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0543,
-          "research_price_ceiling_cents_with_2pp_cushion": 38,
-          "status": "research_only"
-        }
-      }
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC17PORIND-POR3",
-      "title": "Portland wins by over 2.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC17PORIND",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
+      "ticker": "KXNFLGAME-26DEC17SFLAC-SF",
+      "title": "San Francisco wins",
+      "event_ticker": "KXNFLGAME-26DEC17SFLAC",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
       "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4800",
-        "yes_ask": "0.4900",
-        "no_bid": "0.5100",
-        "no_ask": "0.5200",
-        "yes_ask_size": "6951.68",
-        "no_ask_size": "82.49"
-      },
       "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4889,
-      "p_lower": 0.4589,
-      "p_upper": 0.5189,
-      "bookmaker_count": 2,
-      "cross_book_range": [
-        0.4856,
-        0.4922
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.48556,
-          "observed_at_utc": "2026-12-17T13:49:09Z",
-          "decimal_yes": 1.96,
-          "decimal_no": 1.85
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.49219,
-          "observed_at_utc": "2026-12-17T13:48:39Z",
-          "decimal_yes": 1.95,
-          "decimal_no": 1.89
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4589,
-          "p_upper": 0.5189,
-          "historical_ask_cents": 49,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0511,
-          "research_price_ceiling_cents_with_2pp_cushion": 41,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4811,
-          "p_upper": 0.5411,
-          "historical_ask_cents": 52,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0589,
-          "research_price_ceiling_cents_with_2pp_cushion": 44,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC20DALLAR-52",
-      "title": "Full Game: over 51.5 points scored?",
-      "event_ticker": "KXNFLTOTAL-26DEC20DALLAR",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:40Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4900",
-        "yes_ask": "0.5000",
-        "no_bid": "0.5000",
-        "no_ask": "0.5100",
-        "yes_ask_size": "2940.00",
-        "no_ask_size": "57282.23"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.5,
-      "p_lower": 0.47,
-      "p_upper": 0.53,
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.8357,
+      "p_lower": 0.8057,
+      "p_upper": 0.8657,
       "bookmaker_count": 9,
       "cross_book_range": [
-        0.4948,
-        0.5053
+        0.8282,
+        0.8511
       ],
       "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
       "sources": [
         {
           "bookmaker": "DraftKings",
-          "no_vig_probability": 0.50524,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 1.89,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.49476,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.89
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.93
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.50526,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.88,
-          "decimal_no": 1.92
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.4974,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 50,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.05,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.47,
-          "p_upper": 0.53,
-          "historical_ask_cents": 51,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.06,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC20DALLAR-LAR4",
-      "title": "Los Angeles R wins by over 3.5 points?",
-      "event_ticker": "KXNFLSPREAD-26DEC20DALLAR",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:41Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4900",
-        "yes_ask": "0.5000",
-        "no_bid": "0.5000",
-        "no_ask": "0.5100",
-        "yes_ask_size": "82304.20",
-        "no_ask_size": "3101.91"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4921,
-      "p_lower": 0.4621,
-      "p_upper": 0.5221,
-      "bookmaker_count": 6,
-      "cross_book_range": [
-        0.4778,
-        0.5
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.48303,
-          "observed_at_utc": "2026-12-17T13:45:53Z",
-          "decimal_yes": 1.98,
-          "decimal_no": 1.85
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.49476,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.89
-        },
-        {
-          "bookmaker": "BetUS",
-          "no_vig_probability": 0.47781,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.0,
-          "decimal_no": 1.83
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.48953,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.95,
-          "decimal_no": 1.87
-        },
-        {
-          "bookmaker": "Bovada",
-          "no_vig_probability": 0.49476,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
-          "decimal_yes": 1.93,
-          "decimal_no": 1.89
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.5,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 1.91,
-          "decimal_no": 1.91
-        }
-      ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4621,
-          "p_upper": 0.5221,
-          "historical_ask_cents": 50,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0579,
-          "research_price_ceiling_cents_with_2pp_cushion": 42,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.4779,
-          "p_upper": 0.5379,
-          "historical_ask_cents": 51,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0521,
-          "research_price_ceiling_cents_with_2pp_cushion": 43,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNFLGAME-26DEC20CLENYG",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:41Z",
-      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4100",
-        "yes_ask": "0.4200",
-        "no_bid": "0.5800",
-        "no_ask": "0.5900",
-        "yes_ask_size": "692120.26",
-        "no_ask_size": "28391.88"
-      },
-      "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4086,
-      "p_lower": 0.3786,
-      "p_upper": 0.4386,
-      "bookmaker_count": 9,
-      "cross_book_range": [
-        0.405,
-        0.4249
-      ],
-      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
-      "sources": [
-        {
-          "bookmaker": "DraftKings",
-          "no_vig_probability": 0.42494,
+          "no_vig_probability": 0.82815,
           "observed_at_utc": "2026-12-17T13:45:52Z",
-          "decimal_yes": 2.26,
-          "decimal_no": 1.67
-        },
-        {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.41772,
-          "observed_at_utc": "2026-12-17T13:49:35Z",
-          "decimal_yes": 2.3,
-          "decimal_no": 1.65
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.40648,
-          "observed_at_utc": "2026-12-17T13:48:47Z",
-          "decimal_yes": 2.38,
-          "decimal_no": 1.63
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.40648,
-          "observed_at_utc": "2026-12-17T13:49:11Z",
-          "decimal_yes": 2.38,
-          "decimal_no": 1.63
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.41688,
-          "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.28,
-          "decimal_no": 1.63
+          "decimal_yes": 1.16,
+          "decimal_no": 5.59
         },
         {
           "bookmaker": "BetUS",
-          "no_vig_probability": 0.405,
+          "no_vig_probability": 0.83571,
           "observed_at_utc": "2026-12-17T13:49:01Z",
-          "decimal_yes": 2.38,
+          "decimal_yes": 1.15,
+          "decimal_no": 5.85
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.84791,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 1.13,
+          "decimal_no": 6.3
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.83571,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.85
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.83571,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.85
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.85106,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.12,
+          "decimal_no": 6.4
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.8378,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.94
+        },
+        {
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.83916,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 6.0
+        },
+        {
+          "bookmaker": "Bovada",
+          "no_vig_probability": 0.83333,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.75
+        }
+      ],
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
+      "title": "Chicago wins",
+      "event_ticker": "KXNFLGAME-26DEC19CHIBUF",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
+      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
+      "model": "exact-outcome matched bookmaker no-vig consensus",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.4081,
+      "p_lower": 0.3781,
+      "p_upper": 0.4381,
+      "bookmaker_count": 9,
+      "cross_book_range": [
+        0.3985,
+        0.4184
+      ],
+      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
+      "sources": [
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.40806,
+          "observed_at_utc": "2026-12-17T13:45:52Z",
+          "decimal_yes": 2.35,
           "decimal_no": 1.62
         },
         {
-          "bookmaker": "BetMGM",
+          "bookmaker": "FanDuel",
           "no_vig_probability": 0.41772,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "observed_at_utc": "2026-12-17T13:49:35Z",
           "decimal_yes": 2.3,
           "decimal_no": 1.65
         },
         {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.40863,
-          "observed_at_utc": "2026-12-17T13:48:45Z",
-          "decimal_yes": 2.33,
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.39851,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 2.43,
           "decimal_no": 1.61
         },
         {
-          "bookmaker": "Bovada",
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.39851,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 2.43,
+          "decimal_no": 1.61
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.41837,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 2.28,
+          "decimal_no": 1.64
+        },
+        {
+          "bookmaker": "BetUS",
+          "no_vig_probability": 0.3995,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 2.42,
+          "decimal_no": 1.61
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.41582,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 2.29,
+          "decimal_no": 1.63
+        },
+        {
+          "bookmaker": "BetMGM",
           "no_vig_probability": 0.40806,
-          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "observed_at_utc": "2026-12-17T13:48:45Z",
           "decimal_yes": 2.35,
           "decimal_no": 1.62
+        },
+        {
+          "bookmaker": "Bovada",
+          "no_vig_probability": 0.4015,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 2.4,
+          "decimal_no": 1.61
         }
       ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.3786,
-          "p_upper": 0.4386,
-          "historical_ask_cents": 42,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0614,
-          "research_price_ceiling_cents_with_2pp_cushion": 33,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.5614,
-          "p_upper": 0.6214,
-          "historical_ask_cents": 59,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0486,
-          "research_price_ceiling_cents_with_2pp_cushion": 52,
-          "status": "research_only"
-        }
-      }
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
     },
     {
-      "ticker": "KXNBAGAME-26DEC17PORIND-IND",
-      "title": "Indiana wins",
-      "event_ticker": "KXNBAGAME-26DEC17PORIND",
-      "kalshi_observed_at_utc": "2026-12-17T13:49:41Z",
+      "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
+      "title": "Seattle wins",
+      "event_ticker": "KXNFLGAME-26DEC19SEAPHI",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
       "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-      "order_book_snapshot": {
-        "yes_bid": "0.4500",
-        "yes_ask": "0.4600",
-        "no_bid": "0.5400",
-        "no_ask": "0.5500",
-        "yes_ask_size": "2079.15",
-        "no_ask_size": "55.24"
-      },
       "model": "exact-outcome matched bookmaker no-vig consensus",
-      "model_status": "FRESH research estimate, check live Kalshi",
-      "fair_probability_mid": 0.4557,
-      "p_lower": 0.4257,
-      "p_upper": 0.4857,
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.8336,
+      "p_lower": 0.8025,
+      "p_upper": 0.8647,
       "bookmaker_count": 9,
       "cross_book_range": [
-        0.4499,
-        0.4649
+        0.8246,
+        0.8568
       ],
       "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
       "sources": [
         {
-          "bookmaker": "FanDuel",
-          "no_vig_probability": 0.44987,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 2.14,
-          "decimal_no": 1.75
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "no_vig_probability": 0.45573,
-          "observed_at_utc": "2026-12-17T13:48:38Z",
-          "decimal_yes": 2.09,
-          "decimal_no": 1.75
-        },
-        {
           "bookmaker": "DraftKings",
-          "no_vig_probability": 0.45995,
-          "observed_at_utc": "2026-12-17T13:49:09Z",
-          "decimal_yes": 2.09,
-          "decimal_no": 1.78
-        },
-        {
-          "bookmaker": "BetMGM",
-          "no_vig_probability": 0.45312,
-          "observed_at_utc": "2026-12-17T13:48:39Z",
-          "decimal_yes": 2.1,
-          "decimal_no": 1.74
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "no_vig_probability": 0.45269,
-          "observed_at_utc": "2026-12-17T13:48:49Z",
-          "decimal_yes": 2.14,
-          "decimal_no": 1.77
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "no_vig_probability": 0.45361,
-          "observed_at_utc": "2026-12-17T13:49:28Z",
-          "decimal_yes": 2.12,
-          "decimal_no": 1.76
-        },
-        {
-          "bookmaker": "BetRivers",
-          "no_vig_probability": 0.46494,
-          "observed_at_utc": "2026-12-17T13:49:27Z",
-          "decimal_yes": 2.06,
-          "decimal_no": 1.79
+          "no_vig_probability": 0.83309,
+          "observed_at_utc": "2026-12-17T13:45:52Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.74
         },
         {
           "bookmaker": "BetUS",
-          "no_vig_probability": 0.45736,
-          "observed_at_utc": "2026-12-17T13:48:55Z",
-          "decimal_yes": 2.1,
-          "decimal_no": 1.77
+          "no_vig_probability": 0.83333,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.75
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.85678,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 1.12,
+          "decimal_no": 6.7
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.83357,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.76
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.83357,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 5.76
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.83694,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.13,
+          "decimal_no": 5.8
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.84615,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.12,
+          "decimal_no": 6.16
+        },
+        {
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.83916,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.15,
+          "decimal_no": 6.0
         },
         {
           "bookmaker": "Bovada",
-          "no_vig_probability": 0.45736,
-          "observed_at_utc": "2026-12-17T13:48:32Z",
-          "decimal_yes": 2.1,
-          "decimal_no": 1.77
+          "no_vig_probability": 0.82459,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 1.17,
+          "decimal_no": 5.5
         }
       ],
-      "valuation": {
-        "yes": {
-          "p_lower": 0.4257,
-          "p_upper": 0.4857,
-          "historical_ask_cents": 46,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0543,
-          "research_price_ceiling_cents_with_2pp_cushion": 38,
-          "status": "research_only"
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20CINCAR-CIN",
+      "title": "Cincinnati wins",
+      "event_ticker": "KXNFLGAME-26DEC20CINCAR",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
+      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
+      "model": "exact-outcome matched bookmaker no-vig consensus",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.6322,
+      "p_lower": 0.6022,
+      "p_upper": 0.6622,
+      "bookmaker_count": 9,
+      "cross_book_range": [
+        0.6271,
+        0.6506
+      ],
+      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
+      "sources": [
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.63285,
+          "observed_at_utc": "2026-12-17T13:45:52Z",
+          "decimal_yes": 1.52,
+          "decimal_no": 2.62
         },
-        "no": {
-          "p_lower": 0.5143,
-          "p_upper": 0.5743,
-          "historical_ask_cents": 55,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0557,
-          "research_price_ceiling_cents_with_2pp_cushion": 47,
-          "status": "research_only"
+        {
+          "bookmaker": "BetUS",
+          "no_vig_probability": 0.62712,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.54,
+          "decimal_no": 2.59
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.62774,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 1.53,
+          "decimal_no": 2.58
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.63221,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 1.53,
+          "decimal_no": 2.63
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.63221,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 1.53,
+          "decimal_no": 2.63
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.6506,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.45,
+          "decimal_no": 2.7
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.63081,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.51,
+          "decimal_no": 2.58
+        },
+        {
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.63855,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 1.5,
+          "decimal_no": 2.65
+        },
+        {
+          "bookmaker": "Bovada",
+          "no_vig_probability": 0.63221,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 1.53,
+          "decimal_no": 2.63
         }
-      }
+      ],
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
+      "title": "Dallas wins",
+      "event_ticker": "KXNFLGAME-26DEC20DALLAR",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
+      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
+      "model": "exact-outcome matched bookmaker no-vig consensus",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.3711,
+      "p_lower": 0.3411,
+      "p_upper": 0.4011,
+      "bookmaker_count": 9,
+      "cross_book_range": [
+        0.3612,
+        0.391
+      ],
+      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
+      "sources": [
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.37226,
+          "observed_at_utc": "2026-12-17T13:45:53Z",
+          "decimal_yes": 2.58,
+          "decimal_no": 1.53
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.36715,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 2.62,
+          "decimal_no": 1.52
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.37108,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 2.61,
+          "decimal_no": 1.54
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.37108,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 2.61,
+          "decimal_no": 1.54
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.39098,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 2.43,
+          "decimal_no": 1.56
+        },
+        {
+          "bookmaker": "BetUS",
+          "no_vig_probability": 0.37288,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 2.59,
+          "decimal_no": 1.54
+        },
+        {
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.37046,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 2.6,
+          "decimal_no": 1.53
+        },
+        {
+          "bookmaker": "Bovada",
+          "no_vig_probability": 0.36124,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 2.67,
+          "decimal_no": 1.51
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.36829,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 2.59,
+          "decimal_no": 1.51
+        }
+      ],
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20DENLV-LV",
+      "title": "Las Vegas wins",
+      "event_ticker": "KXNFLGAME-26DEC20DENLV",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
+      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
+      "model": "exact-outcome matched bookmaker no-vig consensus",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.2727,
+      "p_lower": 0.2427,
+      "p_upper": 0.3027,
+      "bookmaker_count": 9,
+      "cross_book_range": [
+        0.2658,
+        0.2842
+      ],
+      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
+      "sources": [
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.27329,
+          "observed_at_utc": "2026-12-17T13:45:53Z",
+          "decimal_yes": 3.51,
+          "decimal_no": 1.32
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.27386,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 3.5,
+          "decimal_no": 1.32
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "no_vig_probability": 0.27273,
+          "observed_at_utc": "2026-12-17T13:48:47Z",
+          "decimal_yes": 3.52,
+          "decimal_no": 1.32
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "no_vig_probability": 0.27273,
+          "observed_at_utc": "2026-12-17T13:49:11Z",
+          "decimal_yes": 3.52,
+          "decimal_no": 1.32
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.28419,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 3.35,
+          "decimal_no": 1.33
+        },
+        {
+          "bookmaker": "BetUS",
+          "no_vig_probability": 0.27105,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 3.55,
+          "decimal_no": 1.32
+        },
+        {
+          "bookmaker": "BetMGM",
+          "no_vig_probability": 0.27536,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 3.5,
+          "decimal_no": 1.33
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "no_vig_probability": 0.26585,
+          "observed_at_utc": "2026-12-17T13:48:45Z",
+          "decimal_yes": 3.59,
+          "decimal_no": 1.3
+        },
+        {
+          "bookmaker": "Bovada",
+          "no_vig_probability": 0.27105,
+          "observed_at_utc": "2026-12-17T13:49:36Z",
+          "decimal_yes": 3.55,
+          "decimal_no": 1.32
+        }
+      ],
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC27SFKC-SF",
+      "title": "San Francisco wins",
+      "event_ticker": "KXNFLGAME-26DEC27SFKC",
+      "kalshi_observed_at_utc": "2026-12-17T18:43:11Z",
+      "bookmaker_cache_generated_at_utc": "2026-12-17T13:49:38Z",
+      "model": "exact-outcome matched bookmaker no-vig consensus",
+      "model_status": "HISTORICAL / WATCH ONLY; no actionable entry",
+      "fair_probability_mid": 0.567,
+      "p_lower": 0.537,
+      "p_upper": 0.597,
+      "bookmaker_count": 3,
+      "cross_book_range": [
+        0.559,
+        0.5736
+      ],
+      "uncertainty_note": "Heuristic conservative range from bookmaker disagreement and minimum ±3pp; not statistically validated.",
+      "sources": [
+        {
+          "bookmaker": "DraftKings",
+          "no_vig_probability": 0.55897,
+          "observed_at_utc": "2026-12-17T13:45:53Z",
+          "decimal_yes": 1.72,
+          "decimal_no": 2.18
+        },
+        {
+          "bookmaker": "FanDuel",
+          "no_vig_probability": 0.5736,
+          "observed_at_utc": "2026-12-17T13:49:35Z",
+          "decimal_yes": 1.68,
+          "decimal_no": 2.26
+        },
+        {
+          "bookmaker": "BetRivers",
+          "no_vig_probability": 0.56701,
+          "observed_at_utc": "2026-12-17T13:49:01Z",
+          "decimal_yes": 1.68,
+          "decimal_no": 2.2
+        }
+      ],
+      "warning": "Historical bookmaker data; do not place an order without refreshed evidence"
     }
   ],
-  "historical_evaluations": [],
   "last_fresh_estimates_generated_at_utc": "2026-12-17T13:49:41Z",
   "last_fresh_estimate_count": 25,
   "odds_cache_generated_at_utc": "2026-12-17T13:49:38Z",
-  "refreshed_sports": [
-    "basketball_nba",
-    "americanfootball_nfl"
-  ],
+  "refreshed_sports": [],
   "sports_alignment_diagnostics": {
-    "listed_series": 6,
-    "matching_contracts": 58,
-    "quoted_supplements": 18,
-    "candidate_book_calls": 18,
-    "fresh_by_series": {
-      "KXNFLGAME": 11,
-      "KXNBAGAME": 4,
-      "KXNBASPREAD": 3,
-      "KXNFLTOTAL": 3,
-      "KXNFLSPREAD": 3,
-      "KXNBATOTAL": 1
-    },
+    "listed_series": 0,
+    "matching_contracts": 0,
+    "quoted_supplements": 0,
+    "candidate_book_calls": 0,
+    "fresh_by_series": {},
     "sides_within_research_ceiling": 0
   },
   "player_prop_diagnostics": {
@@ -2421,7 +826,9 @@
     "matched_prop_tickers_in_input": 0,
     "fresh_exact_matches": 0
   },
-  "errors": [],
+  "errors": [
+    "odds refresh on cooldown; using timestamped cached evidence if available"
+  ],
   "budget": {
     "month": "2026-12",
     "requests": 65,
