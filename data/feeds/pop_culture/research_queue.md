@@ -1,23 +1,27 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-18T14:19:07Z
+Feed generated (UTC): 2026-12-18T19:04:34Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-DUNE-80` | 17 | 1 / 2 | 98 / 99 |
-| 2 | `KXPS6-26-DEC31` | 15 | 1 / 2 | 98 / 99 |
-| 3 | `KXSTEAMTOPSELLER-26DEC22-MAR` | 13 | 1 / 3 | 97 / 99 |
-| 4 | `KXTOPALBUM-26DEC26-YOU` | 10 | 20 / 51 | 49 / 80 |
-| 5 | `KXRANKLISTSONGTOP10-26DEC26-WHI` | 7 | 1 / 97 | 3 / 99 |
-| 6 | `KXOSCARNOMSPLAY-27-DEB` | 6 | 90 / 95 | 5 / 10 |
-| 7 | `KXRT-WER-90` | 15 | 2 / 3 | 97 / 98 |
-| 8 | `KXSTEAMTOPSELLER-26DEC22-AIO` | 11 | 1 / 6 | 94 / 99 |
-| 9 | `KXTOPALBUM-26DEC26-ULTI` | 9 | 1 / 10 | 90 / 99 |
-| 10 | `KXRANKLISTSONGTOP10-27JAN02-SLE` | 6 | 11 / 96 | 4 / 89 |
-| 11 | `KXOSCARNOMSPLAY-27-FJO` | 5 | 12 / 17 | 83 / 88 |
-| 12 | `KXRT-WER-87` | 15 | 4 / 5 | 95 / 96 |
-| 13 | `KXRANKLISTSONGTOP10-27JAN02-SAN` | 3 | 2 / 96 | 4 / 98 |
-| 14 | `KXRT-JUM-65` | 15 | 19 / 20 | 80 / 81 |
-| 15 | `KXRT-ANG-50` | 14 | 27 / 28 | 72 / 73 |
+| 1 | `KXRT-JUM-60` | 17 | 37 / 38 | 62 / 63 |
+| 2 | `KXSTEAMTOPSELLER-26DEC22-COU` | 17 | 1 / 3 | 97 / 99 |
+| 3 | `KXPS6-26-DEC31` | 15 | 1 / 2 | 98 / 99 |
+| 4 | `KXOSCARNOMSPLAY-27-OBS` | 10 | 52 / 55 | 45 / 48 |
+| 5 | `KXPERFORMSUPERBOWL-27B-PIN` | 8 | 1 / 5 | 95 / 99 |
+| 6 | `KXTOPSONG-26DEC26-LAS` | 8 | 1 / 75 | 25 / 99 |
+| 7 | `KXRANKLISTSONGTOP10-26DEC26-CHO` | 7 | 1 / 97 | 3 / 99 |
+| 8 | `KXTOPALBUM-27JAN02-THE` | 6 | 3 / 73 | 27 / 97 |
+| 9 | `KXRT-WER-65` | 17 | 78 / 79 | 21 / 22 |
+| 10 | `KXSTEAMTOPSELLER-26DEC22-ACE` | 13 | 1 / 2 | 98 / 99 |
+| 11 | `KXOSCARNOMSPLAY-27-CLU` | 10 | 73 / 75 | 25 / 27 |
+| 12 | `KXPERFORMSUPERBOWL-27B-QUA` | 8 | 1 / 5 | 95 / 99 |
+| 13 | `KXTOPSONG-26DEC26-ROC` | 5 | 1 / 16 | 84 / 99 |
+| 14 | `KXRANKLISTSONGTOP10-26DEC26-CHR` | 7 | 1 / 97 | 3 / 99 |
+| 15 | `KXRT-ANG-80` | 15 | 1 / 2 | 98 / 99 |
+| 16 | `KXRANKLISTSONGTOP10-27JAN02-CHR` | 3 | 2 / 96 | 4 / 98 |
+| 17 | `KXRT-PEN-45` | 13 | 71 / 72 | 28 / 29 |
+| 18 | `KXRANKLISTSONGTOP10-27JAN02-DEC` | 3 | 2 / 96 | 4 / 98 |
+| 19 | `KXRT-ART-88` | 12 | 49 / 53 | 47 / 51 |
