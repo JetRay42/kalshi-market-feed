@@ -1,26 +1,19 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-20T18:57:50Z
+Feed generated (UTC): 2026-12-20T22:16:03Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-MRI-90` | 17 | 8 / 9 | 91 / 92 |
-| 2 | `KXRANKLISTSONGTOP10-26DEC26-FEL` | 14 | 88 / 90 | 10 / 12 |
-| 3 | `KXSTEAMTOPSELLER-26DEC22-PAT` | 14 | 92 / 97 | 3 / 8 |
-| 4 | `KXPS6-26-DEC31` | 13 | 1 / 2 | 98 / 99 |
-| 5 | `KXPERFORMSUPERBOWL-27B-DOJ` | 8 | 4 / 8 | 92 / 96 |
-| 6 | `KXBILLBOARDRUNNERUPALBUM-27JAN02-THEA` | 7 | 4 / 70 | 30 / 96 |
-| 7 | `KXOSCARNOMSPLAY-27-BEH` | 7 | 4 / 8 | 92 / 96 |
-| 8 | `KXBILLBOARDRUNNERUPSONG-27JAN02-ROC` | 3 | 8 / 28 | 72 / 92 |
-| 9 | `KXRT-JUM-65` | 17 | 13 / 15 | 85 / 87 |
-| 10 | `KXRANKLISTSONGTOP10-26DEC26-THE` | 9 | 55 / 97 | 3 / 45 |
-| 11 | `KXSTEAMTOPSELLER-26DEC22-STE` | 12 | 1 / 8 | 92 / 99 |
-| 12 | `KXPERFORMSUPERBOWL-27B-JAS` | 8 | 2 / 7 | 93 / 98 |
-| 13 | `KXOSCARNOMSPLAY-27-DRA` | 7 | 1 / 4 | 96 / 99 |
-| 14 | `KXRT-WER-80` | 17 | 21 / 22 | 78 / 79 |
-| 15 | `KXRANKLISTSONGTOP10-27JAN02-JING` | 8 | 2 / 4 | 96 / 98 |
-| 16 | `KXRT-ANG-55` | 15 | 8 / 10 | 90 / 92 |
-| 17 | `KXRANKLISTSONGTOP10-27JAN02-UND` | 7 | 57 / 96 | 4 / 43 |
-| 18 | `KXRT-PEN-50` | 15 | 57 / 58 | 42 / 43 |
+| 1 | `KXRT-AVE-39` | 18 | 95 / 96 | 4 / 5 |
+| 2 | `KXPS6-26-DEC31` | 13 | 1 / 2 | 98 / 99 |
+| 3 | `KXOSCARNOMSPLAY-27-CLU` | 10 | 73 / 77 | 23 / 27 |
+| 4 | `KXPERFORMSUPERBOWL-27B-CHAP` | 10 | 1 / 2 | 98 / 99 |
+| 5 | `KXRANKLISTSONGTOP10-26DEC26-CHO` | 5 | 1 / 7 | 93 / 99 |
+| 6 | `KXRT-WER-65` | 17 | 80 / 81 | 19 / 20 |
+| 7 | `KXOSCARNOMSPLAY-27-DEB` | 10 | 96 / 99 | 1 / 4 |
+| 8 | `KXPERFORMSUPERBOWL-27B-TPA` | 8 | 1 / 5 | 95 / 99 |
+| 9 | `KXRT-JUM-80` | 16 | 1 / 2 | 98 / 99 |
+| 10 | `KXRT-MRI-55` | 16 | 96 / 98 | 2 / 4 |
+| 11 | `KXRT-ART-90` | 14 | 28 / 29 | 71 / 72 |
