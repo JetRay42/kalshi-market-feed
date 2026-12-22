@@ -1,36 +1,36 @@
 # Weather Politics — research shortlist
 
-Feed generated (UTC): 2026-12-22T18:31:20Z
+Feed generated (UTC): 2026-12-22T23:31:36Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXHIGHCHI-26DEC22-B55.5` | 18 | 3 / 4 | 96 / 97 |
-| 2 | `KXHIGHTMIN-26DEC22-B41.5` | 18 | 96 / 98 | 2 / 4 |
-| 3 | `KXRAIN-26DEC22-LEX` | 18 | 7 / 8 | 92 / 93 |
-| 4 | `KXAPRPOTUS-26DEC25-38.4` | 17 | 1 / 2 | 98 / 99 |
-| 5 | `KXHIGHTATL-26DEC22-B65.5` | 17 | 1 / 3 | 97 / 99 |
-| 6 | `KXHIGHTHOU-26DEC23-B72.5` | 17 | 58 / 60 | 40 / 42 |
-| 7 | `KXEIACRUDEW-26DEC23-T420` | 16 | 71 / 73 | 27 / 29 |
-| 8 | `KXRAINWKND-26DEC26-PHX` | 16 | 1 / 2 | 98 / 99 |
-| 9 | `KXLOWTDEN-26DEC22-B19.5` | 14 | 27 / 28 | 72 / 73 |
-| 10 | `KXTRUMPVH-26DEC25-T36.9` | 13 | 9 / 12 | 88 / 91 |
-| 11 | `KXLOWTCHI-26DEC23-B32.5` | 12 | 4 / 12 | 88 / 96 |
-| 12 | `KXEMPLOYMENTCOMBO-26DEC-4.2-100K` | 11 | 1 / 3 | 97 / 99 |
-| 13 | `KXFEDDC-27JAN-FEDDC` | 11 | 1 / 4 | 96 / 99 |
-| 14 | `KXFEDGOVNOM-27-KHAS` | 11 | 0 / 4 | 96 / 100 |
-| 15 | `KXHIGHCRKSI-26DEC23-T11.9` | 10 | 2 / 91 | 9 / 98 |
-| 16 | `CONTROLS-2028-D` | 9 | 88 / 89 | 11 / 12 |
-| 17 | `KXHIGHCEBBR-26DEC23-T13.9` | 9 | 1 / 10 | 90 / 99 |
-| 18 | `KXJOBREVISIONS-27JAN08-T-100000` | 7 | 81 / 91 | 9 / 19 |
-| 19 | `KXHIGHCSBGR-26DEC23-B33.95` | 6 | 2 / 53 | 47 / 98 |
-| 20 | `KXHIGHCVHHH-26DEC23-B18.95` | 6 | 2 / 96 | 4 / 98 |
-| 21 | `KXHKUNEMP-27JAN22-T3.5` | 6 | 89 / 99 | 1 / 11 |
-| 22 | `KXMXINFORMALEMP-27JAN21-T53.5` | 6 | 79 / 99 | 1 / 21 |
-| 23 | `KXUSCPIYEAR-31FEB01-T1.5` | 5 | 76 / 85 | 15 / 24 |
-| 24 | `KXHIGHCHI-26DEC22-T60` | 18 | 1 / 2 | 98 / 99 |
-| 25 | `KXHIGHTMIN-26DEC23-T31` | 17 | 1 / 2 | 98 / 99 |
-| 26 | `KXRAIN-26DEC22-SEA` | 18 | 1 / 3 | 97 / 99 |
-| 27 | `KXAPRPOTUS-26DEC25-38.2` | 17 | 2 / 3 | 97 / 98 |
-| 28 | `KXHIGHTATL-26DEC23-B67.5` | 17 | 24 / 25 | 75 / 76 |
+| 1 | `KXHIGHCHI-26DEC23-B60.5` | 17 | 11 / 12 | 88 / 89 |
+| 2 | `KXHIGHTMIN-26DEC23-B31.5` | 17 | 26 / 27 | 73 / 74 |
+| 3 | `KXRAIN-26DEC23-PVD` | 17 | 3 / 4 | 96 / 97 |
+| 4 | `KXHIGHTATL-26DEC23-T65` | 16 | 32 / 33 | 67 / 68 |
+| 5 | `KXRAINWKND-26DEC26-PHIL` | 16 | 43 / 44 | 56 / 57 |
+| 6 | `KXFEDDC-27JAN-FEDDC` | 14 | 1 / 4 | 96 / 99 |
+| 7 | `KXLOWTDEN-26DEC22-T19` | 14 | 62 / 68 | 32 / 38 |
+| 8 | `KXTRUMPVH-26DEC25-T36.9` | 14 | 9 / 12 | 88 / 91 |
+| 9 | `KXTRUMPNOMNUM-26DEC20-T1` | 13 | 1 / 2 | 98 / 99 |
+| 10 | `KXTSAD-26DEC22-T2600000` | 13 | 82 / 88 | 12 / 18 |
+| 11 | `KXTXERCOTPEAKD-26DEC23-T55000` | 13 | 15 / 23 | 77 / 85 |
+| 12 | `KXTRUMPACTD-26DEC23-YES` | 12 | 65 / 79 | 21 / 35 |
+| 13 | `CONTROLS-2028-D` | 11 | 88 / 89 | 11 / 12 |
+| 14 | `KXAAAGASWNJ-26DEC28-3.3600` | 11 | 57 / 71 | 29 / 43 |
+| 15 | `KXFEDGOVNOM-27-CWAL` | 11 | 0 / 3 | 97 / 100 |
+| 16 | `KXHIGHCEHAM-26DEC23-B11.95` | 11 | 79 / 98 | 2 / 21 |
+| 17 | `KXLOWTCHI-26DEC23-T30` | 11 | 65 / 89 | 11 / 35 |
+| 18 | `KXHIGHCRJTT-26DEC23-B12.95` | 10 | 48 / 68 | 32 / 52 |
+| 19 | `KXHIGHCRKSI-26DEC23-B8.95` | 10 | 9 / 91 | 9 / 91 |
+| 20 | `KXHIGHCEGLL-26DEC23-B14.95` | 9 | 1 / 11 | 89 / 99 |
+| 21 | `KXHIGHCLSGG-26DEC23-T10.9` | 9 | 2 / 95 | 5 / 98 |
+| 22 | `KXHIGHCLTFM-26DEC23-B13.95` | 9 | 2 / 95 | 5 / 98 |
+| 23 | `KXHIGHCVHHH-26DEC23-B20.95` | 9 | 2 / 95 | 5 / 98 |
+| 24 | `KXHIGHCSBGR-26DEC23-B31.95` | 8 | 2 / 92 | 8 / 98 |
+| 25 | `KXUSCPIYEAR-31FEB01-T6.0` | 5 | 4 / 14 | 86 / 96 |
+| 26 | `KXHIGHCHI-26DEC23-B62.5` | 17 | 1 / 2 | 98 / 99 |
+| 27 | `KXHIGHTMIN-26DEC23-T31` | 17 | 1 / 2 | 98 / 99 |
+| 28 | `KXRAIN-26DEC23-DEN` | 17 | 13 / 14 | 86 / 87 |
