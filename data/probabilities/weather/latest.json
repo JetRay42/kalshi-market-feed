@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-24T21:48:24Z",
-  "input_feed_generated_at_utc": "2026-12-24T21:48:02Z",
+  "generated_at_utc": "2026-12-25T01:58:16Z",
+  "input_feed_generated_at_utc": "2026-12-25T01:57:59Z",
   "source_type": "Open-Meteo gridded forecasts plus next-day Kalshi market discovery",
   "research_only": true,
-  "estimated_contracts": 20,
+  "estimated_contracts": 21,
   "evaluations": [
     {
       "ticker": "KXHIGHCHI-26DEC25-B35.5",
@@ -12,8 +12,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMDW",
       "location": "Chicago Midway",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:57Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -42,72 +42,19 @@
         "yes": {
           "p_lower": 0.1251,
           "p_upper": 0.2965,
-          "historical_ask_cents": 26,
+          "historical_ask_cents": 33,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1549,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2249,
           "research_price_ceiling_cents_with_2pp_cushion": 9,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.7035,
           "p_upper": 0.8749,
-          "historical_ask_cents": 75,
+          "historical_ask_cents": 68,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0665,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0035,
           "research_price_ceiling_cents_with_2pp_cushion": 66,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXHIGHCHI-26DEC25-B37.5",
-      "title": "Will the maximum temperature be 37-38° on Dec 25, 2026?",
-      "event_date": "2026-12-25",
-      "settlement_code": "CLIMDW",
-      "location": "Chicago Midway",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
-      "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
-      "forecast_source_url": "https://open-meteo.com/en/docs",
-      "calibration": {
-        "n_days": 101,
-        "forecast_horizon_days": 1,
-        "mean_error_f": 0.192,
-        "std_error_f": 2.801,
-        "mae_f": 2.166,
-        "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
-      },
-      "weather_condition": [
-        "bin",
-        36.5,
-        38.5
-      ],
-      "forecast_max_f": 33.3,
-      "p_mid": 0.1152,
-      "p_lower": 0.0343,
-      "p_upper": 0.1925,
-      "mean_f": 33.49,
-      "sd_f": 3.22,
-      "confidence": "proxy_only_unvalidated_station",
-      "uncertainty_note": "Heuristic sensitivity range (forecast mean ±1.5°F, dispersion 0.8–1.25x); not an empirical confidence interval or Kalshi-station-validated model.",
-      "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
-      "valuation": {
-        "yes": {
-          "p_lower": 0.0343,
-          "p_upper": 0.1925,
-          "historical_ask_cents": 54,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.5257,
-          "research_price_ceiling_cents_with_2pp_cushion": null,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.8075,
-          "p_upper": 0.9657,
-          "historical_ask_cents": 47,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3175,
-          "research_price_ceiling_cents_with_2pp_cushion": 76,
           "status": "research_only"
         }
       }
@@ -118,8 +65,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMDW",
       "location": "Chicago Midway",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -148,18 +95,18 @@
         "yes": {
           "p_lower": 0.0053,
           "p_upper": 0.1061,
-          "historical_ask_cents": 17,
+          "historical_ask_cents": 16,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1747,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1647,
           "research_price_ceiling_cents_with_2pp_cushion": null,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.8939,
           "p_upper": 0.9947,
-          "historical_ask_cents": 84,
+          "historical_ask_cents": 85,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0439,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0339,
           "research_price_ceiling_cents_with_2pp_cushion": 86,
           "status": "research_only"
         }
@@ -171,8 +118,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMDW",
       "location": "Chicago Midway",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -224,8 +171,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMDW",
       "location": "Chicago Midway",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -272,13 +219,66 @@
       }
     },
     {
-      "ticker": "KXHIGHTATL-26DEC25-B42.5",
-      "title": "Will the maximum temperature be 42-43° on Dec 25, 2026?",
+      "ticker": "KXHIGHCHI-26DEC25-T42",
+      "title": "Will the maximum temperature be >42° on Dec 25, 2026?",
+      "event_date": "2026-12-25",
+      "settlement_code": "CLIMDW",
+      "location": "Chicago Midway",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
+      "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
+      "forecast_source_url": "https://open-meteo.com/en/docs",
+      "calibration": {
+        "n_days": 101,
+        "forecast_horizon_days": 1,
+        "mean_error_f": 0.192,
+        "std_error_f": 2.801,
+        "mae_f": 2.166,
+        "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
+      },
+      "weather_condition": [
+        "above",
+        42.5,
+        null
+      ],
+      "forecast_max_f": 33.3,
+      "p_mid": 0.0026,
+      "p_lower": 0.0,
+      "p_upper": 0.0311,
+      "mean_f": 33.49,
+      "sd_f": 3.22,
+      "confidence": "proxy_only_unvalidated_station",
+      "uncertainty_note": "Heuristic sensitivity range (forecast mean ±1.5°F, dispersion 0.8–1.25x); not an empirical confidence interval or Kalshi-station-validated model.",
+      "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
+      "valuation": {
+        "yes": {
+          "p_lower": 0,
+          "p_upper": 0.0311,
+          "historical_ask_cents": 1,
+          "general_taker_fee_one_share_dollars": 0.01,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.02,
+          "research_price_ceiling_cents_with_2pp_cushion": null,
+          "status": "research_only"
+        },
+        "no": {
+          "p_lower": 0.9689,
+          "p_upper": 1,
+          "historical_ask_cents": null,
+          "general_taker_fee_one_share_dollars": null,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": null,
+          "research_price_ceiling_cents_with_2pp_cushion": 93,
+          "status": "research_only"
+        }
+      }
+    },
+    {
+      "ticker": "KXHIGHTATL-26DEC25-B44.5",
+      "title": "Will the maximum temperature be 44-45° on Dec 25, 2026?",
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -291,13 +291,13 @@
       },
       "weather_condition": [
         "bin",
-        41.5,
-        43.5
+        43.5,
+        45.5
       ],
       "forecast_max_f": 40.3,
-      "p_mid": 0.1476,
-      "p_lower": 0.0577,
-      "p_upper": 0.2419,
+      "p_mid": 0.0655,
+      "p_lower": 0.0107,
+      "p_upper": 0.1276,
       "mean_f": 39.22,
       "sd_f": 3.19,
       "confidence": "proxy_only_unvalidated_station",
@@ -305,21 +305,21 @@
       "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
       "valuation": {
         "yes": {
-          "p_lower": 0.0577,
-          "p_upper": 0.2419,
-          "historical_ask_cents": 2,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0277,
-          "research_price_ceiling_cents_with_2pp_cushion": 2,
+          "p_lower": 0.0107,
+          "p_upper": 0.1276,
+          "historical_ask_cents": 59,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.5993,
+          "research_price_ceiling_cents_with_2pp_cushion": null,
           "status": "research_only"
         },
         "no": {
-          "p_lower": 0.7581,
-          "p_upper": 0.9423,
-          "historical_ask_cents": 99,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2419,
-          "research_price_ceiling_cents_with_2pp_cushion": 71,
+          "p_lower": 0.8724,
+          "p_upper": 0.9893,
+          "historical_ask_cents": 47,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3824,
+          "research_price_ceiling_cents_with_2pp_cushion": 84,
           "status": "research_only"
         }
       }
@@ -330,8 +330,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -360,18 +360,18 @@
         "yes": {
           "p_lower": 0.0011,
           "p_upper": 0.0709,
-          "historical_ask_cents": 43,
+          "historical_ask_cents": 37,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.4489,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.3889,
           "research_price_ceiling_cents_with_2pp_cushion": null,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.9291,
           "p_upper": 0.9989,
-          "historical_ask_cents": 58,
+          "historical_ask_cents": 65,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3291,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.2591,
           "research_price_ceiling_cents_with_2pp_cushion": 89,
           "status": "research_only"
         }
@@ -383,8 +383,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -436,8 +436,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -489,8 +489,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -542,8 +542,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMSP",
       "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:55Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:53Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -572,18 +572,18 @@
         "yes": {
           "p_lower": 0.1244,
           "p_upper": 0.3053,
-          "historical_ask_cents": 29,
+          "historical_ask_cents": 24,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1856,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1356,
           "research_price_ceiling_cents_with_2pp_cushion": 9,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.6947,
           "p_upper": 0.8756,
-          "historical_ask_cents": 75,
+          "historical_ask_cents": 82,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0753,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.1453,
           "research_price_ceiling_cents_with_2pp_cushion": 65,
           "status": "research_only"
         }
@@ -595,8 +595,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMSP",
       "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:55Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -625,72 +625,19 @@
         "yes": {
           "p_lower": 0.032,
           "p_upper": 0.1952,
-          "historical_ask_cents": 31,
+          "historical_ask_cents": 32,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.298,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.308,
           "research_price_ceiling_cents_with_2pp_cushion": null,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.8048,
           "p_upper": 0.968,
-          "historical_ask_cents": 75,
+          "historical_ask_cents": 70,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0348,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0848,
           "research_price_ceiling_cents_with_2pp_cushion": 76,
-          "status": "research_only"
-        }
-      }
-    },
-    {
-      "ticker": "KXHIGHTMIN-26DEC25-B35.5",
-      "title": "Will the maximum temperature be 35-36° on Dec 25, 2026?",
-      "event_date": "2026-12-25",
-      "settlement_code": "CLIMSP",
-      "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
-      "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
-      "forecast_source_url": "https://open-meteo.com/en/docs",
-      "calibration": {
-        "n_days": 101,
-        "forecast_horizon_days": 1,
-        "mean_error_f": 0.624,
-        "std_error_f": 2.72,
-        "mae_f": 2.095,
-        "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
-      },
-      "weather_condition": [
-        "bin",
-        34.5,
-        36.5
-      ],
-      "forecast_max_f": 28.9,
-      "p_mid": 0.043,
-      "p_lower": 0.0045,
-      "p_upper": 0.1063,
-      "mean_f": 29.52,
-      "sd_f": 3.13,
-      "confidence": "proxy_only_unvalidated_station",
-      "uncertainty_note": "Heuristic sensitivity range (forecast mean ±1.5°F, dispersion 0.8–1.25x); not an empirical confidence interval or Kalshi-station-validated model.",
-      "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
-      "valuation": {
-        "yes": {
-          "p_lower": 0.0045,
-          "p_upper": 0.1063,
-          "historical_ask_cents": 26,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2755,
-          "research_price_ceiling_cents_with_2pp_cushion": null,
-          "status": "research_only"
-        },
-        "no": {
-          "p_lower": 0.8937,
-          "p_upper": 0.9955,
-          "historical_ask_cents": 77,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.1037,
-          "research_price_ceiling_cents_with_2pp_cushion": 86,
           "status": "research_only"
         }
       }
@@ -701,8 +648,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMSP",
       "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:55Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -754,8 +701,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMSP",
       "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:47:56Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -784,18 +731,18 @@
         "yes": {
           "p_lower": 0.4171,
           "p_upper": 0.8388,
-          "historical_ask_cents": 10,
+          "historical_ask_cents": 8,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3071,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3271,
           "research_price_ceiling_cents_with_2pp_cushion": 37,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.1612,
           "p_upper": 0.5829,
-          "historical_ask_cents": 92,
+          "historical_ask_cents": 96,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.7688,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.8088,
           "research_price_ceiling_cents_with_2pp_cushion": 13,
           "status": "research_only"
         }
@@ -807,8 +754,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIMSP",
       "location": "Minneapolis (MSP)",
-      "kalshi_observed_at_utc": "2026-12-24T21:48:23Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:57:52Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -837,31 +784,137 @@
         "yes": {
           "p_lower": 0,
           "p_upper": 0.0279,
-          "historical_ask_cents": 2,
+          "historical_ask_cents": 1,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.03,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.02,
           "research_price_ceiling_cents_with_2pp_cushion": null,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.9721,
           "p_upper": 1,
-          "historical_ask_cents": 99,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.0279,
+          "historical_ask_cents": null,
+          "general_taker_fee_one_share_dollars": null,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": null,
           "research_price_ceiling_cents_with_2pp_cushion": 94,
           "status": "research_only"
         }
       }
     },
     {
-      "ticker": "KXHIGHTATL-26DEC25-B44.5",
-      "title": "Will the maximum temperature be 44-45° on Dec 25, 2026?",
+      "ticker": "KXHIGHTMIN-26DEC25-B35.5",
+      "title": "Will the maximum temperature be 35-36° on Dec 25, 2026?",
+      "event_date": "2026-12-25",
+      "settlement_code": "CLIMSP",
+      "location": "Minneapolis (MSP)",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:15Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
+      "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
+      "forecast_source_url": "https://open-meteo.com/en/docs",
+      "calibration": {
+        "n_days": 101,
+        "forecast_horizon_days": 1,
+        "mean_error_f": 0.624,
+        "std_error_f": 2.72,
+        "mae_f": 2.095,
+        "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
+      },
+      "weather_condition": [
+        "bin",
+        34.5,
+        36.5
+      ],
+      "forecast_max_f": 28.9,
+      "p_mid": 0.043,
+      "p_lower": 0.0045,
+      "p_upper": 0.1063,
+      "mean_f": 29.52,
+      "sd_f": 3.13,
+      "confidence": "proxy_only_unvalidated_station",
+      "uncertainty_note": "Heuristic sensitivity range (forecast mean ±1.5°F, dispersion 0.8–1.25x); not an empirical confidence interval or Kalshi-station-validated model.",
+      "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
+      "valuation": {
+        "yes": {
+          "p_lower": 0.0045,
+          "p_upper": 0.1063,
+          "historical_ask_cents": 33,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.3455,
+          "research_price_ceiling_cents_with_2pp_cushion": null,
+          "status": "research_only"
+        },
+        "no": {
+          "p_lower": 0.8937,
+          "p_upper": 0.9955,
+          "historical_ask_cents": 71,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.1637,
+          "research_price_ceiling_cents_with_2pp_cushion": 86,
+          "status": "research_only"
+        }
+      }
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC25-B37.5",
+      "title": "Will the maximum temperature be 37-38° on Dec 25, 2026?",
+      "event_date": "2026-12-25",
+      "settlement_code": "CLIMDW",
+      "location": "Chicago Midway",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:15Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
+      "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
+      "forecast_source_url": "https://open-meteo.com/en/docs",
+      "calibration": {
+        "n_days": 101,
+        "forecast_horizon_days": 1,
+        "mean_error_f": 0.192,
+        "std_error_f": 2.801,
+        "mae_f": 2.166,
+        "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
+      },
+      "weather_condition": [
+        "bin",
+        36.5,
+        38.5
+      ],
+      "forecast_max_f": 33.3,
+      "p_mid": 0.1152,
+      "p_lower": 0.0343,
+      "p_upper": 0.1925,
+      "mean_f": 33.49,
+      "sd_f": 3.22,
+      "confidence": "proxy_only_unvalidated_station",
+      "uncertainty_note": "Heuristic sensitivity range (forecast mean ±1.5°F, dispersion 0.8–1.25x); not an empirical confidence interval or Kalshi-station-validated model.",
+      "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
+      "valuation": {
+        "yes": {
+          "p_lower": 0.0343,
+          "p_upper": 0.1925,
+          "historical_ask_cents": 52,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.5057,
+          "research_price_ceiling_cents_with_2pp_cushion": null,
+          "status": "research_only"
+        },
+        "no": {
+          "p_lower": 0.8075,
+          "p_upper": 0.9657,
+          "historical_ask_cents": 49,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.2975,
+          "research_price_ceiling_cents_with_2pp_cushion": 76,
+          "status": "research_only"
+        }
+      }
+    },
+    {
+      "ticker": "KXHIGHTATL-26DEC25-B42.5",
+      "title": "Will the maximum temperature be 42-43° on Dec 25, 2026?",
       "event_date": "2026-12-25",
       "settlement_code": "CLIATL",
       "location": "Atlanta (ATL)",
-      "kalshi_observed_at_utc": "2026-12-24T21:48:23Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:15Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -874,13 +927,13 @@
       },
       "weather_condition": [
         "bin",
-        43.5,
-        45.5
+        41.5,
+        43.5
       ],
       "forecast_max_f": 40.3,
-      "p_mid": 0.0655,
-      "p_lower": 0.0107,
-      "p_upper": 0.1276,
+      "p_mid": 0.1476,
+      "p_lower": 0.0577,
+      "p_upper": 0.2419,
       "mean_f": 39.22,
       "sd_f": 3.19,
       "confidence": "proxy_only_unvalidated_station",
@@ -888,21 +941,21 @@
       "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
       "valuation": {
         "yes": {
-          "p_lower": 0.0107,
-          "p_upper": 0.1276,
-          "historical_ask_cents": 53,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.5393,
-          "research_price_ceiling_cents_with_2pp_cushion": null,
+          "p_lower": 0.0577,
+          "p_upper": 0.2419,
+          "historical_ask_cents": 3,
+          "general_taker_fee_one_share_dollars": 0.01,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0177,
+          "research_price_ceiling_cents_with_2pp_cushion": 2,
           "status": "research_only"
         },
         "no": {
-          "p_lower": 0.8724,
-          "p_upper": 0.9893,
-          "historical_ask_cents": 48,
-          "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.3724,
-          "research_price_ceiling_cents_with_2pp_cushion": 84,
+          "p_lower": 0.7581,
+          "p_upper": 0.9423,
+          "historical_ask_cents": 98,
+          "general_taker_fee_one_share_dollars": 0.01,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2319,
+          "research_price_ceiling_cents_with_2pp_cushion": 71,
           "status": "research_only"
         }
       }
@@ -913,8 +966,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIPHX",
       "location": "Phoenix (PHX)",
-      "kalshi_observed_at_utc": "2026-12-24T21:48:24Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:16Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -943,18 +996,18 @@
         "yes": {
           "p_lower": 0.1485,
           "p_upper": 0.2863,
-          "historical_ask_cents": 54,
+          "historical_ask_cents": 58,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.4115,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.4515,
           "research_price_ceiling_cents_with_2pp_cushion": 11,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.7137,
           "p_upper": 0.8515,
-          "historical_ask_cents": 47,
+          "historical_ask_cents": 43,
           "general_taker_fee_one_share_dollars": 0.02,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.2237,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.2637,
           "research_price_ceiling_cents_with_2pp_cushion": 67,
           "status": "research_only"
         }
@@ -966,8 +1019,8 @@
       "event_date": "2026-12-25",
       "settlement_code": "CLIPHX",
       "location": "Phoenix (PHX)",
-      "kalshi_observed_at_utc": "2026-12-24T21:48:24Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:16Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -996,31 +1049,31 @@
         "yes": {
           "p_lower": 0.0958,
           "p_upper": 0.2642,
-          "historical_ask_cents": 3,
+          "historical_ask_cents": 4,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0558,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0458,
           "research_price_ceiling_cents_with_2pp_cushion": 6,
           "status": "research_only"
         },
         "no": {
           "p_lower": 0.7358,
           "p_upper": 0.9042,
-          "historical_ask_cents": 98,
+          "historical_ask_cents": 97,
           "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2542,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2442,
           "research_price_ceiling_cents_with_2pp_cushion": 69,
           "status": "research_only"
         }
       }
     },
     {
-      "ticker": "KXHIGHTPHX-26DEC25-T62",
-      "title": "Will the maximum temperature be <62° on Dec 25, 2026?",
+      "ticker": "KXHIGHTPHX-26DEC25-B64.5",
+      "title": "Will the maximum temperature be 64-65° on Dec 25, 2026?",
       "event_date": "2026-12-25",
       "settlement_code": "CLIPHX",
       "location": "Phoenix (PHX)",
-      "kalshi_observed_at_utc": "2026-12-24T21:48:24Z",
-      "forecast_retrieved_at_utc": "2026-12-24T21:48:24.369305+00:00",
+      "kalshi_observed_at_utc": "2026-12-25T01:58:16Z",
+      "forecast_retrieved_at_utc": "2026-12-25T01:58:16.326371+00:00",
       "forecast_provider": "Open-Meteo gridded forecast; NOT Kalshi settlement source",
       "forecast_source_url": "https://open-meteo.com/en/docs",
       "calibration": {
@@ -1032,14 +1085,14 @@
         "dataset": "Open-Meteo previous-run forecasts vs gridded historical reanalysis; NOT Kalshi Weather Company settlement observations"
       },
       "weather_condition": [
-        "below",
-        null,
-        61.5
+        "bin",
+        63.5,
+        65.5
       ],
       "forecast_max_f": 65.9,
-      "p_mid": 0.2425,
-      "p_lower": 0.0773,
-      "p_upper": 0.4184,
+      "p_mid": 0.2273,
+      "p_lower": 0.1644,
+      "p_upper": 0.2795,
       "mean_f": 63.88,
       "sd_f": 3.4,
       "confidence": "proxy_only_unvalidated_station",
@@ -1047,31 +1100,31 @@
       "model_status": "RESEARCH ONLY: Weather Company final station reading not independently validated; never automate as confirmed +EV",
       "valuation": {
         "yes": {
-          "p_lower": 0.0773,
-          "p_upper": 0.4184,
-          "historical_ask_cents": 2,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0473,
-          "research_price_ceiling_cents_with_2pp_cushion": 4,
+          "p_lower": 0.1644,
+          "p_upper": 0.2795,
+          "historical_ask_cents": 43,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.2856,
+          "research_price_ceiling_cents_with_2pp_cushion": 13,
           "status": "research_only"
         },
         "no": {
-          "p_lower": 0.5816,
-          "p_upper": 0.9227,
-          "historical_ask_cents": 99,
-          "general_taker_fee_one_share_dollars": 0.01,
-          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": -0.4184,
-          "research_price_ceiling_cents_with_2pp_cushion": 54,
+          "p_lower": 0.7205,
+          "p_upper": 0.8356,
+          "historical_ask_cents": 62,
+          "general_taker_fee_one_share_dollars": 0.02,
+          "edge_lower_at_historical_ask_after_general_taker_fee_dollars": 0.0805,
+          "research_price_ceiling_cents_with_2pp_cushion": 68,
           "status": "research_only"
         }
       }
     }
   ],
   "diagnostics": {
-    "existing_weather_sample": 164,
+    "existing_weather_sample": 151,
     "active_future_market_candidates": 24,
-    "supplemented": 5,
-    "quoted_supplements": 5,
+    "supplemented": 6,
+    "quoted_supplements": 6,
     "sources_queried": 4
   },
   "errors": [],
