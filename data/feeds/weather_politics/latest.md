@@ -1,176 +1,163 @@
 # Kalshi public order-book snapshots (v2)
 
-Updated UTC: **2026-12-24T21:48:02Z** · Books: **164** of **164** selected · Warnings: **0**
+Updated UTC: **2026-12-25T01:57:59Z** · Books: **151** of **151** selected · Warnings: **0**
 
 > Research snapshots only: no live execution guarantee. Recheck market status, fees and settlement rules before placing any order.
 
-**Coverage by series:** CONTROLS: 2, KXAPRPOTUS: 7, KXBRJOBS: 7, KXCHAICUTS: 1, KXCHCUTS: 7, KXDIESELD: 7, KXDIESELW: 7, KXECONSTATU3: 7, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCEBBR: 7, KXHIGHCEDDB: 7, KXHIGHCEGLL: 7, KXHIGHCEHAM: 7, KXHIGHCHI: 10, KXHIGHCLSGG: 7, KXHIGHCLTFM: 6, KXHIGHTATL: 10, KXHIGHTMIN: 10, KXLOWTCHI: 6, KXLOWTDEN: 6, KXRAIN: 8, KXRAINWKND: 8, KXTRUMPACTD: 1, KXTRUMPNOMNUM: 5, KXTRUMPVH: 1, KXUSCPIYEAR: 7
+**Coverage by series:** CONTROLS: 2, KXAPRPOTUS: 7, KXEMPLOYMENTCOMBO: 7, KXFEDDC: 1, KXFEDGOVNOM: 5, KXHIGHCHI: 10, KXHIGHCRJTT: 6, KXHIGHCRKSI: 6, KXHIGHCSBGR: 7, KXHIGHCVHHH: 6, KXHIGHTATL: 10, KXHIGHTHOU: 7, KXHIGHTMIN: 10, KXHKUNEMP: 6, KXJOBREVISIONS: 5, KXLOWTCHI: 6, KXLOWTDEN: 6, KXMXINFORMALEMP: 7, KXPHUNEMP: 7, KXRAIN: 8, KXRAINWKND: 8, KXSPRLVL: 7, KXUSCPIYEAR: 7
 
 | Ticker | Reason | Contract | YES bid | YES ask | YES ask size | NO bid | NO ask | NO ask size | Observed UTC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
-| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8800 | 0.8900 | 7848.38 | 0.1100 | 0.1200 | 16668.23 | 2026-12-24T21:47:56Z |
-| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 13168.85 | 0.8900 | 0.9000 | 31980.28 | 2026-12-24T21:47:57Z |
-| KXAPRPOTUS-26DEC25-36.7 | series:KXAPRPOTUS | Will the President's approval rating be between 36.6 and 36.8 acc | — | 0.0100 | 3246.30 | 0.9900 | — | — | 2026-12-24T21:47:58Z |
-| KXAPRPOTUS-26DEC25-37.0 | series:KXAPRPOTUS | Will the President's approval rating be between 36.9 and 37.1 acc | — | 0.0100 | 2227.00 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXAPRPOTUS-26DEC25-37.3 | series:KXAPRPOTUS | Will the President's approval rating be between 37.2 and 37.4 acc | — | 0.0100 | 1674.49 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXAPRPOTUS-26DEC25-37.6 | series:KXAPRPOTUS | Will the President's approval rating be between 37.5 and 37.7 acc | 0.8700 | 0.9100 | 7623.73 | 0.0900 | 0.1300 | 99.83 | 2026-12-24T21:47:59Z |
-| KXAPRPOTUS-26DEC25-37.9 | series:KXAPRPOTUS | Will the President's approval rating be between 37.8 and 38.0 acc | 0.0900 | 0.1300 | 5.00 | 0.8700 | 0.9100 | 4.00 | 2026-12-24T21:47:58Z |
-| KXAPRPOTUS-26DEC25-38.2 | series:KXAPRPOTUS | Will the President's approval rating be between 38.1 and 38.3 acc | 0.0100 | 0.0200 | 4032.67 | 0.9800 | 0.9900 | 3898.53 | 2026-12-24T21:47:58Z |
-| KXAPRPOTUS-26DEC25-38.4 | series:KXAPRPOTUS | Will the President's approval rating be above 38.3 according to R | — | 0.0100 | 1252.07 | 0.9900 | — | — | 2026-12-24T21:47:58Z |
-| KXBRJOBS-26DEC30-T-25000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.8200 | 0.9100 | 200.00 | 0.0900 | 0.1800 | 0.01 | 2026-12-24T21:48:00Z |
-| KXBRJOBS-26DEC30-T0 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.6000 | 0.6600 | 0.01 | 0.3400 | 0.4000 | 200.00 | 2026-12-24T21:47:59Z |
-| KXBRJOBS-26DEC30-T125000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.0100 | 0.1100 | 200.00 | 0.8900 | 0.9900 | 202.00 | 2026-12-24T21:47:59Z |
-| KXBRJOBS-26DEC30-T150000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.0100 | 0.1000 | 200.00 | 0.9000 | 0.9900 | 2.00 | 2026-12-24T21:47:59Z |
-| KXBRJOBS-26DEC30-T25000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.3800 | 0.4400 | 0.01 | 0.5600 | 0.6200 | 0.01 | 2026-12-24T21:47:59Z |
-| KXBRJOBS-26DEC30-T50000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.1600 | 0.2600 | 200.00 | 0.7400 | 0.8400 | 200.00 | 2026-12-24T21:47:59Z |
-| KXBRJOBS-26DEC30-T75000 | series:KXBRJOBS | Will Brazil's net formal job creation for November 2026 be above  | 0.0500 | 0.1500 | 200.00 | 0.8500 | 0.9500 | 200.00 | 2026-12-24T21:47:59Z |
-| KXCHAICUTS-27JAN07-T1 | series:KXCHAICUTS | Will “Artificial Intelligence” be the #1 reason for job cuts in C | 0.0100 | 0.0900 | 209.97 | 0.9100 | 0.9900 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T10000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.9000 | — | — | — | 0.1000 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T20000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.7900 | 0.9900 | 200.00 | 0.0100 | 0.2100 | 200.00 | 2026-12-24T21:48:01Z |
-| KXCHCUTS-27JAN07-T30000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.6800 | 0.8800 | 200.00 | 0.1200 | 0.3200 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T60000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.1200 | 0.3200 | 200.00 | 0.6800 | 0.8800 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T70000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.0500 | 0.2500 | 200.00 | 0.7500 | 0.9500 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T80000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.0200 | 0.2200 | 200.00 | 0.7800 | 0.9800 | 200.00 | 2026-12-24T21:48:00Z |
-| KXCHCUTS-27JAN07-T90000 | series:KXCHCUTS | Will United States Challenger Job Cuts for December 2026 be above | 0.0100 | 0.2100 | 200.00 | 0.7900 | 0.9900 | 200.00 | 2026-12-24T21:48:00Z |
-| KXDIESELD-26DEC25-T4.965 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $4.965? | 0.9000 | 0.9100 | 2000.52 | 0.0900 | 0.1000 | 5.00 | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T4.970 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $4.970? | 0.1000 | 0.1400 | 2000.17 | 0.8600 | 0.9000 | 2000.30 | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T4.975 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $4.975? | 0.0100 | 0.0300 | 4400.67 | 0.9700 | 0.9900 | 4000.00 | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T4.980 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $4.980? | 0.0100 | 0.0300 | 4400.10 | 0.9700 | 0.9900 | 4000.00 | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T5.030 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $5.030? | — | 0.0200 | 4450.00 | 0.9800 | — | — | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T5.035 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $5.035? | — | 0.0200 | 4450.00 | 0.9800 | — | — | 2026-12-24T21:48:01Z |
-| KXDIESELD-26DEC25-T5.040 | series:KXDIESELD | Will Diesel Price on December 25, 2026 be above $5.040? | — | 0.0200 | 4450.00 | 0.9800 | — | — | 2026-12-24T21:48:01Z |
-| KXDIESELW-26DEC28-T4.88 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $4.88? | 0.9800 | — | — | — | 0.0200 | 4000.00 | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T4.90 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $4.90? | 0.9600 | 0.9700 | 1000.00 | 0.0300 | 0.0400 | 5000.00 | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T4.92 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $4.92? | 0.6300 | 0.6600 | 1039.02 | 0.3400 | 0.3700 | 12.00 | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T4.94 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $4.94? | 0.0900 | 0.1000 | 2000.00 | 0.9000 | 0.9100 | 2000.00 | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T5.16 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $5.16? | — | 0.0200 | 4000.00 | 0.9800 | — | — | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T5.18 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $5.18? | — | 0.0200 | 4000.00 | 0.9800 | — | — | 2026-12-24T21:48:02Z |
-| KXDIESELW-26DEC28-T5.20 | series:KXDIESELW | Will Diesel Price on December 28, 2026 be above $5.20? | — | 0.0200 | 4000.00 | 0.9800 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E3.6 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.1000 | 100.00 | 0.9000 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E3.7 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | 0.0100 | 0.0900 | 100.00 | 0.9100 | 0.9900 | 100.00 | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E4.4 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.0900 | 4.00 | 0.9100 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E4.5 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.1000 | 100.00 | 0.9000 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E4.6 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.1000 | 100.00 | 0.9000 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E4.7 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.1000 | 100.00 | 0.9000 | — | — | 2026-12-24T21:48:02Z |
-| KXECONSTATU3-27JAN08-E4.8 | series:KXECONSTATU3 | Will the seasonally adjusted U.S. unemployment rate (U-3) for Dec | — | 0.1000 | 100.00 | 0.9000 | — | — | 2026-12-24T21:48:02Z |
-| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0080 | 0.0400 | 785.37 | 0.9600 | 0.9920 | 0.82 | 2026-12-24T21:47:59Z |
-| KXFEDGOVNOM-27-DMAL | series:KXFEDGOVNOM | Will Trump nominate David Malpass as a member of the Board of Gov | 0.0010 | 0.0610 | 1500.00 | 0.9390 | 0.9990 | 1000.00 | 2026-12-24T21:47:58Z |
-| KXFEDGOVNOM-27-LLOG | series:KXFEDGOVNOM | Will Trump nominate Lorie Logan as a member of the Board of Gover | 0.0100 | 0.0500 | 10120.00 | 0.9500 | 0.9900 | 0.90 | 2026-12-24T21:47:58Z |
-| KXFEDGOVNOM-29-27FEB01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.0400 | 0.1400 | 5.00 | 0.8600 | 0.9600 | 200.00 | 2026-12-24T21:47:58Z |
-| KXFEDGOVNOM-29-27JUL01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.3900 | 0.5000 | 200.00 | 0.5000 | 0.6100 | 200.00 | 2026-12-24T21:47:58Z |
-| KXFEDGOVNOM-29-27OCT01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.5200 | 0.6300 | 200.00 | 0.3700 | 0.4800 | 200.00 | 2026-12-24T21:47:58Z |
-| KXHIGHCEBBR-26DEC24-B10.95 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 24, 2026 be betwe | — | 0.0100 | 194.96 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC24-B8.95 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 24, 2026 be betwe | — | 0.0100 | 194.29 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC24-T8 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 24, 2026 be 7.9°  | — | 0.0100 | 194.29 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC25-B15.95 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 25, 2026 be betwe | 0.0400 | 0.1800 | 7.00 | 0.8200 | 0.9600 | 11.00 | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC25-B9.95 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 25, 2026 be betwe | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 2.00 | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC25-T16.9 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 25, 2026 be 17° o | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:47:59Z |
-| KXHIGHCEBBR-26DEC25-T9 | series:KXHIGHCEBBR | Will the maximum temperature in Brussels on Dec 25, 2026 be 8.9°  | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC24-B5.95 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 24, 2026 be between | — | 0.0100 | 260.00 | 0.9900 | — | — | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC24-B7.95 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 24, 2026 be between | — | 0.0100 | 765.00 | 0.9900 | — | — | 2026-12-24T21:47:59Z |
-| KXHIGHCEDDB-26DEC24-T12.9 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 24, 2026 be 13° or  | — | 0.0100 | 191.24 | 0.9900 | — | — | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC25-B5.95 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 25, 2026 be between | 0.0400 | 0.1500 | 7.00 | 0.8500 | 0.9600 | 15.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC25-B7.95 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 25, 2026 be between | 0.6700 | 0.8700 | 10.00 | 0.1300 | 0.3300 | 3.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC25-B9.95 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 25, 2026 be between | 0.0700 | 0.2700 | 10.00 | 0.7300 | 0.9300 | 7.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEDDB-26DEC25-T10.9 | series:KXHIGHCEDDB | Will the maximum temperature in Berlin on Dec 25, 2026 be 11° or  | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC24-B13.95 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 24, 2026 be between | 0.0200 | 0.9600 | 3.00 | 0.0400 | 0.9800 | 3.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC24-B9.95 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 24, 2026 be between | — | 0.0100 | 194.28 | 0.9900 | — | — | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC24-T9 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 24, 2026 be 8.9° or | — | 0.0100 | 194.28 | 0.9900 | — | — | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC25-B14.95 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 25, 2026 be between | 0.7400 | 0.8900 | 3.00 | 0.1100 | 0.2600 | 3.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC25-B16.95 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 25, 2026 be between | 0.0600 | 0.2100 | 3.00 | 0.7900 | 0.9400 | 7.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC25-T10 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 25, 2026 be 9.9° or | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEGLL-26DEC25-T17.9 | series:KXHIGHCEGLL | Will the maximum temperature in London on Dec 25, 2026 be 18° or  | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 2.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEHAM-26DEC24-B12.95 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 24, 2026 be betw | 0.6000 | — | — | — | 0.4000 | 1.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCEHAM-26DEC24-B14.95 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 24, 2026 be betw | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-24T21:48:01Z |
-| KXHIGHCEHAM-26DEC24-B8.95 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 24, 2026 be betw | — | 0.0100 | 322.29 | 0.9900 | — | — | 2026-12-24T21:48:00Z |
-| KXHIGHCEHAM-26DEC25-B14.95 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 25, 2026 be betw | 0.0700 | 0.1800 | 3.00 | 0.8200 | 0.9300 | 13.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEHAM-26DEC25-B8.95 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 25, 2026 be betw | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:00Z |
-| KXHIGHCEHAM-26DEC25-T15.9 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 25, 2026 be 16°  | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCEHAM-26DEC25-T8 | series:KXHIGHCEHAM | Will the maximum temperature in Amsterdam on Dec 25, 2026 be 7.9° | 0.0100 | 0.1000 | 10.00 | 0.9000 | 0.9900 | 1.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCHI-26DEC24-B30.5 | series:KXHIGHCHI | Will the maximum temperature be 30-31° on Dec 24, 2026? | — | 0.0100 | 1956.00 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC24-B32.5 | series:KXHIGHCHI | Will the maximum temperature be 32-33° on Dec 24, 2026? | — | 0.0100 | 1179.35 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC24-B36.5 | series:KXHIGHCHI | Will the maximum temperature be 36-37° on Dec 24, 2026? | — | 0.0100 | 3303.69 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC24-T30 | series:KXHIGHCHI | Will the maximum temperature be <30° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 1529.83 | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC24-T37 | series:KXHIGHCHI | Will the maximum temperature be >37° on Dec 24, 2026? | — | 0.0100 | 3902.76 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC25-B35.5 | series:KXHIGHCHI | Will the maximum temperature be 35-36° on Dec 25, 2026? | 0.2500 | 0.2600 | 28.01 | 0.7400 | 0.7500 | 2.01 | 2026-12-24T21:47:57Z |
-| KXHIGHCHI-26DEC25-B37.5 | series:KXHIGHCHI | Will the maximum temperature be 37-38° on Dec 25, 2026? | 0.5300 | 0.5400 | 9.01 | 0.4600 | 0.4700 | 0.01 | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC25-B39.5 | series:KXHIGHCHI | Will the maximum temperature be 39-40° on Dec 25, 2026? | 0.1600 | 0.1700 | 10.01 | 0.8300 | 0.8400 | 14.01 | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC25-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Dec 25, 2026? | — | 0.0100 | 594.00 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHCHI-26DEC25-T35 | series:KXHIGHCHI | Will the maximum temperature be <35° on Dec 25, 2026? | 0.0200 | 0.0300 | 1.00 | 0.9700 | 0.9800 | 116.00 | 2026-12-24T21:47:56Z |
-| KXHIGHCLSGG-26DEC24-B11.95 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 24, 2026 be between | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC24-B5.95 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 24, 2026 be between | — | 0.0100 | 211.00 | 0.9900 | — | — | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC24-T12.9 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 24, 2026 be 13° or  | — | 0.0100 | 231.24 | 0.9900 | — | — | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC25-B6.95 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 25, 2026 be between | 0.0200 | 0.9300 | 3.00 | 0.0700 | 0.9800 | 3.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC25-B8.95 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 25, 2026 be between | 0.0200 | 0.9500 | 3.00 | 0.0500 | 0.9800 | 3.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC25-T13.9 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 25, 2026 be 14° or  | 0.0200 | 0.9500 | 3.00 | 0.0500 | 0.9800 | 3.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCLSGG-26DEC25-T6 | series:KXHIGHCLSGG | Will the maximum temperature in Geneva on Dec 25, 2026 be 5.9° or | 0.0200 | 0.9300 | 3.00 | 0.0700 | 0.9800 | 3.00 | 2026-12-24T21:48:01Z |
-| KXHIGHCLTFM-26DEC25-B11.95 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be betwe | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-24T21:48:02Z |
-| KXHIGHCLTFM-26DEC25-B5.95 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be betwe | — | 0.8900 | 6.00 | 0.1100 | — | — | 2026-12-24T21:48:02Z |
-| KXHIGHCLTFM-26DEC25-B7.95 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be betwe | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-24T21:48:02Z |
-| KXHIGHCLTFM-26DEC25-B9.95 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be betwe | 0.6000 | — | — | — | 0.4000 | 1.00 | 2026-12-24T21:48:02Z |
-| KXHIGHCLTFM-26DEC25-T12.9 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be 13° o | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-24T21:48:02Z |
-| KXHIGHCLTFM-26DEC25-T5 | series:KXHIGHCLTFM | Will the maximum temperature in Istanbul on Dec 25, 2026 be 4.9°  | — | 0.8900 | 6.00 | 0.1100 | — | — | 2026-12-24T21:48:02Z |
-| KXHIGHTATL-26DEC24-B63.5 | series:KXHIGHTATL | Will the maximum temperature be 63-64° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 13881.33 | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC24-B65.5 | series:KXHIGHTATL | Will the maximum temperature be 65-66° on Dec 24, 2026? | — | 0.0100 | 10870.54 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC24-B67.5 | series:KXHIGHTATL | Will the maximum temperature be 67-68° on Dec 24, 2026? | — | 0.0100 | 8088.22 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC24-B69.5 | series:KXHIGHTATL | Will the maximum temperature be 69-70° on Dec 24, 2026? | — | 0.0100 | 8805.11 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC24-T70 | series:KXHIGHTATL | Will the maximum temperature be >70° on Dec 24, 2026? | — | 0.0100 | 10067.59 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXHIGHTATL-26DEC25-B42.5 | series:KXHIGHTATL | Will the maximum temperature be 42-43° on Dec 25, 2026? | 0.0100 | 0.0200 | 111.94 | 0.9800 | 0.9900 | 33.00 | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC25-B46.5 | series:KXHIGHTATL | Will the maximum temperature be 46-47° on Dec 25, 2026? | 0.4200 | 0.4300 | 14.00 | 0.5700 | 0.5800 | 2.00 | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC25-B48.5 | series:KXHIGHTATL | Will the maximum temperature be 48-49° on Dec 25, 2026? | 0.0200 | 0.0300 | 192.00 | 0.9700 | 0.9800 | 48.00 | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC25-T42 | series:KXHIGHTATL | Will the maximum temperature be <42° on Dec 25, 2026? | — | 0.0100 | 617.05 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHTATL-26DEC25-T49 | series:KXHIGHTATL | Will the maximum temperature be >49° on Dec 25, 2026? | — | 0.0100 | 1818.00 | 0.9900 | — | — | 2026-12-24T21:47:56Z |
-| KXHIGHTMIN-26DEC24-B17.5 | series:KXHIGHTMIN | Will the maximum temperature be 17-18° on Dec 24, 2026? | 0.0300 | 0.0400 | 59.00 | 0.9600 | 0.9700 | 2.00 | 2026-12-24T21:47:56Z |
-| KXHIGHTMIN-26DEC24-B19.5 | series:KXHIGHTMIN | Will the maximum temperature be 19-20° on Dec 24, 2026? | — | 0.0100 | 824.00 | 0.9900 | — | — | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC24-B21.5 | series:KXHIGHTMIN | Will the maximum temperature be 21-22° on Dec 24, 2026? | — | 0.0100 | 1327.07 | 0.9900 | — | — | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC24-B23.5 | series:KXHIGHTMIN | Will the maximum temperature be 23-24° on Dec 24, 2026? | — | 0.0100 | 1169.01 | 0.9900 | — | — | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC24-T24 | series:KXHIGHTMIN | Will the maximum temperature be >24° on Dec 24, 2026? | — | 0.0100 | 1793.01 | 0.9900 | — | — | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC25-B31.5 | series:KXHIGHTMIN | Will the maximum temperature be 31-32° on Dec 25, 2026? | 0.2500 | 0.2900 | 18.00 | 0.7100 | 0.7500 | 24.00 | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC25-B33.5 | series:KXHIGHTMIN | Will the maximum temperature be 33-34° on Dec 25, 2026? | 0.2500 | 0.3100 | 28.00 | 0.6900 | 0.7500 | 22.00 | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC25-B35.5 | series:KXHIGHTMIN | Will the maximum temperature be 35-36° on Dec 25, 2026? | 0.2300 | 0.2600 | 13.00 | 0.7400 | 0.7700 | 29.00 | 2026-12-24T21:47:56Z |
-| KXHIGHTMIN-26DEC25-B37.5 | series:KXHIGHTMIN | Will the maximum temperature be 37-38° on Dec 25, 2026? | 0.0900 | 0.1300 | 30.00 | 0.8700 | 0.9100 | 29.00 | 2026-12-24T21:47:55Z |
-| KXHIGHTMIN-26DEC25-T31 | series:KXHIGHTMIN | Will the maximum temperature be <31° on Dec 25, 2026? | 0.0800 | 0.1000 | 7.00 | 0.9000 | 0.9200 | 51.00 | 2026-12-24T21:47:56Z |
-| KXLOWTCHI-26DEC24-B18.5 | series:KXLOWTCHI | Will the minimum temperature be 18-19° on Dec 24, 2026? | — | 0.0200 | 8.00 | 0.9800 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTCHI-26DEC24-B20.5 | series:KXLOWTCHI | Will the minimum temperature be 20-21° on Dec 24, 2026? | 0.5400 | 0.6000 | 14.00 | 0.4000 | 0.4600 | 2.00 | 2026-12-24T21:47:58Z |
-| KXLOWTCHI-26DEC24-B24.5 | series:KXLOWTCHI | Will the minimum temperature be 24-25° on Dec 24, 2026? | — | 0.0100 | 23633.01 | 0.9900 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTCHI-26DEC25-B18.5 | series:KXLOWTCHI | Will the minimum temperature be 18-19° on Dec 25, 2026? | 0.2500 | 0.3100 | 8.00 | 0.6900 | 0.7500 | 5.00 | 2026-12-24T21:47:58Z |
-| KXLOWTCHI-26DEC25-B22.5 | series:KXLOWTCHI | Will the minimum temperature be 22-23° on Dec 25, 2026? | 0.1200 | 0.1400 | 5.00 | 0.8600 | 0.8800 | 37.00 | 2026-12-24T21:47:58Z |
-| KXLOWTCHI-26DEC25-T16 | series:KXLOWTCHI | Will the minimum temperature be <16° on Dec 25, 2026? | — | 0.0100 | 108.00 | 0.9900 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTDEN-26DEC24-B7.5 | series:KXLOWTDEN | Will the minimum temperature be 7-8° on Dec 24, 2026? | — | 0.0100 | 3304.00 | 0.9900 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTDEN-26DEC24-B9.5 | series:KXLOWTDEN | Will the minimum temperature be 9-10° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 2537.64 | 2026-12-24T21:47:58Z |
-| KXLOWTDEN-26DEC24-T12 | series:KXLOWTDEN | Will the minimum temperature be >12° on Dec 24, 2026? | — | 0.0100 | 26139.97 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXLOWTDEN-26DEC25-B21.5 | series:KXLOWTDEN | Will the minimum temperature be 21-22° on Dec 25, 2026? | — | 0.0200 | 30.02 | 0.9800 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTDEN-26DEC25-T21 | series:KXLOWTDEN | Will the minimum temperature be <21° on Dec 25, 2026? | — | 0.0200 | 113.02 | 0.9800 | — | — | 2026-12-24T21:47:58Z |
-| KXLOWTDEN-26DEC25-T28 | series:KXLOWTDEN | Will the minimum temperature be >28° on Dec 25, 2026? | 0.4200 | 0.5300 | 25.00 | 0.4700 | 0.5800 | 10.00 | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC24-CLT | series:KXRAIN | Will it rain in Charlotte on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 43812.20 | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC24-DEN | series:KXRAIN | Will it rain in Denver on Dec 24, 2026? | — | 0.0100 | 22153.55 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC24-LV | series:KXRAIN | Will it rain in Las Vegas on Dec 24, 2026? | — | 0.0100 | 19587.63 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC24-SATX | series:KXRAIN | Will it rain in San Antonio on Dec 24, 2026? | — | 0.0100 | 22937.01 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC25-CHI | series:KXRAIN | Will it rain in Chicago on Dec 25, 2026? | — | 0.0100 | 100.00 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC25-IND | series:KXRAIN | Will it rain in Indianapolis on Dec 25, 2026? | 0.0200 | 0.0300 | 1312.26 | 0.9700 | 0.9800 | 850.00 | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC25-ORL | series:KXRAIN | Will it rain in Orlando on Dec 25, 2026? | 0.6000 | 0.6500 | 268.00 | 0.3500 | 0.4000 | 120.00 | 2026-12-24T21:47:57Z |
-| KXRAIN-26DEC25-SGF | series:KXRAIN | Will it rain in Springfield on Dec 25, 2026? | — | 0.0100 | 4167.77 | 0.9900 | — | — | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-AUS | series:KXRAINWKND | Will it rain in Austin between Dec 26 and Dec 27, 2026? | 0.0200 | 0.0300 | 566.00 | 0.9700 | 0.9800 | 1.00 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-DAL | series:KXRAINWKND | Will it rain in Dallas between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0300 | 267.00 | 0.9700 | 0.9900 | 517.98 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-LAX | series:KXRAINWKND | Will it rain in Los Angeles between Dec 26 and Dec 27, 2026? | 0.0200 | 0.0400 | 501.00 | 0.9600 | 0.9800 | 510.11 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-LV | series:KXRAINWKND | Will it rain in Las Vegas between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0200 | 500.00 | 0.9800 | 0.9900 | 20.98 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-PHX | series:KXRAINWKND | Will it rain in Phoenix between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0300 | 567.00 | 0.9700 | 0.9900 | 291.74 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-SATX | series:KXRAINWKND | Will it rain in San Antonio between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0200 | 500.00 | 0.9800 | 0.9900 | 16.96 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-SDF | series:KXRAINWKND | Will it rain in Louisville between Dec 26 and Dec 27, 2026? | 0.9000 | 0.9900 | 1169.00 | 0.0100 | 0.1000 | 1.92 | 2026-12-24T21:47:57Z |
-| KXRAINWKND-26DEC26-TPA | series:KXRAINWKND | Will it rain in Tampa between Dec 26 and Dec 27, 2026? | 0.0800 | 0.0900 | 50.00 | 0.9100 | 0.9200 | 617.00 | 2026-12-24T21:47:57Z |
-| KXTRUMPACTD-26DEC24-YES | series:KXTRUMPACTD | Will Trump issue a presidential action on Dec 24, 2026? | 0.9400 | 0.9700 | 28.00 | 0.0300 | 0.0600 | 343.10 | 2026-12-24T21:48:01Z |
-| KXTRUMPNOMNUM-26DEC20-T1 | series:KXTRUMPNOMNUM | Will there be at least 1 presidential nomination sent to the Sena | — | 0.0100 | 7476.02 | 0.9900 | — | — | 2026-12-24T21:48:02Z |
-| KXTRUMPNOMNUM-26DEC20-T10 | series:KXTRUMPNOMNUM | Will there be at least 10 presidential nominations sent to the Se | — | 0.0100 | 4673.00 | 0.9900 | — | — | 2026-12-24T21:48:01Z |
-| KXTRUMPNOMNUM-26DEC20-T20 | series:KXTRUMPNOMNUM | Will there be at least 20 presidential nominations sent to the Se | — | 0.0100 | 6282.00 | 0.9900 | — | — | 2026-12-24T21:48:01Z |
-| KXTRUMPNOMNUM-26DEC20-T40 | series:KXTRUMPNOMNUM | Will there be at least 40 presidential nominations sent to the Se | — | 0.0100 | 2342.00 | 0.9900 | — | — | 2026-12-24T21:48:01Z |
-| KXTRUMPNOMNUM-26DEC20-T5 | series:KXTRUMPNOMNUM | Will there be at least 5 presidential nominations sent to the Sen | — | 0.0100 | 15680.00 | 0.9900 | — | — | 2026-12-24T21:48:02Z |
-| KXTRUMPVH-26DEC25-T36.9 | series:KXTRUMPVH | Will Donald Trump's VoteHub approval polling average be above 36. | 0.8200 | 0.8900 | 56.00 | 0.1100 | 0.1800 | 3.00 | 2026-12-24T21:48:02Z |
-| KXUSCPIYEAR-28FEB01-T4.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2027 be  | 0.1100 | 0.1600 | 168.45 | 0.8400 | 0.8900 | 28.76 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-29FEB01-T0.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2028 be  | 0.9500 | 0.9600 | 3.00 | 0.0400 | 0.0500 | 154.00 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-30FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2029 be  | 0.7900 | 0.9900 | 100.00 | 0.0100 | 0.2100 | 100.00 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-31FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.8900 | 0.9900 | 100.00 | 0.0100 | 0.1100 | 150.00 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-35FEB01-T0.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2034 be  | 0.8800 | 0.9800 | 100.00 | 0.0200 | 0.1200 | 100.00 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-36FEB01-T5.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2035 be  | 0.0300 | 0.1200 | 100.00 | 0.8800 | 0.9700 | 1.00 | 2026-12-24T21:47:58Z |
-| KXUSCPIYEAR-37FEB01-T1.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2036 be  | 0.7200 | 0.8200 | 100.00 | 0.1800 | 0.2800 | 100.00 | 2026-12-24T21:47:58Z |
+| CONTROLS-2028-D | series:CONTROLS | Will the Democratic party win the Senate in 2028? | 0.8800 | 0.8900 | 10391.15 | 0.1100 | 0.1200 | 18126.19 | 2026-12-25T01:57:53Z |
+| CONTROLS-2028-R | series:CONTROLS | Will the Republican party win the Senate in 2028? | 0.1000 | 0.1100 | 14728.85 | 0.8900 | 0.9000 | 32781.36 | 2026-12-25T01:57:54Z |
+| KXAPRPOTUS-26DEC25-36.7 | series:KXAPRPOTUS | Will the President's approval rating be between 36.6 and 36.8 acc | — | 0.0100 | 2989.76 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXAPRPOTUS-26DEC25-37.0 | series:KXAPRPOTUS | Will the President's approval rating be between 36.9 and 37.1 acc | — | 0.0100 | 2212.00 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXAPRPOTUS-26DEC25-37.3 | series:KXAPRPOTUS | Will the President's approval rating be between 37.2 and 37.4 acc | 0.0100 | 0.0200 | 2760.16 | 0.9800 | 0.9900 | 19474.55 | 2026-12-25T01:57:58Z |
+| KXAPRPOTUS-26DEC25-37.6 | series:KXAPRPOTUS | Will the President's approval rating be between 37.5 and 37.7 acc | 0.8800 | 0.9000 | 6256.18 | 0.1000 | 0.1200 | 162.00 | 2026-12-25T01:57:58Z |
+| KXAPRPOTUS-26DEC25-37.9 | series:KXAPRPOTUS | Will the President's approval rating be between 37.8 and 38.0 acc | 0.0900 | 0.1000 | 693.34 | 0.9000 | 0.9100 | 4059.17 | 2026-12-25T01:57:58Z |
+| KXAPRPOTUS-26DEC25-38.2 | series:KXAPRPOTUS | Will the President's approval rating be between 38.1 and 38.3 acc | 0.0100 | 0.0200 | 2943.40 | 0.9800 | 0.9900 | 70.94 | 2026-12-25T01:57:58Z |
+| KXAPRPOTUS-26DEC25-38.4 | series:KXAPRPOTUS | Will the President's approval rating be above 38.3 according to R | — | 0.0100 | 1252.07 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.0-25-99K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.0% AND NFP growth be 25-99k for Dec 2026? | 0.0900 | 0.1200 | 23.00 | 0.8800 | 0.9100 | 366.00 | 2026-12-25T01:57:55Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.0-25K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.0% AND NFP growth be below 25k for Dec 2026? | 0.0700 | 0.1500 | 200.00 | 0.8500 | 0.9300 | 1.00 | 2026-12-25T01:57:56Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.1-100K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.1% AND NFP growth be 100k or above for Dec 2026? | 0.1000 | 0.1700 | 4.00 | 0.8300 | 0.9000 | 245.00 | 2026-12-25T01:57:55Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.1-25-99K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.1% AND NFP growth be 25-99k for Dec 2026? | 0.0900 | 0.1700 | 72.00 | 0.8300 | 0.9100 | 209.00 | 2026-12-25T01:57:55Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.1-25K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.1% AND NFP growth be below 25k for Dec 2026? | 0.0700 | 0.1500 | 111.00 | 0.8500 | 0.9300 | 200.00 | 2026-12-25T01:57:56Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.2-25-99K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.2% or above AND NFP growth be 25-99k for Dec 2026? | 0.0100 | 0.0500 | 294.00 | 0.9500 | 0.9900 | 200.00 | 2026-12-25T01:57:55Z |
+| KXEMPLOYMENTCOMBO-26DEC-4.2-25K | series:KXEMPLOYMENTCOMBO | Will U3 be 4.2% or above AND NFP growth be below 25k for Dec 2026 | 0.0100 | 0.0500 | 244.00 | 0.9500 | 0.9900 | 200.00 | 2026-12-25T01:57:55Z |
+| KXFEDDC-27JAN-FEDDC | series:KXFEDDC | Will a bill ending self rule in Washington DC become law before J | 0.0080 | 0.0400 | 785.37 | 0.9600 | 0.9920 | 0.82 | 2026-12-25T01:57:55Z |
+| KXFEDGOVNOM-27-MBOW | series:KXFEDGOVNOM | Will Trump nominate Michelle Bowman as a member of the Board of G | 0.0010 | 0.0200 | 10000.00 | 0.9800 | 0.9990 | 1000.00 | 2026-12-25T01:57:55Z |
+| KXFEDGOVNOM-27-MSUM | series:KXFEDGOVNOM | Will Trump nominate Marc Sumerlin as a member of the Board of Gov | 0.0020 | 0.0570 | 1500.00 | 0.9430 | 0.9980 | 613.00 | 2026-12-25T01:57:55Z |
+| KXFEDGOVNOM-29-27JAN01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | — | 0.0500 | 19.00 | 0.9500 | — | — | 2026-12-25T01:57:55Z |
+| KXFEDGOVNOM-29-27OCT01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.5300 | 0.6300 | 200.00 | 0.3700 | 0.4700 | 5.00 | 2026-12-25T01:57:55Z |
+| KXFEDGOVNOM-29-28JAN01 | series:KXFEDGOVNOM | Will someone be nominated for a member of the Federal Reserve Boa | 0.6000 | 0.7000 | 200.00 | 0.3000 | 0.4000 | 5.00 | 2026-12-25T01:57:55Z |
+| KXHIGHCHI-26DEC24-B32.5 | series:KXHIGHCHI | Will the maximum temperature be 32-33° on Dec 24, 2026? | — | 0.0100 | 1056.08 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHCHI-26DEC24-B34.5 | series:KXHIGHCHI | Will the maximum temperature be 34-35° on Dec 24, 2026? | — | 0.0100 | 2211.12 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHCHI-26DEC24-B36.5 | series:KXHIGHCHI | Will the maximum temperature be 36-37° on Dec 24, 2026? | — | 0.0100 | 3245.69 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHCHI-26DEC24-T30 | series:KXHIGHCHI | Will the maximum temperature be <30° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 1531.58 | 2026-12-25T01:57:53Z |
+| KXHIGHCHI-26DEC24-T37 | series:KXHIGHCHI | Will the maximum temperature be >37° on Dec 24, 2026? | — | 0.0100 | 3678.76 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHCHI-26DEC25-B35.5 | series:KXHIGHCHI | Will the maximum temperature be 35-36° on Dec 25, 2026? | 0.3200 | 0.3300 | 0.01 | 0.6700 | 0.6800 | 6.01 | 2026-12-25T01:57:52Z |
+| KXHIGHCHI-26DEC25-B39.5 | series:KXHIGHCHI | Will the maximum temperature be 39-40° on Dec 25, 2026? | 0.1500 | 0.1600 | 33.00 | 0.8400 | 0.8500 | 3.01 | 2026-12-25T01:57:53Z |
+| KXHIGHCHI-26DEC25-B41.5 | series:KXHIGHCHI | Will the maximum temperature be 41-42° on Dec 25, 2026? | — | 0.0100 | 781.00 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHCHI-26DEC25-T35 | series:KXHIGHCHI | Will the maximum temperature be <35° on Dec 25, 2026? | 0.0200 | 0.0300 | 90.00 | 0.9700 | 0.9800 | 114.00 | 2026-12-25T01:57:52Z |
+| KXHIGHCHI-26DEC25-T42 | series:KXHIGHCHI | Will the maximum temperature be >42° on Dec 25, 2026? | — | 0.0100 | 1651.05 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHCRJTT-26DEC25-B10.95 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be between  | 0.9000 | 0.9900 | 2.00 | 0.0100 | 0.1000 | 3.00 | 2026-12-25T01:57:55Z |
+| KXHIGHCRJTT-26DEC25-B12.95 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be between  | 0.0200 | 0.1000 | 10.00 | 0.9000 | 0.9800 | 3.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCRJTT-26DEC25-B6.95 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be between  | — | 0.0100 | 47.13 | 0.9900 | — | — | 2026-12-25T01:57:55Z |
+| KXHIGHCRJTT-26DEC25-B8.95 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be between  | — | 0.0100 | 45.08 | 0.9900 | — | — | 2026-12-25T01:57:55Z |
+| KXHIGHCRJTT-26DEC25-T13.9 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be 14° or a | — | 0.1000 | 10.00 | 0.9000 | — | — | 2026-12-25T01:57:55Z |
+| KXHIGHCRJTT-26DEC25-T6 | series:KXHIGHCRJTT | Will the maximum temperature in Tokyo on Dec 25, 2026 be 5.9° or  | — | 0.0100 | 47.13 | 0.9900 | — | — | 2026-12-25T01:57:55Z |
+| KXHIGHCRKSI-26DEC25-B0.95 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be between  | — | 0.1000 | 10.00 | 0.9000 | — | — | 2026-12-25T01:57:56Z |
+| KXHIGHCRKSI-26DEC25-B2.95 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be between  | 0.8400 | 0.9800 | 25.00 | 0.0200 | 0.1600 | 0.02 | 2026-12-25T01:57:56Z |
+| KXHIGHCRKSI-26DEC25-B4.95 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be between  | 0.0200 | 0.1700 | 10.00 | 0.8300 | 0.9800 | 10.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCRKSI-26DEC25-B6.95 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be between  | — | 0.1000 | 10.00 | 0.9000 | — | — | 2026-12-25T01:57:56Z |
+| KXHIGHCRKSI-26DEC25-T0 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be -0.1° or | — | 0.0100 | 45.08 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHCRKSI-26DEC25-T7.9 | series:KXHIGHCRKSI | Will the maximum temperature in Seoul on Dec 25, 2026 be 8° or ab | — | 0.0100 | 30.08 | 0.9900 | — | — | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC24-B31.95 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 24, 2026 be betw | — | 0.0100 | 258.03 | 0.9900 | — | — | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC24-B35.95 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 24, 2026 be betw | 0.6000 | — | — | — | 0.4000 | 1.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC24-T38.9 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 24, 2026 be 39°  | — | 0.0100 | 243.95 | 0.9900 | — | — | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC25-B30.95 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 25, 2026 be betw | 0.0200 | 0.9200 | 3.00 | 0.0800 | 0.9800 | 3.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC25-B32.95 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 25, 2026 be betw | 0.0200 | 0.9200 | 3.00 | 0.0800 | 0.9800 | 3.00 | 2026-12-25T01:57:57Z |
+| KXHIGHCSBGR-26DEC25-T30 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 25, 2026 be 29.9 | 0.0200 | 0.9200 | 3.00 | 0.0800 | 0.9800 | 3.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCSBGR-26DEC25-T37.9 | series:KXHIGHCSBGR | Will the maximum temperature in São Paulo on Dec 25, 2026 be 38°  | 0.0200 | 0.9400 | 3.00 | 0.0600 | 0.9800 | 3.00 | 2026-12-25T01:57:56Z |
+| KXHIGHCVHHH-26DEC25-B16.95 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be betw | — | 0.0100 | 47.09 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHCVHHH-26DEC25-B18.95 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be betw | — | 0.0100 | 45.04 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHCVHHH-26DEC25-B20.95 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be betw | 0.6000 | — | — | — | 0.4000 | 1.00 | 2026-12-25T01:57:57Z |
+| KXHIGHCVHHH-26DEC25-B22.95 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be betw | — | 0.9100 | 1.00 | 0.0900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHCVHHH-26DEC25-T16 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be 15.9 | — | 0.0100 | 47.09 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHCVHHH-26DEC25-T23.9 | series:KXHIGHCVHHH | Will the maximum temperature in Hong Kong on Dec 25, 2026 be 24°  | — | 0.0100 | 45.04 | 0.9900 | — | — | 2026-12-25T01:57:57Z |
+| KXHIGHTATL-26DEC24-B63.5 | series:KXHIGHTATL | Will the maximum temperature be 63-64° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 12777.42 | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC24-B67.5 | series:KXHIGHTATL | Will the maximum temperature be 67-68° on Dec 24, 2026? | — | 0.0100 | 6586.22 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC24-B69.5 | series:KXHIGHTATL | Will the maximum temperature be 69-70° on Dec 24, 2026? | — | 0.0100 | 8560.11 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC24-T63 | series:KXHIGHTATL | Will the maximum temperature be <63° on Dec 24, 2026? | — | 0.0100 | 75807.76 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC24-T70 | series:KXHIGHTATL | Will the maximum temperature be >70° on Dec 24, 2026? | — | 0.0100 | 9377.59 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC25-B44.5 | series:KXHIGHTATL | Will the maximum temperature be 44-45° on Dec 25, 2026? | 0.5300 | 0.5900 | 28.00 | 0.4100 | 0.4700 | 29.00 | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC25-B46.5 | series:KXHIGHTATL | Will the maximum temperature be 46-47° on Dec 25, 2026? | 0.3500 | 0.3700 | 12.00 | 0.6300 | 0.6500 | 39.00 | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC25-B48.5 | series:KXHIGHTATL | Will the maximum temperature be 48-49° on Dec 25, 2026? | 0.0200 | 0.0300 | 238.00 | 0.9700 | 0.9800 | 24.00 | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC25-T42 | series:KXHIGHTATL | Will the maximum temperature be <42° on Dec 25, 2026? | — | 0.0100 | 751.05 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTATL-26DEC25-T49 | series:KXHIGHTATL | Will the maximum temperature be >49° on Dec 25, 2026? | — | 0.0100 | 1933.00 | 0.9900 | — | — | 2026-12-25T01:57:53Z |
+| KXHIGHTHOU-26DEC24-B53.5 | series:KXHIGHTHOU | Will the maximum temperature be 53-54° on Dec 24, 2026? | — | 0.0100 | 5907.00 | 0.9900 | — | — | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC24-B55.5 | series:KXHIGHTHOU | Will the maximum temperature be 55-56° on Dec 24, 2026? | — | 0.0100 | 4738.25 | 0.9900 | — | — | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC24-T56 | series:KXHIGHTHOU | Will the maximum temperature be >56° on Dec 24, 2026? | — | 0.0100 | 4158.86 | 0.9900 | — | — | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC25-B61.5 | series:KXHIGHTHOU | Will the maximum temperature be 61-62° on Dec 25, 2026? | 0.6300 | 0.6500 | 4.00 | 0.3500 | 0.3700 | 121.00 | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC25-B63.5 | series:KXHIGHTHOU | Will the maximum temperature be 63-64° on Dec 25, 2026? | 0.0400 | 0.0500 | 133.00 | 0.9500 | 0.9600 | 426.00 | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC25-T59 | series:KXHIGHTHOU | Will the maximum temperature be <59° on Dec 25, 2026? | 0.0100 | 0.0200 | 326.98 | 0.9800 | 0.9900 | 97.00 | 2026-12-25T01:57:58Z |
+| KXHIGHTHOU-26DEC25-T66 | series:KXHIGHTHOU | Will the maximum temperature be >66° on Dec 25, 2026? | — | 0.0100 | 1207.05 | 0.9900 | — | — | 2026-12-25T01:57:58Z |
+| KXHIGHTMIN-26DEC24-B17.5 | series:KXHIGHTMIN | Will the maximum temperature be 17-18° on Dec 24, 2026? | — | 0.0100 | 903.31 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC24-B21.5 | series:KXHIGHTMIN | Will the maximum temperature be 21-22° on Dec 24, 2026? | — | 0.0100 | 2554.63 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC24-B23.5 | series:KXHIGHTMIN | Will the maximum temperature be 23-24° on Dec 24, 2026? | — | 0.0100 | 3254.01 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC24-T17 | series:KXHIGHTMIN | Will the maximum temperature be <17° on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 1469.96 | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC24-T24 | series:KXHIGHTMIN | Will the maximum temperature be >24° on Dec 24, 2026? | — | 0.0100 | 4100.01 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC25-B31.5 | series:KXHIGHTMIN | Will the maximum temperature be 31-32° on Dec 25, 2026? | 0.1800 | 0.2400 | 28.00 | 0.7600 | 0.8200 | 24.00 | 2026-12-25T01:57:53Z |
+| KXHIGHTMIN-26DEC25-B33.5 | series:KXHIGHTMIN | Will the maximum temperature be 33-34° on Dec 25, 2026? | 0.3000 | 0.3200 | 46.00 | 0.6800 | 0.7000 | 20.00 | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC25-B37.5 | series:KXHIGHTMIN | Will the maximum temperature be 37-38° on Dec 25, 2026? | 0.0900 | 0.1300 | 36.00 | 0.8700 | 0.9100 | 28.00 | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC25-T31 | series:KXHIGHTMIN | Will the maximum temperature be <31° on Dec 25, 2026? | 0.0400 | 0.0800 | 14.00 | 0.9200 | 0.9600 | 43.00 | 2026-12-25T01:57:52Z |
+| KXHIGHTMIN-26DEC25-T38 | series:KXHIGHTMIN | Will the maximum temperature be >38° on Dec 25, 2026? | — | 0.0100 | 30.00 | 0.9900 | — | — | 2026-12-25T01:57:52Z |
+| KXHKUNEMP-27JAN22-T3.5 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.9000 | 0.9900 | 103.00 | 0.0100 | 0.1000 | 5.00 | 2026-12-25T01:57:56Z |
+| KXHKUNEMP-27JAN22-T3.6 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.8800 | 0.9700 | 100.00 | 0.0300 | 0.1200 | 5.00 | 2026-12-25T01:57:56Z |
+| KXHKUNEMP-27JAN22-T3.7 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.6200 | 0.7100 | 100.00 | 0.2900 | 0.3800 | 5.00 | 2026-12-25T01:57:56Z |
+| KXHKUNEMP-27JAN22-T3.8 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.1700 | 0.2600 | 100.00 | 0.7400 | 0.8300 | 5.00 | 2026-12-25T01:57:56Z |
+| KXHKUNEMP-27JAN22-T3.9 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.0200 | 0.1100 | 100.00 | 0.8900 | 0.9800 | 5.00 | 2026-12-25T01:57:56Z |
+| KXHKUNEMP-27JAN22-T4.0 | series:KXHKUNEMP | Will Hong Kong’s seasonally adjusted unemployment rate for Octobe | 0.0200 | 0.1000 | 100.00 | 0.9000 | 0.9800 | 5.00 | 2026-12-25T01:57:56Z |
+| KXJOBREVISIONS-27JAN08-T-100000 | series:KXJOBREVISIONS | Will the U.S. two-month net payroll revision in the report coveri | 0.8100 | 0.9100 | 200.00 | 0.0900 | 0.1900 | 200.00 | 2026-12-25T01:57:57Z |
+| KXJOBREVISIONS-27JAN08-T-50000 | series:KXJOBREVISIONS | Will the U.S. two-month net payroll revision in the report coveri | 0.6100 | 0.6900 | 200.00 | 0.3100 | 0.3900 | 200.00 | 2026-12-25T01:57:57Z |
+| KXJOBREVISIONS-27JAN08-T0 | series:KXJOBREVISIONS | Will the U.S. two-month net payroll revision in the report coveri | 0.2900 | 0.3900 | 200.00 | 0.6100 | 0.7100 | 200.00 | 2026-12-25T01:57:57Z |
+| KXJOBREVISIONS-27JAN08-T100000 | series:KXJOBREVISIONS | Will the U.S. two-month net payroll revision in the report coveri | 0.0100 | 0.1100 | 200.00 | 0.8900 | 0.9900 | 300.00 | 2026-12-25T01:57:57Z |
+| KXJOBREVISIONS-27JAN08-T50000 | series:KXJOBREVISIONS | Will the U.S. two-month net payroll revision in the report coveri | 0.0800 | 0.1800 | 200.00 | 0.8200 | 0.9200 | 200.00 | 2026-12-25T01:57:57Z |
+| KXLOWTCHI-26DEC24-B18.5 | series:KXLOWTCHI | Will the minimum temperature be 18-19° on Dec 24, 2026? | 0.0300 | 0.0600 | 1.10 | 0.9400 | 0.9700 | 5.00 | 2026-12-25T01:57:54Z |
+| KXLOWTCHI-26DEC24-B22.5 | series:KXLOWTCHI | Will the minimum temperature be 22-23° on Dec 24, 2026? | 0.2000 | 0.2900 | 2.32 | 0.7100 | 0.8000 | 2.00 | 2026-12-25T01:57:54Z |
+| KXLOWTCHI-26DEC24-T25 | series:KXLOWTCHI | Will the minimum temperature be >25° on Dec 24, 2026? | — | 0.0100 | 15813.25 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXLOWTCHI-26DEC25-B20.5 | series:KXLOWTCHI | Will the minimum temperature be 20-21° on Dec 25, 2026? | 0.4800 | 0.5800 | 22.00 | 0.4200 | 0.5200 | 5.00 | 2026-12-25T01:57:54Z |
+| KXLOWTCHI-26DEC25-T16 | series:KXLOWTCHI | Will the minimum temperature be <16° on Dec 25, 2026? | — | 0.0100 | 108.00 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXLOWTCHI-26DEC25-T23 | series:KXLOWTCHI | Will the minimum temperature be >23° on Dec 25, 2026? | 0.0100 | 0.0300 | 30.00 | 0.9700 | 0.9900 | 153.00 | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC24-B11.5 | series:KXLOWTDEN | Will the minimum temperature be 11-12° on Dec 24, 2026? | — | 0.0100 | 29839.92 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC24-B7.5 | series:KXLOWTDEN | Will the minimum temperature be 7-8° on Dec 24, 2026? | — | 0.0100 | 3461.00 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC24-T5 | series:KXLOWTDEN | Will the minimum temperature be <5° on Dec 24, 2026? | — | 0.0100 | 814.05 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC25-B23.5 | series:KXLOWTDEN | Will the minimum temperature be 23-24° on Dec 25, 2026? | 0.0300 | 0.0800 | 10.00 | 0.9200 | 0.9700 | 13.00 | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC25-B25.5 | series:KXLOWTDEN | Will the minimum temperature be 25-26° on Dec 25, 2026? | 0.0600 | 0.1500 | 5.00 | 0.8500 | 0.9400 | 25.00 | 2026-12-25T01:57:54Z |
+| KXLOWTDEN-26DEC25-T21 | series:KXLOWTDEN | Will the minimum temperature be <21° on Dec 25, 2026? | — | 0.0200 | 119.02 | 0.9800 | — | — | 2026-12-25T01:57:54Z |
+| KXMXINFORMALEMP-27JAN21-T53.5 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.7900 | 0.9900 | 203.00 | 0.0100 | 0.2100 | 100.00 | 2026-12-25T01:57:57Z |
+| KXMXINFORMALEMP-27JAN21-T54.0 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.7400 | 0.9400 | 100.00 | 0.0600 | 0.2600 | 100.00 | 2026-12-25T01:57:57Z |
+| KXMXINFORMALEMP-27JAN21-T54.5 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.6300 | 0.7300 | 100.00 | 0.2700 | 0.3700 | 15.00 | 2026-12-25T01:57:58Z |
+| KXMXINFORMALEMP-27JAN21-T55.0 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.2300 | 0.4300 | 100.00 | 0.5700 | 0.7700 | 100.00 | 2026-12-25T01:57:57Z |
+| KXMXINFORMALEMP-27JAN21-T55.5 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.0400 | 0.2400 | 100.00 | 0.7600 | 0.9600 | 100.00 | 2026-12-25T01:57:57Z |
+| KXMXINFORMALEMP-27JAN21-T56.0 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.0100 | 0.2100 | 100.00 | 0.7900 | 0.9900 | 202.00 | 2026-12-25T01:57:57Z |
+| KXMXINFORMALEMP-27JAN21-T56.5 | series:KXMXINFORMALEMP | Will Mexico’s informal employment rate for December 2026 be above | 0.0100 | 0.2000 | 100.00 | 0.8000 | 0.9900 | 102.00 | 2026-12-25T01:57:57Z |
+| KXPHUNEMP-27JAN05-T4.8 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.7700 | 0.8700 | 199.89 | 0.1300 | 0.2300 | 200.00 | 2026-12-25T01:57:59Z |
+| KXPHUNEMP-27JAN05-T5.0 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.6000 | 0.7000 | 199.87 | 0.3000 | 0.4000 | 200.00 | 2026-12-25T01:57:58Z |
+| KXPHUNEMP-27JAN05-T5.2 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.3900 | 0.4900 | 199.81 | 0.5100 | 0.6100 | 200.00 | 2026-12-25T01:57:58Z |
+| KXPHUNEMP-27JAN05-T5.4 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.2100 | 0.3100 | 200.00 | 0.6900 | 0.7900 | 200.00 | 2026-12-25T01:57:58Z |
+| KXPHUNEMP-27JAN05-T5.6 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.0900 | 0.1900 | 200.00 | 0.8100 | 0.9100 | 200.00 | 2026-12-25T01:57:58Z |
+| KXPHUNEMP-27JAN05-T5.8 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.0200 | 0.1200 | 200.00 | 0.8800 | 0.9800 | 200.00 | 2026-12-25T01:57:59Z |
+| KXPHUNEMP-27JAN05-T6.0 | series:KXPHUNEMP | Will the Philippines’ unemployment rate for November 2026 be abov | 0.0100 | 0.1100 | 200.00 | 0.8900 | 0.9900 | 302.00 | 2026-12-25T01:57:58Z |
+| KXRAIN-26DEC24-ABQ | series:KXRAIN | Will it rain in Albuquerque on Dec 24, 2026? | — | 0.0100 | 24234.51 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC24-PHIL | series:KXRAIN | Will it rain in Philadelphia on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 125479.91 | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC24-PVD | series:KXRAIN | Will it rain in Providence on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 48281.32 | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC24-SEA | series:KXRAIN | Will it rain in Seattle on Dec 24, 2026? | 0.9900 | — | — | — | 0.0100 | 50694.21 | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC25-HOU | series:KXRAIN | Will it rain in Houston on Dec 25, 2026? | — | 0.0100 | 6538.00 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC25-MKE | series:KXRAIN | Will it rain in Milwaukee on Dec 25, 2026? | — | 0.0100 | 20.00 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC25-OKC | series:KXRAIN | Will it rain in Oklahoma City on Dec 25, 2026? | — | 0.0100 | 3638.00 | 0.9900 | — | — | 2026-12-25T01:57:54Z |
+| KXRAIN-26DEC25-PHIL | series:KXRAIN | Will it rain in Philadelphia on Dec 25, 2026? | 0.9800 | 0.9900 | 1.00 | 0.0100 | 0.0200 | 1086.00 | 2026-12-25T01:57:54Z |
+| KXRAINWKND-26DEC26-ABQ | series:KXRAINWKND | Will it rain in Albuquerque between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0300 | 567.00 | 0.9700 | 0.9900 | 521.00 | 2026-12-25T01:57:54Z |
+| KXRAINWKND-26DEC26-BOS | series:KXRAINWKND | Will it rain in Boston between Dec 26 and Dec 27, 2026? | 0.4200 | 0.4600 | 1.00 | 0.5400 | 0.5800 | 1.00 | 2026-12-25T01:57:53Z |
+| KXRAINWKND-26DEC26-CLL | series:KXRAINWKND | Will it rain in College Station between Dec 26 and Dec 27, 2026? | 0.0200 | 0.0300 | 67.00 | 0.9700 | 0.9800 | 500.00 | 2026-12-25T01:57:53Z |
+| KXRAINWKND-26DEC26-MIN | series:KXRAINWKND | Will it rain in Minneapolis between Dec 26 and Dec 27, 2026? | 0.0100 | 0.0200 | 503.62 | 0.9800 | 0.9900 | 521.00 | 2026-12-25T01:57:54Z |
+| KXRAINWKND-26DEC26-MKE | series:KXRAINWKND | Will it rain in Milwaukee between Dec 26 and Dec 27, 2026? | 0.1000 | 0.1100 | 126.00 | 0.8900 | 0.9000 | 1.00 | 2026-12-25T01:57:54Z |
+| KXRAINWKND-26DEC26-NOLA | series:KXRAINWKND | Will it rain in New Orleans between Dec 26 and Dec 27, 2026? | 0.5600 | 0.6400 | 13.00 | 0.3600 | 0.4400 | 15.00 | 2026-12-25T01:57:53Z |
+| KXRAINWKND-26DEC26-NYC | series:KXRAINWKND | Will it rain in New York City between Dec 26 and Dec 27, 2026? | 0.7000 | 0.7300 | 1.00 | 0.2700 | 0.3000 | 101.00 | 2026-12-25T01:57:53Z |
+| KXRAINWKND-26DEC26-SGF | series:KXRAINWKND | Will it rain in Springfield between Dec 26 and Dec 27, 2026? | 0.2600 | 0.2700 | 1.00 | 0.7300 | 0.7400 | 1.00 | 2026-12-25T01:57:54Z |
+| KXSPRLVL-26DEC30-T254 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | 0.9100 | 0.9900 | 1.00 | 0.0100 | 0.0900 | 100.00 | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T255 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | 0.7700 | 0.8700 | 100.00 | 0.1300 | 0.2300 | 100.00 | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T261 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T262 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T263 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T264 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-25T01:57:59Z |
+| KXSPRLVL-26DEC30-T265 | series:KXSPRLVL | Will US Strategic Petroleum Reserve for the week ending December  | — | 0.0500 | 100.00 | 0.9500 | — | — | 2026-12-25T01:57:59Z |
+| KXUSCPIYEAR-31FEB01-T2.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2030 be  | 0.7200 | 0.7600 | 2.00 | 0.2400 | 0.2800 | 105.03 | 2026-12-25T01:57:55Z |
+| KXUSCPIYEAR-32FEB01-T6.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2031 be  | 0.0300 | 0.1100 | 102.00 | 0.8900 | 0.9700 | 102.00 | 2026-12-25T01:57:54Z |
+| KXUSCPIYEAR-33FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2032 be  | 0.8700 | 0.9700 | 100.00 | 0.0300 | 0.1300 | 100.00 | 2026-12-25T01:57:55Z |
+| KXUSCPIYEAR-34FEB01-T5.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2033 be  | 0.0600 | 0.1300 | 100.00 | 0.8700 | 0.9400 | 9.00 | 2026-12-25T01:57:55Z |
+| KXUSCPIYEAR-35FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2034 be  | 0.8700 | 0.9600 | 100.00 | 0.0400 | 0.1300 | 100.00 | 2026-12-25T01:57:55Z |
+| KXUSCPIYEAR-36FEB01-T4.0 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2035 be  | 0.1100 | 0.2100 | 100.00 | 0.7900 | 0.8900 | 100.00 | 2026-12-25T01:57:55Z |
+| KXUSCPIYEAR-37FEB01-T0.5 | series:KXUSCPIYEAR | Will the 12-month percentage change in CPI-U in December 2036 be  | 0.8600 | 0.9600 | 100.00 | 0.0400 | 0.1400 | 100.00 | 2026-12-25T01:57:55Z |
 
 Full machine-readable data: [`latest.json`](latest.json).
