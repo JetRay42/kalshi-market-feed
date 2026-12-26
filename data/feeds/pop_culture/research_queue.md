@@ -1,22 +1,26 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-26T19:04:18Z
+Feed generated (UTC): 2026-12-26T22:45:56Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-BEE-90` | 15 | 1 / 2 | 98 / 99 |
-| 2 | `KXOSCARNOMSPLAY-27-CLU` | 13 | 59 / 61 | 39 / 41 |
-| 3 | `KXSTEAMTOPSELLER-26DEC29-ELD` | 12 | 1 / 10 | 90 / 99 |
-| 4 | `KXPERFORMSUPERBOWL-27-BEA` | 8 | 5 / 9 | 91 / 95 |
-| 5 | `KXTOPALBUM-27JAN09-MER` | 6 | 1 / 60 | 40 / 99 |
-| 6 | `KXRANKLISTSONGTOP10-27JAN09-HER` | 2 | 1 / 67 | 33 / 99 |
-| 7 | `KXRT-CHI-80` | 14 | 9 / 10 | 90 / 91 |
-| 8 | `KXOSCARNOMSPLAY-27-DEB` | 11 | 98 / 99 | 1 / 2 |
-| 9 | `KXPERFORMSUPERBOWL-27B-KAR` | 5 | 2 / 5 | 95 / 98 |
-| 10 | `KXTOPALBUM-27JAN09-GRA` | 2 | 1 / 45 | 55 / 99 |
-| 11 | `KXRANKLISTSONGTOP10-27JAN09-HOL` | 2 | 1 / 67 | 33 / 99 |
-| 12 | `KXRT-LOR-55` | 13 | 19 / 20 | 80 / 81 |
-| 13 | `KXRT-ICEA-5` | 12 | 98 / 99 | 1 / 2 |
-| 14 | `KXRT-AIRB-55` | 11 | 19 / 20 | 80 / 81 |
+| 1 | `KXRT-MRI-90` | 16 | 63 / 67 | 33 / 37 |
+| 2 | `KXOSCARNOMSPLAY-27-FJO` | 11 | 13 / 14 | 86 / 87 |
+| 3 | `KXSTEAMTOPSELLER-26DEC29-PAT` | 10 | 82 / 93 | 7 / 18 |
+| 4 | `KXPERFORMSUPERBOWL-27B-DOE` | 8 | 3 / 7 | 93 / 97 |
+| 5 | `KXRANKLISTSONGTOP10-27JAN02-CHR` | 4 | 1 / 49 | 51 / 99 |
+| 6 | `KXTOPALBUM-27JAN09-YOU` | 3 | 16 / 96 | 4 / 84 |
+| 7 | `KXTOPSONG-27JAN09-ITS` | 2 | 1 / 67 | 33 / 99 |
+| 8 | `KXRT-AIRB-60` | 15 | 5 / 7 | 93 / 95 |
+| 9 | `KXOSCARNOMSPLAY-27-POS` | 11 | 91 / 92 | 8 / 9 |
+| 10 | `KXPERFORMSUPERBOWL-27B-DOJ` | 8 | 3 / 8 | 92 / 97 |
+| 11 | `KXRANKLISTSONGTOP10-27JAN02-LET` | 4 | 1 / 67 | 33 / 99 |
+| 12 | `KXTOPALBUM-27JAN09-ACH` | 2 | 1 / 65 | 35 / 99 |
+| 13 | `KXTOPSONG-27JAN09-ITSB` | 2 | 1 / 66 | 34 / 99 |
+| 14 | `KXRT-PEN-70` | 15 | 2 / 3 | 97 / 98 |
+| 15 | `KXRANKLISTSONGTOP10-27JAN09-SAN` | 3 | 1 / 66 | 34 / 99 |
+| 16 | `KXRT-BEE-60` | 14 | 55 / 56 | 44 / 45 |
+| 17 | `KXRANKLISTSONGTOP10-27JAN09-SLE` | 2 | 1 / 67 | 33 / 99 |
+| 18 | `KXRT-LOR-60` | 13 | 10 / 13 | 87 / 90 |
