@@ -1,21 +1,25 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-29T04:39:53Z
+Feed generated (UTC): 2026-12-29T13:07:32Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-PEN-35` | 17 | 19 / 20 | 80 / 81 |
-| 2 | `KXOSCARNOMSPLAY-27-OBS` | 10 | 56 / 61 | 39 / 44 |
-| 3 | `KXPERFORMSUPERBOWL-27B-OUT` | 10 | 1 / 3 | 97 / 99 |
-| 4 | `KXTOPALBUM-27JAN09-THEG` | 6 | 1 / 65 | 35 / 99 |
-| 5 | `KXRANKLISTSONGTOP10-27JAN09-FEL` | 5 | 2 / 58 | 42 / 98 |
-| 6 | `KXRT-PEN-30` | 17 | 28 / 29 | 71 / 72 |
-| 7 | `KXOSCARNOMSPLAY-27-FOR` | 8 | 1 / 3 | 97 / 99 |
-| 8 | `KXPERFORMSUPERBOWL-27B-ADE` | 8 | 2 / 7 | 93 / 98 |
-| 9 | `KXTOPALBUM-27JAN09-MER` | 5 | 1 / 48 | 52 / 99 |
-| 10 | `KXRANKLISTSONGTOP10-27JAN09-SAN` | 3 | 1 / 91 | 9 / 99 |
-| 11 | `KXRT-CHI-50` | 15 | 58 / 59 | 41 / 42 |
-| 12 | `KXRT-ANIF-55` | 15 | 8 / 9 | 91 / 92 |
-| 13 | `KXRT-NAR-90` | 14 | 7 / 8 | 92 / 93 |
+| 1 | `KXRT-PEN-45` | 16 | 5 / 6 | 94 / 95 |
+| 2 | `KXPERFORMSUPERBOWL-27B-USH` | 10 | 6 / 7 | 93 / 94 |
+| 3 | `KXOSCARNOMSPLAY-27-DRA` | 7 | 1 / 5 | 95 / 99 |
+| 4 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-YOU` | 6 | 1 / 53 | 47 / 99 |
+| 5 | `KXBILLBOARDRUNNERUPSONG-27JAN09-ITS` | 6 | 2 / 41 | 59 / 98 |
+| 6 | `KXRANKLISTSONGTOP10-27JAN09-JIN` | 5 | 8 / 90 | 10 / 92 |
+| 7 | `KXTOPALBUM-27JAN09-ACHA` | 2 | 1 / 51 | 49 / 99 |
+| 8 | `KXRT-CHI-65` | 15 | 23 / 24 | 76 / 77 |
+| 9 | `KXPERFORMSUPERBOWL-27B-FUT` | 7 | 5 / 6 | 94 / 95 |
+| 10 | `KXOSCARNOMSPLAY-27-ELS` | 7 | 19 / 24 | 76 / 81 |
+| 11 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-ACH` | 2 | 2 / 58 | 42 / 98 |
+| 12 | `KXBILLBOARDRUNNERUPSONG-27JAN09-JIN` | 6 | 2 / 43 | 57 / 98 |
+| 13 | `KXRANKLISTSONGTOP10-27JAN09-UND` | 5 | 16 / 91 | 9 / 84 |
+| 14 | `KXTOPALBUM-27JAN09-CHR` | 2 | 1 / 52 | 48 / 99 |
+| 15 | `KXRT-NAR-65` | 14 | 55 / 57 | 43 / 45 |
+| 16 | `KXRT-BEE-75` | 13 | 20 / 24 | 76 / 80 |
+| 17 | `KXRT-REMA-65` | 13 | 45 / 47 | 53 / 55 |
