@@ -1,28 +1,23 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-30T01:44:06Z
+Feed generated (UTC): 2026-12-30T08:43:32Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-ART-91` | 15 | 4 / 5 | 95 / 96 |
-| 2 | `KXOSCARNOMSPLAY-27-OBS` | 11 | 53 / 56 | 44 / 47 |
-| 3 | `KXSTEAMTOPSELLER-27JAN05-MAR` | 9 | 2 / 12 | 88 / 98 |
-| 4 | `KXTOPSONG-27JAN09-ALL` | 9 | 59 / 70 | 30 / 41 |
-| 5 | `KXBILLBOARDRUNNERUPSONG-27JAN09-LAS` | 8 | 6 / 65 | 35 / 94 |
-| 6 | `KXPERFORMSUPERBOWL-27B-DOJ` | 8 | 3 / 8 | 92 / 97 |
-| 7 | `KXRANKLISTSONGTOP10-27JAN09-FEL` | 8 | 2 / 57 | 43 / 98 |
-| 8 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-DAN` | 7 | 2 / 57 | 43 / 98 |
-| 9 | `KXTOPALBUM-27JAN09-NIT` | 7 | 1 / 25 | 75 / 99 |
-| 10 | `KXRT-REMA-85` | 14 | 7 / 8 | 92 / 93 |
-| 11 | `KXOSCARNOMSPLAY-27-POS` | 10 | 90 / 92 | 8 / 10 |
-| 12 | `KXTOPSONG-27JAN09-LAS` | 7 | 7 / 37 | 63 / 93 |
-| 13 | `KXBILLBOARDRUNNERUPSONG-27JAN09-LET` | 4 | 1 / 60 | 40 / 99 |
-| 14 | `KXPERFORMSUPERBOWL-27B-KAR` | 8 | 2 / 6 | 94 / 98 |
-| 15 | `KXRANKLISTSONGTOP10-27JAN09-CHR` | 5 | 4 / 64 | 36 / 96 |
-| 16 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-GRA` | 7 | 2 / 57 | 43 / 98 |
-| 17 | `KXTOPALBUM-27JAN09-YOU` | 7 | 71 / 95 | 5 / 29 |
-| 18 | `KXRT-LOR-50` | 14 | 26 / 27 | 73 / 74 |
-| 19 | `KXRT-CHI-75` | 13 | 9 / 10 | 90 / 91 |
-| 20 | `KXRT-BEE-65` | 13 | 43 / 44 | 56 / 57 |
+| 1 | `KXRT-PEN-50` | 17 | 2 / 3 | 97 / 98 |
+| 2 | `KXPERFORMSUPERBOWL-27B-CHAP` | 10 | 1 / 2 | 98 / 99 |
+| 3 | `KXSTEAMTOPSELLER-27JAN05-COU` | 10 | 7 / 14 | 86 / 93 |
+| 4 | `KXRANKLISTSONGTOP10-27JAN09-SAN` | 9 | 61 / 96 | 4 / 39 |
+| 5 | `KXTOPALBUM-27JAN09-DAN` | 8 | 1 / 37 | 63 / 99 |
+| 6 | `KXOSCARNOMSPLAY-27-WIL` | 7 | 95 / 97 | 3 / 5 |
+| 7 | `KXRT-BEE-90` | 15 | 1 / 2 | 98 / 99 |
+| 8 | `KXPERFORMSUPERBOWL-27B-SWA` | 8 | 3 / 7 | 93 / 97 |
+| 9 | `KXSTEAMTOPSELLER-27JAN05-PAT` | 8 | 74 / 80 | 20 / 26 |
+| 10 | `KXRANKLISTSONGTOP10-27JAN09-ITS` | 9 | 31 / 95 | 5 / 69 |
+| 11 | `KXTOPALBUM-27JAN09-MER` | 8 | 1 / 4 | 96 / 99 |
+| 12 | `KXOSCARNOMSPLAY-27-DIG` | 6 | 17 / 19 | 81 / 83 |
+| 13 | `KXRT-CHI-85` | 15 | 2 / 3 | 97 / 98 |
+| 14 | `KXRT-COM-55` | 14 | 52 / 53 | 47 / 48 |
+| 15 | `KXRT-PEN-40` | 14 | 6 / 9 | 91 / 94 |
