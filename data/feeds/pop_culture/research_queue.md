@@ -1,25 +1,28 @@
 # Pop Culture — research shortlist
 
-Feed generated (UTC): 2026-12-29T20:48:11Z
+Feed generated (UTC): 2026-12-30T01:44:06Z
 
 **Screening priority only — NOT a trade recommendation or estimate of expected value.**
 
 | Priority | Kalshi ticker | Research score | Bid/ask (YES, ¢) | Bid/ask (NO, ¢) |
 |---:|---|---:|---|---|
-| 1 | `KXRT-PEN-20` | 15 | 58 / 62 | 38 / 42 |
-| 2 | `KXOSCARNOMSPLAY-27-ART` | 11 | 19 / 20 | 80 / 81 |
-| 3 | `KXSTEAMTOPSELLER-27JAN05-COU` | 11 | 7 / 16 | 84 / 93 |
-| 4 | `KXPERFORMSUPERBOWL-27B-GUN` | 8 | 2 / 6 | 94 / 98 |
-| 5 | `KXTOPALBUM-27JAN09-ACH` | 6 | 2 / 53 | 47 / 98 |
-| 6 | `KXTOPSONG-27JAN09-FEL` | 6 | 1 / 15 | 85 / 99 |
-| 7 | `KXRANKLISTSONGTOP10-27JAN09-SAN` | 5 | 61 / 97 | 3 / 39 |
-| 8 | `KXRT-CHI-50` | 15 | 53 / 55 | 45 / 47 |
-| 9 | `KXOSCARNOMSPLAY-27-WIL` | 7 | 95 / 97 | 3 / 5 |
-| 10 | `KXSTEAMTOPSELLER-27JAN05-STE` | 9 | 2 / 11 | 89 / 98 |
-| 11 | `KXPERFORMSUPERBOWL-27B-CHRI` | 5 | 3 / 5 | 95 / 97 |
-| 12 | `KXTOPALBUM-27JAN09-ULT` | 6 | 1 / 49 | 51 / 99 |
-| 13 | `KXTOPSONG-27JAN09-ITS` | 6 | 1 / 18 | 82 / 99 |
-| 14 | `KXRANKLISTSONGTOP10-27JAN09-ROC` | 5 | 62 / 97 | 3 / 38 |
-| 15 | `KXRT-ANIF-45` | 14 | 13 / 14 | 86 / 87 |
-| 16 | `KXRT-ICEA-25` | 13 | 40 / 42 | 58 / 60 |
-| 17 | `KXRT-BEE-60` | 13 | 57 / 58 | 42 / 43 |
+| 1 | `KXRT-ART-91` | 15 | 4 / 5 | 95 / 96 |
+| 2 | `KXOSCARNOMSPLAY-27-OBS` | 11 | 53 / 56 | 44 / 47 |
+| 3 | `KXSTEAMTOPSELLER-27JAN05-MAR` | 9 | 2 / 12 | 88 / 98 |
+| 4 | `KXTOPSONG-27JAN09-ALL` | 9 | 59 / 70 | 30 / 41 |
+| 5 | `KXBILLBOARDRUNNERUPSONG-27JAN09-LAS` | 8 | 6 / 65 | 35 / 94 |
+| 6 | `KXPERFORMSUPERBOWL-27B-DOJ` | 8 | 3 / 8 | 92 / 97 |
+| 7 | `KXRANKLISTSONGTOP10-27JAN09-FEL` | 8 | 2 / 57 | 43 / 98 |
+| 8 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-DAN` | 7 | 2 / 57 | 43 / 98 |
+| 9 | `KXTOPALBUM-27JAN09-NIT` | 7 | 1 / 25 | 75 / 99 |
+| 10 | `KXRT-REMA-85` | 14 | 7 / 8 | 92 / 93 |
+| 11 | `KXOSCARNOMSPLAY-27-POS` | 10 | 90 / 92 | 8 / 10 |
+| 12 | `KXTOPSONG-27JAN09-LAS` | 7 | 7 / 37 | 63 / 93 |
+| 13 | `KXBILLBOARDRUNNERUPSONG-27JAN09-LET` | 4 | 1 / 60 | 40 / 99 |
+| 14 | `KXPERFORMSUPERBOWL-27B-KAR` | 8 | 2 / 6 | 94 / 98 |
+| 15 | `KXRANKLISTSONGTOP10-27JAN09-CHR` | 5 | 4 / 64 | 36 / 96 |
+| 16 | `KXBILLBOARDRUNNERUPALBUM-27JAN09-GRA` | 7 | 2 / 57 | 43 / 98 |
+| 17 | `KXTOPALBUM-27JAN09-YOU` | 7 | 71 / 95 | 5 / 29 |
+| 18 | `KXRT-LOR-50` | 14 | 26 / 27 | 73 / 74 |
+| 19 | `KXRT-CHI-75` | 13 | 9 / 10 | 90 / 91 |
+| 20 | `KXRT-BEE-65` | 13 | 43 / 44 | 56 / 57 |
